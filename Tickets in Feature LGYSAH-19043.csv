@@ -1,0 +1,1117 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Blocks),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Delivers),Inward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Inward issue link (Tested By Test Case),Inward issue link (Tested By Test Case),Inward issue link (Tested By Test Case),Inward issue link (Tested By Test Case),Inward issue link (Tested By Test Case),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Sprint,Sprint,Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+Show Calculation Steps: Perform Calculation,LGYSAH-18407,5805172,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,christopher.sympson@va.gov,Daniel.Dennis1@va.gov,Stephanie.Bernasek@va.gov,09/01/2026 05:20 PM,12/04/2026 01:00 PM,12/17/2026 10:02 AM,,,VHB SAH 27.1,Platform & UI Foundations,SAHSHA,09/30/2026 12:00 AM,0,add_dev,oit_dor,Oit_dor,phx_sahsha,po_dor,PO_DoR,,,,,,,,,,,,"h1. Dev Work
+h2. Final solution
+
+The Review step of *Perform Grant Plan Calculation* now has a *Grant Calculation Steps* panel. It shows how the Calculated Grant Amount was reached for the plan on the case. It is read-only and uses the same values the system uses to set the grant amount.
+
+*What the user sees*
+ * The panel is split into short numbered sections, for example ""1 · Options (lower is used)"" and ""2 · Grant amount"".
+ * Each option row states its formula in the label, for example \{{Option 1: ½ (construction + land)}}.
+ * When the plan compares options, the amount that was used is marked {*}✓ Used{*}. There is only one per calculation.
+ * Plan 3 shows the first check (remodeling cost against the maximum grant amount) before it compares options.
+ * The last rows show allowable fees and costs, the calculated grant, the maximum grant amount, and the {*}Approved grant amount{*}. The approved amount is highlighted and always matches Calculated Grant Amount.
+ * Input amounts are not repeated in the panel because they are already shown in the fields above it.
+
+*Paths covered*
+ * SAH (PH): Plan 1, Plan 2, Plan 3 (3a, 3b, 3c) and Plan 4
+ * SHA (AH): Final and Preliminary
+ * IL: Final and Preliminary
+
+Preliminary amounts are only shown through Review Bids. This OmniScript always runs the Final calculation.
+
+*How it works*
+ * For each plan, the Integration Procedure works out each value once in a ""Calc"" element.
+ * A ""Steps"" element then builds the display rows from those values.
+ * The Calculated Grant Amount response uses the same Calc value, so the panel and the saved amount cannot disagree.
+ * The grant math did not change.
+ * Everything is built with standard OmniStudio components: one Integration Procedure, two FlexCards and the OmniScript. There is no custom code (no LWC or Apex).
+
+*Components (DEVSAH)*
+||Component||Type||Active version||
+|{{SAH_IPCalculatedGrantAmount}}|Integration Procedure|v16|
+|{{LGYSAH_ShowGrantCalculationSteps}}|FlexCard (parent panel)|v4|
+|{{LGYSAH_GrantCalculationStepRow}}|FlexCard (one row)|v4|
+|{{SAH_FinAppPerformGrantPlanCalculation}}|OmniScript|v63|
+
+The previous versions (IP v15, row card v3, parent card v3) are still in the org and can be reactivated to roll back.
+
+*Testing*
+ * An Apex regression script ({{{}scripts/apex/lgysah-18407-grant-steps-regression.apex{}}}) runs 19 cases across all paths, including capped amounts and ties between options.
+ * For every case it checks that:
+ ** the approved row equals Calculated Grant Amount;
+ ** the amount matches the expected math;
+ ** ✓ Used is on the correct row, or on none.
+ * All 19 cases pass on IP v16.
+ * Plans 1, 2, 3a and 3b were also checked on screen in the OmniScript.
+
+*Note for testers:* Original Grant Amount shows the lower of Requested Grant Amount and Calculated Grant Amount. That is existing behavior and was not changed here.
+h3. Screens
+
+*Screenshot 1:* Review step, showing the Grant Calculation Steps panel under Calculated Grant Amount
+!https://jira.devops.va.gov/secure/attachment/1533702/1533702_image-2026-09-28-16-53-58-971.png|width=962,height=409!
+*Screenshot 2:* Plan 1, single ""Grant amount"" section 
+!https://jira.devops.va.gov/secure/attachment/1533487/1533487_image-2026-09-28-16-38-49-088.png|width=960,height=1093!
+*Screenshot 3:* Plan 2, ""✓ Used"" on the lower option
+!https://jira.devops.va.gov/secure/attachment/1533700/1533700_image-2026-09-28-16-53-09-585.png|width=960,height=1153!
+*Screenshot 4:* Plan 3a, remodeling cost at or above the maximum, so the approved amount is the maximum 
+!https://jira.devops.va.gov/secure/attachment/1533705/1533705_image-2026-09-28-17-02-28-290.png|width=960,height=1037!
+*Screenshot 5:* Plan 3b, remodeling cost used as the minimum
+!https://jira.devops.va.gov/secure/attachment/1533708/1533708_image-2026-09-28-17-07-28-670.png|width=960,height=1269!
+*Screenshot 6:* Plan 3c, lower option used 
+!https://jira.devops.va.gov/secure/attachment/1533710/1533710_image-2026-09-28-17-09-45-370.png|width=960,height=1272!
+*Screenshot 7:* Plan 4 
+_!https://jira.devops.va.gov/secure/attachment/1533712/1533712_image-2026-09-28-17-11-27-082.png|width=960,height=1152!_
+*Screenshot 8:* SHA (AH) Final _(paste screenshot here)_
+_!https://jira.devops.va.gov/secure/attachment/1533486/1533486_image-2026-09-28-16-37-09-746.png|width=960,height=669!_
+*Screenshot 9:* IL Final 
+!https://jira.devops.va.gov/secure/attachment/1533714/1533714_image-2026-09-28-17-14-20-567.png|width=960,height=575!
+ 
+
+ 
+----
+h3. What was tried and why direction changed on formatting/design
+
+*1. Horizontal equation (original design).* The goal was to show each calculation as one line of math, for example:
+{noformat}
+( $100,000.00 Construction + $20,000.00 Land ) × 50% + $4,500.00 fees = $64,500.00{noformat}
+It was built and worked in DEVSAH for AH, Plan 1 and Plan 2 (IP v14, OmniScript v62, two test FlexCards). We did not go forward with it for these reasons.
+ * *Currency formatting limits.*
+ ** The OmniStudio formula engine cannot format a number as currency inside text. It has no FORMAT, TEXT, FIXED, STRING, SUBSTR or LEN functions. A test IP confirmed the best result was ""$100000"", never ""$100,000.00"".
+ ** The numeral merge-field filter is not supported in this runtime and renders blank.
+ ** Only a FlexCard currency field formats amounts correctly. That meant every amount, operator, parenthesis and label had to be its own element, and the IP had to send the layout as data.
+ * *No LWC.* An LWC may have solved the formatting problem, but I believe our solution is better and OOB.
+ * *Hard to maintain.* The math and the equation layout were kept in separate data structures, so a formula change meant editing both.
+ * *Fragile.* Testing turned up several cases where the card went blank or hung:
+ ** an unused equation line that came through as text instead of an empty list;
+ ** the ""="" sign being treated as a formula;
+ ** a custom stylesheet setting;
+ ** a border style that showed in the designer but not in the OmniScript.
+ * *Hard to read on complex plans.* Long equations wrapped across lines. On Plans 2, 3 and 4, the only way to see which option was used was to compare two numbers on a second line.
+ * *508 concerns.* These came up during design review. The horizontal version was never formally tested with assistive technology.
+ ** The equation was built from many separate pieces with no structure behind them. A screen reader would read it as fragments (""open paren"", ""$100,000.00"", ""Construction"", ""plus""...) with nothing grouping the terms. The meaning depended on the visual layout (WCAG 1.3.1 Info and Relationships).
+ ** Symbols such as ×, →, ( ) and = are read inconsistently by screen readers or skipped (1.3.1).
+ ** The parentheses and labels were visually de-emphasized in lighter text, which risks failing the contrast minimum (1.4.3).
+ ** At narrow widths or high zoom, the equation wrapped mid-expression and could split an amount from its label (1.4.10 Reflow).
+ ** Terms were aligned with inline layout tricks, so the reading order could differ from the visual order (1.3.2 Meaningful Sequence).
+ ** Which option was used was never stated in text; the user had to work it out.
+
+*2. Detailed step list (IP v15).* This was accurate and easier to build, but it ran up to 17 rows. Plan 3 was confusing because it did not show the first check against the maximum grant amount.
+
+*3. Compact step list (IP v16, chosen).* This keeps the list format but trims it to 4–12 rows, with the formula in each option label and a single ✓ Used marker. For accessibility:
+ * section titles are real headings;
+ * every amount has a text label on the same row;
+ * ""✓ Used"" is text, not color alone;
+ * the approved amount is bold as well as highlighted.
+
+This version is also the easiest to maintain: each plan has one calculation block, and a formula change means editing that block and one label.",,Archana.Avula@va.gov,christopher.sympson@va.gov,Karl.Houseknecht@va.gov,Michelle.O'Malley@va.gov,Stephanie.Bernasek@va.gov,,,,,,,,,,,,,,,,,,LGYSAH-18571,,,,,,,,LGYSAH-14750,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-18785,LGYSAH-18775,LGYSAH-18776,LGYSAH-18998,LGYSAH-18870,LGYSAH-19022,LGYSAH-18813,LGYSAH-18811,LGYSAH-18814,LGYSAH-18815,LGYSAH-18812,LGYSAH-18766,LGYSAH-18804,LGYSAH-18769,,,,,,,,,,,,,"10/20/2026 09:41 AM;Archana.Avula@va.gov;Screenshot 2026-10-20 091854.png;https://jira.devops.va.gov/secure/attachment/1554688/Screenshot+2026-10-20+091854.png","10/20/2026 09:41 AM;Archana.Avula@va.gov;Screenshot 2026-10-20 092138.png;https://jira.devops.va.gov/secure/attachment/1554689/Screenshot+2026-10-20+092138.png","10/20/2026 10:01 AM;Archana.Avula@va.gov;Screenshot 2026-10-20 095727.png;https://jira.devops.va.gov/secure/attachment/1554905/Screenshot+2026-10-20+095727.png",,4.0,,,,,,,,,,"*AC 1 – Perform Grant Plan Calculation* 
+
+*Given* 
+Grant calculations exist 
+
+*When* 
+The user opens Perform Grant Plan Calculation 
+
+*Then* 
+ * Calculated Grant Amount is displayed
+ * Supporting calculation steps are displayed
+ * No manual edits are allowed
+
+ 
+
+*AC 2 – Data Integrity* 
+
+*Given*  
+
+calculations are stored 
+
+*When*  
+
+displayed 
+
+*Then* 
+
+Every displayed value exactly matches the stored calculation output. 
+
+ 
+
+*AC 3 –Authorization* 
+
+*Given*  
+
+unauthorized users (Authorized users are: Authorized users Agent, Coordinator, AO, or AAO)
+
+*When*  
+
+viewing calculations 
+
+*Then* 
+
+Only users with permission to access the Grant Case may view calculation details. 
+
+ 
+
+*AC 4 – Refresh* 
+
+*Given*  
+
+a calculation is rerun 
+
+*When*  
+
+the page reloads 
+
+*Then* 
+
+Updated calculation values are displayed. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3126,,,,,,,,,,09/30/2026 12:00 AM,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Archana Avula - Thu Dec 03 13:01:27 EST 2026 - Verified in QA. Grant Calculation steps and amounts are displayed as expected for PH,AH and IL grants. Testing passed.&nbsp;",,,,,,,,,,17.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hz52an:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PHX SAHSHA MOD - Sprint 3 SEP,PHX SAHSHA MOD - Sprint 4 OCT,PHX SAHSHA MOD - Sprint 5 NOV,PHX SAHSHA MOD - Sprint 6 DEC,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,09/30/2026 12:00 AM,09/01/2026 12:00 AM,6070,,,,,,,,,,,,,,,,,,"{""issueId"":5805172,""testStatuses"":[]}",,,,,,,,,,,,,,Archana.Avula@va.gov,,,,,,107.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/30/2026 04:08 PM;Michelle.O'Malley@va.gov;QA is blocked by current linked issue, will need to test this story after issue is resolved.;;;","10/20/2026 09:48 AM;Archana.Avula@va.gov;Hi, [~christopher.sympson@va.gov],
+
+ I have a question regarding the calculation displayed in the  Grant Calculation Steps for Plan 1.
+
+here are the values I used for testing:
+ * Housing Unit Cost:$136,750
+ * Land Cost: $87,500
+ * Total Land and Housing cost: $224,250
+
+!Screenshot 2026-10-20 091854.png!
+
+The Grant Calculation Steps display $43,750 as 1/2(Construction + Land),which appears to be  half of the Land Cost only ($87,500 /2).
+If the calculation should use the Total Land and Housing Cost, the expected amount would be $112,125 ($224,250/2).
+
+Also Plan 1 has a Housing Unit Cost field but no Construction Cost field.
+
+*Clarification needed:* Should Plan 1 use half of the total Land and Housing Cost, or is the current calculation correct and only the formula label needs to be updated?
+
+ ;;;","10/20/2026 10:02 AM;Archana.Avula@va.gov; 
+
+Defect created https://jira.devops.va.gov/browse/LGYSAH-18775
+
+Also noticed that submitting ""Perform Grant Plan Calculation"" task results below error as seen in the screenshot.
+However, I don't see a Builder Bid cost field on the Perform Grant Plan Calculation screen.
+Could you please confirm if any additional information or setup is required to submit the task successfully?
+!Screenshot 2026-10-20 095727.png|thumbnail!;;;","10/26/2026 12:49 PM;Archana.Avula@va.gov;Hi [~christopher.sympson@va.gov] ,
+
+Following up on questions I shared in Teams on Friday, could you please clarify the following?
+
+
+ # For AH and IL grant application types, how do we determine whether the calculation is Preliminary or Final? Is it based on the plan number, and if so, which plan numbers apply to each?
+ # .For AC3(Authorization),which user roles should have access to view the grant calculation details and which should not?
+
+ ;;;","11/02/2026 12:15 PM;Michelle.O'Malley@va.gov;[~Karl.Houseknecht@va.gov]  Can you help answer this question so testing can finish? ;;;","11/02/2026 12:25 PM;Karl.Houseknecht@va.gov;[~Archana.Avula@va.gov] 
+1.  From the Description above: ""Preliminary amounts are only shown through Review Bids. This OmniScript always runs the Final calculation.""
+
+2. Nothing was changed around authorization from the existing functionality.;;;","11/03/2026 08:37 AM;Archana.Avula@va.gov;[~Karl.Houseknecht@va.gov] ,
+Thank you for the clarifications.
+
+Could you also please review my earlier comment regarding the Plan 1 calculation and confirm the expected behavior?
+
+Also regarding the AC3 ,could you please confirm which users or roles are considered unauthorized?;;;","11/12/2026 02:43 PM;christopher.sympson@va.gov;To review, state in UAT of fields/calculations against work;;;","12/03/2026 01:01 PM;Archana.Avula@va.gov;Verified in QA. Grant Calculation steps and amounts are displayed as expected for PH,AH and IL grants. Testing passed. ;;;",,,,,,,,,
+"Cashflow Analysis | Agent Perform Cost Analysis",LGYSAH-3602,3734755,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Derrick.Demers@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/16/2024 11:33 AM,10/28/2026 01:31 PM,12/17/2026 10:02 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_eventlog,builder_portal,estimate_done,final_approval_stories,hcd_needed,inapp_notifications,oit_dor,po_dor,po_ready,requirements_change,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,"As a SAH Agent, I want to be able to perform a cost analysis to determine whether the project costs result in significant overcharging or undercharging. ",,aisha.abdelkader@va.gov,eric.petanovich@va.gov,Harry.Rocha@va.gov,jenna.honeywell@va.gov,naphtali.famoh@va.gov,,,,,,,,,,,,,,,LGYDSO-4529,LGYSAH-8474,LGYBIZ-161,,LGYSAH-14859,LGYSAH-8471,LGYSAH-8470,LGYSAH-10102,LGYSAH-10549,LGYSAH-10149,LGYSAH-11580,,,LGYSAH-3326,LGYSAH-3618,LGYSAH-6799,LGYSAH-6806,LGYSAH-6809,LGYSAH-6811,LGYSAH-4270,LGYSAH-2811,LGYSAH-3825,LGYSAH-1542,LGYSAH-6504,LGYSAH-14916,LGYSAH-10102,LGYSAH-14561,LGYSAH-14558,LGYSAH-14480,LGYSAH-14484,LGYSAH-14485,LGYSAH-14489,LGYSAH-14493,LGYSAH-14492,LGYSAH-14498,LGYSAH-14499,LGYSAH-14487,LGYSAH-14490,LGYSAH-14496,LGYSAH-14494,LGYSAH-14495,LGYSAH-14497,LGYSAH-14502,LGYSAH-14514,LGYSAH-14518,LGYSAH-14519,LGYSAH-14516,LGYSAH-14517,LGYSAH-14520,LGYSAH-14523,LGYSAH-14522,LGYSAH-14524,LGYSAH-14525,LGYSAH-14544,LGYSAH-14452,LGYSAH-14453,LGYSAH-14454,LGYSAH-14449,LGYSAH-14450,LGYSAH-14451,LGYSAH-14456,LGYSAH-14552,LGYSAH-14455,LGYSAH-14458,LGYSAH-14859,LGYSAH-16906,LGYSAH-9447,LGYSAH-14882,LGYSAH-8471,LGYSAH-10149,LGYSAH-10437,LGYSAH-10435,LGYSAH-16128,LGYSAH-13354,LGYSAH-14588,LGYSAH-11580,LGYSAH-13753,LGYSAH-14355,LGYSAH-14356,LGYSAH-13110,LGYSAH-13109,LGYSAH-15612,LGYSAH-14538,LGYSAH-13344,LGYSAH-14541,LGYSAH-14550,LGYSAH-13345,LGYSAH-14547,LGYSAH-13346,LGYSAH-13146,LGYSAH-15655,LGYSAH-15870,LGYSAH-15880,LGYSAH-17998,LGYSAH-15555,LGYSAH-15697,LGYSAH-16891,LGYSAH-9074,,,,,,,,,,,LGYSAH-5497,LGYSAH-5495,LGYSAH-5496,LGYSAH-5499,LGYSAH-5498,LGYSAH-5540,LGYSAH-5543,LGYSAH-5544,LGYSAH-5547,LGYSAH-5548,LGYSAH-5549,LGYSAH-8470,LGYSAH-6162,LGYSAH-10030,LGYSAH-10032,,,,,,,,,,,,,,,"*AC 1: Agent will be assigned the Cost Analysis workbucket task*
+
+GIVEN I am the Agent associated to a grant case who needs to perform a cost analysis
+
+WHEN the builder documents are approved via LGYSAH-3326
+ * AND *(* ( Grant Type = PH AND Plan Type != 4 ) OR ( Grant Type = AH AND Plan Type != 5 ) OR Grant Type = IL *)*
+
+THEN
+ * The ""Perform Cost Analysis"" task will be created
+ * I will be assigned to the task
+ ** I will be notified in-app of the task assignment
+ * Set due date = 5 business days after task creation
+ ** I will receive an in-app reminder notification on the 6th business day to complete the task
+
+ 
+
+*AC 2.1: Agent will be able to input items into a cost analysis calculation* 
+
+GIVEN I am the grant case Agent working on on the ""Perform Cost Analysis"" task
+
+THEN I see
+ * relevant builder docs which were approved in the ""Review Builder Documents"" task
+ * a picklist field ""Cost Estimator Utilized""
+ ** VA Cost Estimator
+ ** Contractor Itemized Cost Breakdown, _default_
+ * a required question: ""Itemize and Calculate Project Costs?""
+ ** Options
+ *** Yes
+ *** No
+ * a section of editable fields for ""Builder-provided project costs""
+ ** Builder Total Project Cost, _required_
+ *** Builder Materials
+ *** Builder Labor
+ *** Builder Overhead/Admin
+ *** Builder Plans and Permits
+ * a section of editable fields for ""VA estimated project costs"", which shall have analogous fields as in the ""Builder-provided project costs"" section
+ ** VA Total Project Cost, _required_
+ *** VA Materials
+ *** VA Labor
+ *** VA Overhead/Admin
+ *** VA Plans and Permits
+ * a ""Submit"" button which may be used to resolve the task
+ ** _disabled until all required fields are entered_
+
+*AC 2.2: Toggles for calculating Total Project Cost values*
+
+GIVEN I am the grant case Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I am adjusting values in the project costs sections
+
+THEN I want to be able to toggle whether to calculate ""Builder Total Project Cost"" and ""VA Total Project Cost"" 
+ * IF Itemize and Calculate Project Costs? = Yes
+ ** THEN 
+ *** Builder Total Project Cost = Builder Materials + Builder Labor + Builder Overhead/Admin + Builder Plans and Permits
+ *** VA Total Project Cost = VA Materials + VA Labor + VA Overhead/Admin + VA Plans and Permits
+ *** Builder Total Project Cost AND VA Total Project Cost are read-only formulas
+ * IF Itemize and Calculate Project Costs? = No
+ ** THEN 
+ *** Builder Total Project Cost AND VA Total Project Cost are required fields that require manual entry by the Agent
+
+*AC 3: Determine whether there are potential overcharging/undercharging issues*
+
+*AC 3.1: Display the calculated differences*
+
+GIVEN I am the grant case Agent working on the ""Perform Cost Analysis"" task
+
+WHEN values for both ""Builder Total Project Cost"" and ""VA Total Project Cost"" are entered
+
+THEN 
+ * I will see a calculated value for ""Cost Difference""
+ ** ""Builder Total Project Cost"" – ""VA Total Project Cost""
+ *** If ""Cost Difference"" > 0, highlight value in red
+ *** If ""Cost Difference"" < 0, highlight value in green
+ *** If ""Cost Difference"" = 0, do not highlight
+ * I will see a calculated value for ""Percentage Difference""
+ ** ( ""Builder Total Project Cost"" – ""VA Total Project Cost"" ) / ""Builder Total Project Cost""
+ * I will see that these calculated values are saved to the grant case
+
+*AC 3.2: Agent can document where there is overcharging or undercharging*
+
+GIVEN I am the grant case Agent working on the ""Perform Cost Analysis"" task
+
+WHEN the ""Cost Difference"" is calculated
+
+THEN 
+ * when the ""Cost Difference"" > 0 then 
+ ** I can see an required editable field for ""Is there significant overcharging?""
+ *** options
+ **** Yes
+ ***** when selected and value saved, set the value of ""Significant Overcharging Indicated"" field to TRUE
+ **** No
+ * when the ""Cost Difference""< 0 then
+ ** I can see an required editable field for ""Is there significant undercharging?""
+ *** options
+ **** Yes
+ ***** when selected and value saved, set the value of ""Significant Undercharging Indicated"" field to TRUE
+ **** No
+
+ 
+
+*AC 4.1: Send Letters to veteran when overcharging / undercharging is significant*
+
+GIVEN I am the grant case Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have indicated that there is either significant overcharging or significant undercharging
+
+THEN
+ * I can click a ""Send Letter to Veteran"" button
+ ** On click, 
+ *** When ""Is there significant overcharging?"" = ""Yes""
+ **** send Cost Analysis Overcharge letter to the veteran ( LGYSAH-3335 )
+ ***** send using preferred communication method
+ *** When ""Is there significant undercharging?"" = ""Yes""
+ **** send Cost Analysis Undercharge letter to the veteran ( LGYSAH-3395 )
+ ***** send using preferred communication method
+ * I want to see an indicator that the letter is sent/enqueued
+
+ 
+
+*AC 4.2: Agent can document veteran's decision on how to proceed*
+
+GIVEN I am the Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have sent an overcharging or undercharging letter
+
+THEN I can document their decision on how to proceed
+ * I can upload documentation of their decision
+ ** On upload, set
+ *** Category = Construction Data
+ *** Type = Veteran Acknowledgment Charging
+ * I can enter a value for the required field ""How does the veteran wish to proceed?""
+ ** options
+ *** Continue with project costs as-is
+ *** Work with builder to address issues
+ *** Search for a new builder
+
+ 
+
+*AC 5: Agent can resolve the ""Perform Cost Analysis"" task*
+
+*AC 5.1: Resolve task with no significant charging issues*
+
+GIVEN I am the Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have identified that there are no significant charging issues:
+ * ""Is there significant overcharging?"" = ""No""
+ * OR ""Is there significant undercharging?"" = ""No""
+
+THEN
+ * {color:#de350b}Display message: ""Submitting will resolve this task.""{color}
+ * I may click the ""Submit"" button to resolve the ""Perform Cost Analysis"" task
+ * Send in-app notification to builder to indicate cost analysis completion
+ * Trigger ""Perform Grant Plan Calculation"" task (LGYSAH-3453)
+
+ 
+
+*AC 5.2: Resolve task with significant charging issues*
+
+GIVEN I am the Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have identified that there are significant charging issues:
+ * ""Is there significant overcharging?"" = ""Yes""
+ * OR ""Is there significant undercharging?"" = ""Yes""
+
+AND ""How does the veteran wish to proceed?"" = ""Continue with project as-is""
+
+THEN
+ * {color:#de350b}Display message: ""Submitting will resolve this task.""{color}
+ * I may click the ""Submit"" button to resolve my ""Perform Cost Analysis"" task
+ * Send in-app notification to builder to indicate cost analysis completion
+ * Trigger ""Perform Grant Plan Calculation"" task (LGYSAH-3453)
+
+ 
+
+*AC 5.3: Resolve task with significant charging issues*
+
+GIVEN I am the Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have identified that there are significant charging issues:
+ * ""Is there significant overcharging?"" = ""Yes""
+ * OR ""Is there significant undercharging?"" = ""Yes""
+
+AND ""How does the veteran wish to proceed?"" = ""Work with builder to address issues""
+
+THEN
+ * {color:#de350b}Display message: ""Submitting will resolve this task.""{color}
+ * I may click the ""Submit"" button to:
+ * Create a new ""Review Builder Documents"" task that will be assigned to me per LGYSAH-3326
+ * Resolve my ""Perform Cost Analysis"" task
+
+ 
+
+*AC 5.4: Resolve task with significant charging issues*
+
+GIVEN I am the Agent working on the ""Perform Cost Analysis"" task
+
+WHEN I have identified that there are significant charging issues:
+ * ""Is there significant overcharging?"" = ""Yes""
+ * OR ""Is there significant undercharging?"" = ""Yes""
+
+AND ""How does the veteran wish to proceed?"" = ""Search for a new builder""
+
+THEN
+ * {color:#de350b}Display message: ""Submitting will remove the builder from the case.""{color}
+ * I may click the ""Submit"" button to:
+ ** Create a new ""Review Bids"" task that will be assigned to me per LGYSAH-3527
+ ** Send an email notification to the veteran to indicate that they should notify the builder that they will not be utilizing their services for the project
+ ** De-select the builder and disassociate them from the grant case
+ ** This should remove access to the grant case for the builder in the builder portal
+ ** Resolve my ""Perform Cost Analysis"" task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Mon Mar 24 10:35:51 EDT 2025 - Edited AC 5.1 and AC 5.2 to specify which task should trigger next - was a change approved by the business per DSO-353496 FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~Harry.Rocha@va.gov] [~laila.gulshan@va.gov] [~Joe.Garcia5@va.gov]&nbsp;",,,,,,,,,,106.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd2x3:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/22/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3734755,""testStatuses"":[]}",,,,,,,,,,,,,,laila.gulshan@va.gov,,,,,,853.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/20/2024 04:36 PM;jenna.honeywell@va.gov;[~amy.sitts@va.gov] [~Maria.OliverasDavila@va.gov] - need to sync to discuss.  Desire for builder to input a brief cost breakdown when submitting documents.  To populate in Agent's Cost Analysis task.;;;","08/20/2024 05:00 PM;jenna.honeywell@va.gov;Note: differs from model - no need for Agent to contact builder directly if there is over or under charging;;;","12/13/2024 11:22 AM;eric.petanovich@va.gov;Need default value for the itemized costs and calculate project costs checkbox;;;","12/18/2024 04:39 PM;naphtali.famoh@va.gov;[~jenna.honeywell@va.gov] 
+
+I have these open Questions:
+ # checkbox ""Itemize Costs and Calculate Project Costs?"" {color:#ff8b00}default checked or unchecked?{color}
+ # *Total Project Cost* and {*}Total VA Project Cost{*}: Four items are listed in the cost calculations, leaving out *{color:#ff8b00}Attorney Fees{color}* which is included in the formula field for calculating the Total Costs in the Cost Analysis object. Is this ok?
+ # *AC 4.1: Send Letters to veteran when overcharging / undercharging is significant.*
+
+ * should this button be visible only when the veteran’s Communication Preference is Email?
+ * If the veteran’s Communication Preference is phone/mail/portal, what should be done on this task?
+
+CC: [~sharon.perry@va.gov] , [~cassidy.brown@va.gov] , [~julie.haswell@va.gov] ;;;","12/20/2024 01:21 PM;jenna.honeywell@va.gov;[~naphtali.famoh@va.gov] 
+ # Default unchecked
+ # Attorney fees live on the grant plan calculation, fine that it's not included here 
+ # Leave the button regardless. For letters, the communication preference is either mail or email. If mail, there is a task assigned for the user to print/send. I don't think that needs to be addressed on this task given the letter generation stories exist separately.
+
+cc [~CAMRON.WALL@va.gov] [~julie.haswell@va.gov] [~cassidy.brown@va.gov] [~sharon.perry@va.gov] ;;;","12/30/2024 04:08 PM;naphtali.famoh@va.gov;*AC 5.4: Resolve task with significant charging issues*
+
+Will set ""Selected Bid"" to ""No"" on the Builder Bid record. 
+
+*Need clarification* on how we want to disassociate Builder Bid record from the grant case:  blank out the Grant Case lookup value on the record or create some status field and set some value?
+
+[~srikanth.vemula@va.gov] , [~Nish.Suchdev@va.gov] , [~sharon.perry@va.gov] ;;;","01/10/2025 11:27 AM;jenna.honeywell@va.gov;Edits made: 
+ * Previously discussed changes to account for lack of conditionally labeled buttons 
+ * Changed linked story numbers to account for migration
+
+FYI [~naphtali.famoh@va.gov] ;;;","02/10/2025 03:56 PM;Harry.Rocha@va.gov;Review Builder Docs Task Outcome can result in Perform Cost Analysis Task. Cost Analysis Task can result in Review Builder Docs Task;;;","03/24/2025 10:35 AM;jenna.honeywell@va.gov;Edited AC 5.1 and AC 5.2 to specify which task should trigger next - was a change approved by the business per DSO-353496
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~Harry.Rocha@va.gov] [~laila.gulshan@va.gov] [~Joe.Garcia5@va.gov] ;;;",,,,,,,,,
+"Calculation Scenarios | Grant Funds Available",LGYSAH-3575,3757005,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Nathan.Alvarez@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,08/26/2024 03:07 PM,10/24/2026 09:44 AM,12/17/2026 10:02 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,estimate_done,final_approval_stories,oit_dor,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As the SAHSHA system, I need to be able to calculate the Grant Funds Available for a Grant Case so that SAHSHA users understand the maximum available funds to which the veteran has access.",,arunkumar.gopalkrishnan@va.gov,CAMRON.WALL@va.gov,ciaran.slattery@va.gov,eric.petanovich@va.gov,jenna.honeywell@va.gov,jennifer.spencer1@va.gov,Joe.Garcia5@va.gov,Nish.Suchdev@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3421,,,LGYSAH-3854,LGYSAH-1628,LGYSAH-4198,LGYSAH-2326,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-16965,LGYSAH-15538,LGYSAH-11969,LGYSAH-15804,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-5351,,,,,,,,,,,LGYSAH-5246,LGYSAH-5247,LGYSAH-4655,LGYSAH-4951,LGYSAH-4914,LGYSAH-8613,LGYSAH-8792,LGYSAH-8763,LGYSAH-8730,,,,,,,,,,,,,,,,,,,,,"*AC 1: Input Values*
+
+Given the need to know how much Grant Funds are available
+
+When calculating Grant Funds Available for a Grant Case,
+
+Then the following fields / values are used in calculations
+ * Grant Type
+ * TRA
+ * Natural Disaster
+ * Total Grant Amount
+ * _Grant Usage Limits Settings from Enterprise-Level Settings_
+ ** Maximum PH Grant Amount
+ ** Maximum Temporary Grant PH Amount
+ ** Maximum AH Grant Amount
+ ** Maximum Temporary Grant AH Amount
+ ** Maximum IL Grant Amount
+
+*AC 2: PH Calculations*
+
+*AC 2.1: PH, no TRA, no Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = PH && TRA = False && Natural Disaster = False
+
+Then the Grant Funds Available is calculated as follows: 
+ * Step 1
+ ** step1 value = Sum( all PH grants which were funded and closed for the veteran AND TRA = false AND Natural Disaster = false )
+ * Step 2
+ ** Grant Funds Available = Maximum PH Grant Amount - step1 value - Total Grant Amount
+ *** _Total Grant Amount = Original Grant Amount + Total Supplemental Grant Amount_
+
+*AC 2.2: PH, yes TRA, no Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = PH && TRA = True && Natural Disaster = False
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum Temporary Grant PH Amount
+
+*AC 2.3: PH, no TRA, yes Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = PH && TRA = False && Natural Disaster = True
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum PH Grant Amount
+
+*AC 2.4: PH, yes TRA, yes Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = PH && TRA = True && Natural Disaster = True
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum Temporary Grant PH Amount
+
+ 
+
+*AC 3: AH Calculations*
+
+*AC 3.1: AH, no TRA, no Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = AH && TRA = False && Natural Disaster = False
+
+Then the Grant Funds Available is calculated as follows: 
+ * Step 1
+ ** step1 value = Sum( all AH grants which were funded and closed for the veteran AND TRA = false AND Natural Disaster = false)
+ * Step 2
+ ** Grant Funds Available = Maximum AH Grant Amount - step1 value - Total Grant Amount
+ *** _Total Grant Amount_ _= Original Grant Amount + Total Supplemental Grant Amount_
+
+*AC 3.2: AH, yes TRA, no Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = AH && TRA = True && Natural Disaster = False
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum Temporary Grant AH Amount
+
+*AC 3.3: AH, no TRA, yes Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = AH && TRA = False && Natural Disaster = True
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum AH Grant Amount
+
+*AC 3.4: AH, yes TRA, yes Natural Disaster*
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = AH && TRA = True && Natural Disaster = True
+
+Then the Grant Funds Available is calculated as follows: 
+ * Grant Funds Available = Maximum Temporary Grant AH Amount
+
+ 
+
+*AC 4: IL Calculation* 
+
+Given the Grant Funds Available amount is needed
+
+When for the grant case, Grant Type = IL
+
+Then the Grant Funds Available is calculated as follows: 
+ * Step 1
+ ** step1 value = Sum( all IL grants which were funded and closed for the veteran)
+ * Step 2
+ ** Grant Funds Available = Maximum IL Grant Amount - step1 value",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Wed Jul 23 01:48:50 EDT 2025 - All tests passed in SAHSPRQA,,,,,,,,,,21.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd2yv:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,21.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/30/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3757005,""testStatuses"":[]}",,,,,,,,,,,,,,leslie.shashack@va.gov,,,,,,843.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/27/2024 12:37 PM;CAMRON.WALL@va.gov;[~CAMRON.WALL@va.gov]  follow up with Rich on the IL + Natural Disaster;;;","09/05/2024 10:51 AM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov]
+[~srikanth.vemula@va.gov]
+
+What are the sources for these values?
+- All PH grants which were funded and closed for the veteran
+- All IL grants which were funded and closed for the veteran
+- All AH grants which were funded and closed for the veteran
+- # Number of Uses of Grants;;;","09/05/2024 10:59 AM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] 
+[~srikanth.vemula@va.gov] 
+
+I'm not sure what specifically you're looking for, but
+ * ""All XX grants"": this would be the a sum of the total grant amount from grant cases resulting in the associated query.
+ * ""Number of uses of grants"": this would be the count of grant cases resulting in the associated query.;;;","09/29/2024 09:45 PM;jennifer.spencer1@va.gov;*PO_DOR Review:*  [~arunkumar.gopalkrishnan@va.gov]  /  [~CAMRON.WALL@va.gov]   ACs appears to be incomplete (no If, Then, etc.). Removed po_ready label pending review/completion of ACs.;;;","09/30/2024 09:19 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] 
+
+For these ""Calculation Scenarios"" stories that outline the inputs and output of complex formulas I used the ""Demonstrate that..."" pattern for Acceptance Criteria.
+
+This is an acceptable format per: [https://confluence.devops.va.gov/pages/viewpage.action?pageId=155787462#:~:text=OR%20%E2%80%9CDemonstrate%C2%A0that%20%E2%80%A6%E2%80%9D%20format]
+
+I can change the structure of these stories but believe they are easier to comprehend with this structure.;;;","09/30/2024 11:50 AM;srikanth.vemula@va.gov;[~arunkumar.gopalkrishnan@va.gov] [~amarendra.tummala@va.gov] we need another API to give us the value for Step 1 in AC 2.1 and 3.1 and 4
+
+Need to discuss if this complete calculation can be done on the AWS side;;;","09/30/2024 12:45 PM;Nish.Suchdev@va.gov;[~CAMRON.WALL@va.gov] In AC 2.1, Step 2 - Just so that I follow the scenario 
+
+- Total Grant Amount is 0 when its the initial grant case creation however the idea is that this would be a cumulative amount of the original and any supplemental grants when this is queried during supplemental .. correct? ;;;","09/30/2024 01:04 PM;CAMRON.WALL@va.gov;[~Nish.Suchdev@va.gov] 
+
+correct. So as additional funds may be needed we need to ensure accounting for amounts that are already approved to be utilized.;;;","10/14/2024 01:50 PM;srikanth.vemula@va.gov;[~arunkumar.gopalkrishnan@va.gov] We are assuming that the Grant Funds Available can be calculated and sent over to SF when we make an API call.;;;","10/14/2024 02:34 PM;arunkumar.gopalkrishnan@va.gov;[~srikanth.vemula@va.gov]
+[~amarendra.tummala@va.gov]
+[~Nish.Suchdev@va.gov]
+
+AWS will be passing you the information of current used Amounts for each  grantTypeCode. You should be able to calculate the remaining amount using the Enterprise Settings-
+priorUsage {
+“grantCaseId”: “Primary Key for Case from Postgres”,
+“sahGrantApplicationId”: “Primary Key for current Application from Postgres”,
+“grantStatusCode”: “Active / Inactive / Suspended / Closed-Withdrawn / Closed-Inactive”
+“veteranPersonId”: “Primary Key For Person Record From SPR”,
+“integrationControlNumber”: “Text”,
+“usageNumber”: ""n"",
+usageAmounts {
+grantNumber: ""XXnnnnn"",
+grantTypeCode: ""e.g., AH"",
+grantAmount: ""$35000.00"",
+}
+usageAmounts {
+grantNumber: ""XXnnnnn"",
+grantTypeCode: ""e.g., PH"",
+grantAmount: ""$5000.00"",
+}
+}
+;;;","10/18/2024 11:47 AM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov]
+[~jenna.honeywell@va.gov]
+[~Nish.Suchdev@va.gov]
+[~srikanth.vemula@va.gov]
+
+In AC 3.1, Step -2:
+Grant Funds Available = Maximum AH Grant Amount - step1 value - Total Grant Amount
+Total Grant Amount = Original Grant Amount + Total Supplemental Grant Amount
+
+Q1. What is the term ""Original Grant Amount""? Where do I get this information from? The same for Total Supplemental Grant Amount. Where do I get this information from?
+
+Q2. How do I identify historical cases where the Grant Was Approved? Is it Grant_Status = ""Closed"" and Process_Status =""Closed - Completed""?;;;","10/18/2024 05:29 PM;stevie.moody@va.gov;# Original Grant Amount is set during the Grant Plan Calculation (LGYM-27727).
+ # There will be a Grant Approved Date set. The Grant Number will also have a usage suffix (e.g. PH34330{color:#de350b}+*-1*+{color}).
+
+[~jenna.honeywell@va.gov] [~Nish.Suchdev@va.gov] [~srikanth.vemula@va.gov];;;","10/21/2024 03:07 PM;arunkumar.gopalkrishnan@va.gov;[~Nish.Suchdev@va.gov]
+[~srikanth.vemula@va.gov]
+[~amarendra.tummala@va.gov]
+[~stevie.moody@va.gov]
+[~jenna.honeywell@va.gov]
+
+The Grant Funds Available are provided as part of the API for the Intake Process.
+https://confluence.devops.va.gov/display/VAExternal/Detailed+Design%3A+SAHSHA+AWS+Integration+Layer#DetailedDesign:SAHSHAAWSIntegrationLayer-Section9:APIforPriorUsage:%E2%80%9CgetPriorUsage%E2%80%9DAPI(LGYM%E2%80%9326934)
+
+Refer To - Section - 9 of the document.
+For TRA = True / Natural Disaster = True scenarios, the Grant Funds Available values are equal to the Enterprise Setting Values and need not be included in the API Response.;;;","10/23/2024 11:24 AM;srikanth.vemula@va.gov;[~arunkumar.gopalkrishnan@va.gov] Since we have all the records in SF per the latest data conversion strategy we can do this calculation in SF, up to you if you still want to send this as a part of Intake but we wouldn't really need this to be coming in from AWS anymore. ;;;","11/26/2024 10:32 AM;jenna.honeywell@va.gov;Note: removed reference to natural disaster and TRA from AC 4 since they are not applicable to IL only cases.
+
+cc [~CAMRON.WALL@va.gov]
+
+FYI [~jennifer.spencer1@va.gov] ;;;","12/11/2024 11:33 AM;eric.petanovich@va.gov;[~shard.maitland@va.gov] to find historical grants, would be looking from person account > case > grant case to get the previous grant amounts. 
+
+If data is achieved in the future, how will the calculations work?;;;","06/20/2025 01:34 PM;ciaran.slattery@va.gov;Reverting from Ready for Review to In QA Testing due to defect LGYSAH-11969 found today;;;","07/23/2025 01:48 AM;Joe.Garcia5@va.gov;All tests passed in SAHSPRQA;;;"
+"Cashflow Analysis | Grant Plan Calculation",LGYSAH-3453,3742961,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,ahmad.ayub@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/20/2024 05:02 PM,10/26/2026 01:40 PM,12/17/2026 10:02 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked_eventlog,builder_portal,estimate_done,final_approval_stories,hcd_needed,oit_dor,po_dor,po_ready,requirements_change,solution_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,"As a SAH Agent, I want to view the grant plan calculation so that I can save the requested grant amount based on the veteran's preference.",,CAMRON.WALL@va.gov,ciaran.slattery@va.gov,eric.petanovich@va.gov,jenna.honeywell@va.gov,Jota.Yamaguchi@va.gov,naphtali.famoh@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,LGYDSO-4529,LGYDSO-4528,LGYDSO-4578,,LGYSAH-10102,LGYSAH-10162,LGYSAH-10160,,,,,,,LGYSAH-3198,,LGYSAH-1610,LGYSAH-3753,LGYSAH-4068,LGYSAH-2004,,,,,,LGYSAH-14916,LGYSAH-10102,LGYSAH-10162,LGYSAH-10160,LGYSAH-14480,LGYSAH-14484,LGYSAH-14485,LGYSAH-14487,LGYSAH-14490,LGYSAH-14493,LGYSAH-14489,LGYSAH-14496,LGYSAH-14494,LGYSAH-14498,LGYSAH-14492,LGYSAH-14497,LGYSAH-14495,LGYSAH-14499,LGYSAH-14502,LGYSAH-14516,LGYSAH-14517,LGYSAH-14514,LGYSAH-14518,LGYSAH-14519,LGYSAH-14522,LGYSAH-14520,LGYSAH-14524,LGYSAH-14523,LGYSAH-14525,LGYSAH-14452,LGYSAH-14453,LGYSAH-14454,LGYSAH-14449,LGYSAH-14450,LGYSAH-14451,LGYSAH-14455,LGYSAH-14456,LGYSAH-14458,,,LGYDSO-4528,LGYSAH-16108,LGYSAH-10910,LGYSAH-14460,LGYSAH-14557,LGYSAH-14338,LGYSAH-14580,LGYSAH-16116,LGYSAH-14583,LGYSAH-14627,LGYSAH-14587,LGYSAH-14342,LGYSAH-16957,LGYDSO-4578,LGYSAH-14349,LGYSAH-14353,LGYSAH-14359,LGYSAH-14688,LGYSAH-15613,LGYSAH-15737,LGYSAH-15736,LGYSAH-15823,LGYSAH-15730,LGYSAH-17065,LGYSAH-15548,LGYSAH-16301,LGYSAH-15651,LGYSAH-16886,,,,,,LGYSAH-9074,,,,,,,,,,,LGYSAH-4535,LGYSAH-4633,LGYSAH-8633,LGYSAH-8638,LGYSAH-8640,,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Agent will be able to perform a grant plan calculation* 
+
+GIVEN I am the Agent associated to a grant case
+
+WHEN 
+ * *(* ( Grant Type = PH AND Plan Type != 4 ) OR ( Grant Type = AH AND Plan Type != 5 ) OR Grant Type = IL *)*
+ ** AND The ""Perform Cost Analysis"" task is completed in LGYSAH-3602 with
+ *** (""Is there significant overcharging?"" = ""No"" OR ""Is there significant undercharging?"" = ""No"")
+ *** OR  ""How does the veteran wish to proceed?"" = ""Continue with project as-is""
+ * OR *(* ( Grant Type = PH AND Plan Type = 4 ) OR ( Grant Type = AH AND Plan Type = 5 ) *)*
+ ** AND a grant case changes status from _Conditional Approval_ to _Final Approval_ as in:
+ *** Coordinator resolves ""Coordinator Conditional Approval Review"" task with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617
+ *** OR CO resolves ""CO Conditional Approval Review"" task with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540
+
+THEN
+ * The ""Perform Grant Plan Calculation"" task will be created
+ * I will be assigned to the task
+ * Set Due Date to 5 business days from task creation
+
+*AC 2: Agent will be able to see the grant plan calculation page*
+
+GIVEN I am the Agent working on the ""Perform Grant Plan Calculation"" task
+
+THEN I will be able to see and edit the following fields
+
+*When Grant Type = IL, display:*
+ * Total Project Cost
+ ** set Calculated Grant Amount = Total Project Cost
+ * Grant Funds Available ( calculated per LGYSAH-3575 - AC 4 )
+
+*When Grant Type = AH, PH, display:* 
+ * Plan Type
+ * Grant Funds Available ( calculated per LGYSAH-3575 )
+
+*When Grant Type = PH, display:* 
+ * Allowable Closing Costs 
+ * Unpaid Balance Owed As Of 
+ * Total Unpaid Mortgage Balance
+ * Architect's Fee
+ * Attorney's Fee
+ * Other Allowable Costs and Fees Amount (default at 3, up to 10)
+ * Other Allowable Costs and Fees Description (default at 3, up to 10)
+
+*Grant Type = PH AND Plan Type = Plan 1, Plan 4:*
+ * Land Cost
+ * Housing Unit Cost
+ * Total Land and Housing Cost
+
+*Grant Type = PH AND Plan Type = Plan 2:*
+ * Land Cost
+ * Construction Cost
+ * Total Land and Construction Cost
+
+*Grant Type = PH AND Plan Type = Plan 3:*
+ * Land Cost
+ * Housing Unit Cost
+ * Remodeling Cost
+ * Total Land, Housing, and Remodel Cost
+
+*Grant Type = AH:* 
+ * Cost of Adaptations
+ ** _help text: include cost of installation when appropriate_
+
+{*}Grant Type = AH, PH, IL{*}: 
+ * Calculated Grant Amount, ( LGYSAH-3421 )
+ * Requested Grant Amount
+ ** validate: this value is <= Calculated Grant Amount
+
+*Grant Type = AH, PH*
+ * Veteran Requested Reimbursement Amount
+ * Veteran Requested PBR Amount
+
+ 
+
+*AC 3: Agent will be able to resolve the ""Perform Grant Plan Calculation""* 
+
+GIVEN I am the Agent working on the ""Perform Grant Plan Calculation"" task
+
+WHEN
+ * I have entered a value for ""Requested Grant Amount""
+ * AND ""Request Grant Amount"" <= ""Calculated Grant Amount""
+
+THEN 
+ * Set the value of “Original Grant Amount” to the lesser value of:
+ ** “Calculated Grant Amount”
+ ** “Requested Grant Amount”
+ * {color:#de350b}Display message: ""Submitting will resolve this task and save all values entered.""{color}
+ * Enable “Submit” button
+ ** On click,
+ *** save all values entered as part of the grant plan calculation
+ *** resolve the “Perform Grant Plan Calculation” task
+
+ ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jota Yamaguchi - Mon Aug 18 14:09:46 EDT 2025 - updating AC per&nbsp;LGYSAH-14627 cc&nbsp;[~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,80.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd2yf:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/28/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3742961,""testStatuses"":[]}",,,,,,,,,,,,,,SM.Arif@va.gov,,,,,,849.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"10/18/2024 04:37 PM;stevie.moody@va.gov;I updated this story to specify where ""Original Grant Amount"" is set as we did not previously indicate how that field was going to be populated. This is the field that will display the originally calculated grant amount, and it will be used in calculating the Total Grant Amount field. (I also updated the project_cost fields to be total_project_cost, so it is referenced consistently throughout all the stories.) I have removed po_dor so this story can be reviewed and approved again, since we added a new field.
+
+[~jennifer.spencer1@va.gov] [~Nish.Suchdev@va.gov] [~srikanth.vemula@va.gov] [~jenna.honeywell@va.gov] ;;;","12/26/2024 02:11 PM;naphtali.famoh@va.gov;The [Allowable Costs and Fees Amount|https://vba-vhb--dev2.sandbox.my.salesforce-setup.com/lightning/setup/ObjectManager/01IBZ000000B1dQ/FieldsAndRelationships/00NBZ000001G5dP/view] and [Allowable Costs and Fees Description|https://vba-vhb--dev2.sandbox.my.salesforce-setup.com/lightning/setup/ObjectManager/01IBZ000000B1dQ/FieldsAndRelationships/00NBZ000001G5cv/view] fields are on the ""Allowable Cost"" object but there's no relationship between ""Allowable Cost"" and the SAH_Case_{_}c or SAH_Grant_Case{_}_c.
+
+{*}Question{*}: Where the values entered into the fields below be stored when task is completed:
+ * Other Allowable Costs and Fees Amount 
+ * Other Allowable Costs and Fees Description
+
+[~sharon.perry@va.gov] ;;;","01/10/2025 11:38 AM;jenna.honeywell@va.gov;Edits made: 
+ * Previously discussed changes to account for lack of conditionally labeled buttons 
+ * Changed linked story numbers to account for migration
+
+FYI [~naphtali.famoh@va.gov] ;;;","01/23/2025 10:31 AM;CAMRON.WALL@va.gov;[~cassidy.brown@va.gov] [~srikanth.vemula@va.gov] [~Nish.Suchdev@va.gov] [~ciaran.slattery@va.gov] 
+
+FYI, we've made some updates to this one that should reduce scope and fixes some inconsistencies.
+
+*_Removing the following AC:::_*
+
+*AC 3.2: Agent will see values for reimbursements and/or principal balance reductions validate*
+
+GIVEN I am the Agent working on the ""Perform Grant Plan Calculation"" task
+
+WHEN
+ * requested_grant_amount > total_project_cost
+ * AND veteran_requested_reimbursement_amount  > 0 OR veteran_requested_pbr_amount > 0
+ * AND veteran_requested_grant_amount - total_project_cost != veteran_requested_reimbursement_amount + veteran_requested_pbr_amount
+
+THEN I see a save validation for ""Reimbursement and PBR must equal grant amount not applied to project cost.""
+
+ 
+
+*Justification:* this validation does not provide benefit to the user and is inaccurate, given the funds that may be use do not NEED to be used for reimbursements or PBRs
+
+_*Removed a validation mentioned earlier in the story:::*_
+
+validate that: IF_ _requested_grant_amount > total_project_cost  THEN_ _requested_grant_amount - total_project_cost = veteran_requested_reimbursement_amount + veteran_requested_pbr_amount
+
+*_Adjusted AC 2 to properly display fields for IL grants:::_*
+
+{*}{*}Updated when to display Calculated Grant Amount and Requested Grant Amount
+
+*_Adjusted AC 2 to properly handle the Total Project Costs:::_*
+
+{*}{*}Update to save Calculated Grant Amount = Total Project Costs;;;","01/29/2025 09:46 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] 
+
+FYI, we've made some updates to this one that should reduce scope and fixes some inconsistencies.
+
+*_Removing the following AC:::_*
+
+*AC 3.2: Agent will see values for reimbursements and/or principal balance reductions validate*
+
+GIVEN I am the Agent working on the ""Perform Grant Plan Calculation"" task
+
+WHEN
+ * requested_grant_amount > total_project_cost
+ * AND veteran_requested_reimbursement_amount  > 0 OR veteran_requested_pbr_amount > 0
+ * AND veteran_requested_grant_amount - total_project_cost != veteran_requested_reimbursement_amount + veteran_requested_pbr_amount
+
+THEN I see a save validation for ""Reimbursement and PBR must equal grant amount not applied to project cost.""
+
+ 
+
+*Justification:* this validation does not provide benefit to the user and is inaccurate, given the funds that may be use do not NEED to be used for reimbursements or PBRs
+
+_*Removed a validation mentioned earlier in the story:::*_
+
+validate that: IF_ _requested_grant_amount > total_project_cost  THEN_ _requested_grant_amount - total_project_cost = veteran_requested_reimbursement_amount + veteran_requested_pbr_amount
+
+*_Adjusted AC 2 to properly display fields for IL grants:::_*
+
+{*}{{*}}Updated when to display Calculated Grant Amount and Requested Grant Amount
+
+*_Adjusted AC 2 to properly handle the Total Project Costs:::_*
+
+{*}{{*}}Update to save Calculated Grant Amount = Total Project Costs;;;","03/24/2025 10:38 AM;jenna.honeywell@va.gov;Edited AC 1 to specify task trigger based on the resolution of LGYSAH-3602 - was a change approved by the business per DSO-353496
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~naphtali.famoh@va.gov] [~Joe.Garcia5@va.gov] [~subbaramaiah.rayani@va.gov] ;;;","04/07/2025 04:18 PM;ciaran.slattery@va.gov;Moving back to Code Review - this story is dependent on LGYSAH-3198 which is currently in Refinement;;;","04/30/2025 10:32 AM;eric.petanovich@va.gov;updated per Sarah/Ciaran/Eric review session;;;","08/18/2025 02:09 PM;Jota.Yamaguchi@va.gov;updating AC per LGYSAH-14627
+
+cc [~jennifer.spencer1@va.gov] ;;;",,,,,,,,,
+"Calculation Scenarios | Grant Plan Calculation",LGYSAH-3421,3756875,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,divante.parness@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,08/26/2024 02:54 PM,10/24/2026 09:44 AM,12/17/2026 10:02 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,final_approval_stories,oit_dor,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,"As the SAHSHA system, I need to be able to calculate the ""Calculated Grant Amount"" based on the scenario of a grant case, so that users can use the value for their purposes.",,CAMRON.WALL@va.gov,divante.parness@va.gov,eric.petanovich@va.gov,jennifer.spencer1@va.gov,Joe.Garcia5@va.gov,Nish.Suchdev@va.gov,shard.maitland@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,LGYSAH-9430,LGYSAH-9528,LGYSAH-9533,LGYSAH-9542,LGYSAH-9553,LGYSAH-9563,,,LGYSAH-16164,LGYSAH-3575,,LGYSAH-3752,LGYSAH-1772,LGYSAH-4248,LGYSAH-1401,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-15823,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-4901,LGYSAH-4852,LGYSAH-4965,LGYSAH-6949,LGYSAH-6950,LGYSAH-7186,LGYSAH-9343,LGYSAH-9346,LGYSAH-9345,,,,,,,"01/15/2025 03:17 PM;shard.maitland@va.gov;image-2025-01-15-15-17-12-554.png;https://jira.devops.va.gov/secure/attachment/961134/image-2025-01-15-15-17-12-554.png",,,,,,,,,,,,,,"*AC 1: Input values*
+
+Given the need for various scenarios to calculate the ""Calculated Grant Amount"" according to the selected Grant Plan
+
+When calculating the ""Calculated Grant Amount""
+
+Then the following values are used:
+ * Grant Type
+ * Plan Type
+ * Grant Funds Available
+ ** see calculation: LGYSAH-3575
+ * _Fields for Grant Type = PH_
+ ** Construction Costs
+ *** Plan Type = Plan 2
+ *** _builder variable_
+ ** Remodeling Costs 
+ *** Plan Type = Plan 3 
+ *** _builder variable_
+ ** Housing Unit Cost
+ *** Plan Type = Plan 1, Plan 3, Plan 4
+ ** Land Cost
+ ** Total Unpaid Mortgage Balance
+ ** Architect's Fee
+ ** Attorney's Fee
+ ** Other Allowable Costs and Fees Amount (default at 3, up to 10)
+ ** Allowable Closing Costs
+ * _Fields for Grant Type = AH_
+ ** Cost of Adaptations
+
+*AC 2: Grant Type = PH; Grant Plan formulas*
+
+The following demonstrate how the calculate the ""Calculated Grant Amount"" based on the value of the Plan Type when the Grant Type = PH
+
+*AC 2.1: Grant Type = PH && Plan Type = Plan 1*
+
+Given the need  to calculate the ""Calculated Grant Amount""
+
+When Grant Type = PH && Plan Type = Plan 1
+
+Then the following calculation of ""Calculated Grant Amount:""
+ * Step 1
+ ** step1 value = Construction Costs + Land Cost
+ * Step 2
+ ** step2 value = step1 value * 0.5
+
+ * Step 3
+ ** ""Calculated Grant Amount"" = Minimum( ( step2 value {color:#de350b}+ sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ){color}, Grant Funds Available ) 
+
+*AC 2.2: Grant Type = PH && Plan Type = 2*
+
+Given the need  to calculate the ""Calculated Grant Amount""
+
+When Grant Type = PH && Plan Type = Plan 2
+
+Then the following calculation of ""Calculated Grant Amount:""
+ * Step 1
+ ** step1 value = Construction Costs + Land Cost
+ * Step 2
+ ** step2 value = step1 value * 0.5
+ * Step 3
+ ** step3 value = Total Unpaid Mortgage Balance + ( Construction Costs * 0.5 )
+ * Step 4
+ ** step4 value = Minimum( step2 value, step3 value )
+ * Step 5
+ ** ""Calculated Grant Amount"" = Minimum( ( step4 value  + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ) , Grant Funds Available)
+
+*AC 2.3: Grant Type = PH && Plan Type = Plan 3*
+
+Given the need  to calculate the ""Calculated Grant Amount""
+
+When Grant Type = PH && Plan Type = Plan 3
+
+Then the following calculation of ""Calculated Grant Amount:""
+ * Step 1
+ ** IF Remodeling Costs >= Grant Funds Available
+ *** THEN ""Calculated Grant Amount"" = Grant Funds Available AND stop calculation
+ *** ELSE go to Step 2
+ * Step 2
+ ** step2 value = Remodeling Costs * 0.5
+ * Step 3
+ ** step3 value = ( Land Cost + Housing Unit Cost ) * 0.5
+ * Step 4
+ ** step4 value = step2 value + step3 value
+ * Step 5
+ ** step5 value = Remodeling Costs * 0.5
+ * Step 6
+ ** step6 value = Total Unpaid Mortgage Balance
+ * Step 7
+ ** step7 value = step5 value + step6 value
+ * Step 8
+ ** step8 value = Minimum( step4 value, step7 value )
+ * Step 9
+ ** IF step8 value <= Remodeling Costs
+ *** THEN ""Calculated Grant Amount"" = Remodeling Costs + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs)
+ *** ELSE ""Calculated Grant Amount"" = step8 value  + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs)
+
+*AC 2.4: Grant Type = PH && Plan Type = Plan 4*
+
+Given the need to calculate the ""Calculated Grant Amount""
+
+When Grant Type = PH && Plan Type = Plan 4
+
+Then the following calculation of ""Calculated Grant Amount:""
+ * Step 1
+ ** step1 value = Housing Unit Cost + Land Cost
+ * Step 2
+ ** step2 value = step1 value * 0.5
+ * Step 3
+ ** step3 value = Total Unpaid Mortgage Balance
+ * Step 4
+ ** ""Calculated Grant Amount"" = Minimum( ( step2 value + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ) , ( step3 value + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ), Grant Funds Available )
+
+ *AC 3: Grant Type = AH, Grant Plan formulas*
+
+Given the need to calculate the ""Calculated Grant Amount""
+
+When Grant Type = AH
+
+Then following calculation of ""Calculated Grant Amount:""
+ * Step 1
+ ** step1 value = Cost of Adaptations
+ * Step 2
+ ** ""Calculated Grant Amount"" = Minimum( ( step1 value {color:#de350b}-+ sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) )-{color}, Grant Funds Available)",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Wed Jul 23 01:47:16 EDT 2025 - All tests passed in SAHSPRQA,,,,,,,,,,24.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd2yn:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/29/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3756875,""testStatuses"":[]}",,,,,,,,,,,,,,tarani.dc@va.gov,,,,,,843.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/23/2024 04:15 PM;srikanth.vemula@va.gov;[~CAMRON.WALL@va.gov] Is the Maximum Grant Amount listed in AC 1 on this story the same as the Grant Funds Available mentioned in Story 27964 ?;;;","09/23/2024 04:36 PM;CAMRON.WALL@va.gov;[~srikanth.vemula@va.gov] yes;;;","09/29/2024 09:35 PM;jennifer.spencer1@va.gov;*PO_DOR Review:*  [~srikanth.vemula@va.gov]  /  [~CAMRON.WALL@va.gov]  ACs appears to be incomplete (no If, Then, etc.). Removed po_ready label pending review/completion of ACs. ;;;","09/30/2024 09:18 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] 
+
+For these ""Calculation Scenarios"" stories that outline the inputs and output of complex formulas I used the ""Demonstrate that..."" pattern for Acceptance Criteria.
+
+This is an acceptable format per: [https://confluence.devops.va.gov/pages/viewpage.action?pageId=155787462#:~:text=OR%20%E2%80%9CDemonstrate%C2%A0that%20%E2%80%A6%E2%80%9D%20format]
+
+I can change the structure of these stories but believe they are easier to comprehend with this structure.;;;","09/30/2024 11:46 AM;Nish.Suchdev@va.gov;[~CAMRON.WALL@va.gov] Per our discussion, following fields will be on the builder bid screen (HCD to update)
+ * Housing Unit Cost
+ * Land Cost
+ * Total Unpaid Mortgage Balance
+
+In addition, it seems there are few other fields that seem to be selective however need clarifications - 
+ * Construction Costs seem to apply (per calculations) to Grant plan type 1, 2 and 4 (currently mentioned as 4 only) Correct?;;;","09/30/2024 12:12 PM;CAMRON.WALL@va.gov;[~Nish.Suchdev@va.gov] 
+
+construction costs is only relevant for PH Plan 2;;;","10/14/2024 01:11 PM;srikanth.vemula@va.gov;[~stevie.moody@va.gov] Is the Cost of Adaptations Builder specific amount? Or is it a constant like Housing unit cost and Land cost across Builders ?;;;","10/14/2024 01:56 PM;stevie.moody@va.gov;[~srikanth.vemula@va.gov] Cost of Adaptations is a field entered by the agent during the grant plan calculation task. It is specific to the grant and will vary for each grant.;;;","10/18/2024 04:33 PM;stevie.moody@va.gov;I have updated this story to account for the fees needing to be added to the calculation. I confirmed with Richard and Bridget that this is needed for the calculation. I removed po_dor, so it can be reviewed and approved again since this is a significant change to the AC.
+
+[~jennifer.spencer1@va.gov] [~srikanth.vemula@va.gov] [~Nish.Suchdev@va.gov] [~jenna.honeywell@va.gov] ;;;","12/11/2024 11:36 AM;eric.petanovich@va.gov;Will be a child object for allowable costs and cost analysis;;;","01/15/2025 03:17 PM;shard.maitland@va.gov;[~CAMRON.WALL@va.gov] Did we mean to half Remodeling Cost twice
+
+!image-2025-01-15-15-17-12-554.png|width=570,height=880!;;;","01/15/2025 03:38 PM;CAMRON.WALL@va.gov;[~shard.maitland@va.gov] yes that's intentional
+
+if you look at Step 8, the step 4 value and step 7 value are two different calculations which use the remodeling costs.
+
+For reference, this is derived from the following: [https://benefits.va.gov/WARMS/docs/admin26/m26_12/AppendixC_NOV2013.pdf]
+
+see section 4.d;;;","02/24/2025 04:43 PM;stevie.moody@va.gov;Copy/paste issue from when this story was updated to include the fees as required for the PH calculations. I've provided clarification on the calculation for AH given that fees are not displayed or captured for that grant type.
+
+AC 3 was updated
+
+from: 
+ * ""Calculated Grant Amount"" = Minimum( ( step1 value {color:#172b4d}+ sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ),{color} Grant Funds Available)
+
+to: 
+ * ""Calculated Grant Amount"" = Minimum( ( step1 value {color:#de350b}-+ sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) )-{color}, Grant Funds Available)
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","03/03/2025 11:03 AM;stevie.moody@va.gov;AC 2.1 The calculation was incorrect. The fees need to be added to the step 2 value and THEN compared to the grant funds available. 
+
+from: 
+ * ""Calculated Grant Amount"" = Minimum( step2 value, Grant Funds Available ) + sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs)
+
+to: 
+ * ""Calculated Grant Amount"" = Minimum( ( step2 value {color:#de350b}+ sum(Architect's Fee, Attorney's Fee, Other Allowable Costs and Fees Amount (up to 10), Allowable Closing Costs) ){color}, Grant Funds Available ) 
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","03/05/2025 10:30 AM;shard.maitland@va.gov;Was able to update the SAHIPCalculatedGrantAmount Calculator to reflect both changes.
+
+CC: [~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] [~stevie.moody@va.gov] ;;;","07/23/2025 01:47 AM;Joe.Garcia5@va.gov;All tests passed in SAHSPRQA;;;",,
+"Calculation Scenario | Total Grant Amount",LGYSAH-3212,3766872,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Derrick.Demers@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,08/29/2024 10:57 AM,11/03/2025 04:00 PM,12/17/2026 10:02 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked,estimate_done,oit_dor,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As a system I need to provide a calculation for the Total Grant Amount, so that scenarios that need to calculate this value may do so.",,CAMRON.WALL@va.gov,david.byrne@va.gov,eric.petanovich@va.gov,jennifer.spencer1@va.gov,laila.gulshan@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,LGYSAH-10130,,,,,,,,,,,LGYSAH-2692,LGYSAH-3019,LGYSAH-1417,LGYSAH-1666,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-10130,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-5516,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Input Values*
+
+Given the need to calculate the _Total Grant Amount_
+
+When the system calculates the _Total Grant Amount_
+
+Then the following values are used in the calculation
+ * Original Grant Amount
+ * The array of
+ ** Supplemental Grant Amount; _only the amounts that are approved_
+ * Refund Amount
+
+*AC 2: Calculate the Total Grant Amount*
+
+Given the need to calculate the _Total Grant Amount_
+
+When the system calculates the _Total Grant Amount_
+
+Demonstrate that _Total Grant Amount = Original Grant Amount + Sum( all approved Supplemental Grant Amounts ) - Refund Amount_",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Tue Apr 08 16:03:38 EDT 2025 - [~david.byrne@va.gov] Aside from this story, there are 21 other stories that display the value of Total Grant Amount, update the value of Total Grant Amount, or use the value of Total Grant Amount to calculate another value (see table below). This story is the fundamental story that establishes how to calculate the value of the Total Grant Amount field. The Total Grant Amount field must be accurately used in the stories where it's being referenced. Total Grant Amount is the field that should display the total amount approved for the grant. It is the field that is displayed to the SAH users in the UI so they know the total amount that was approved for the grant. It is also critical to calculating the Grant Funds Available, which is foundational to determining whether a Veteran has funds to use for a SAHSHA grant. We have to make sure we are using the same calculated Total Grant Amount when Total Grant Amount is being referenced in a calculation.&nbsp; &nbsp; |key|summary| |LGYSAH-3283|Final Accounting \| Agent to Review Grant Case for Final Accounting Approval| |LGYSAH-3367|Grant Termination process \| Case Action start and validation| |LGYSAH-3176|Grant Termination Process \| Termination Reimbursement Payment Request to SSD| |LGYSAH-3458|Grant Payment Process \| Final Disbursement| |LGYSAH-3163|Grant Payment Process \| Reimbursement Only Payment| |LGYSAH-3181|Grant Payment Process \| PBR Only Payment| |LGYSAH-3609|Grant Payment Process \| Reimbursement and PBR Payments| |LGYSAH-3215|Grant Payment Process \| Proceed with Final Accounting for PBR| |LGYSAH-3471|Grant Payment Process \| Attempt to Collect Proof of PBR| |LGYSAH-3562|Supplemental Grant \| Chain of concurrence| |LGYSAH-3503|Calculation Scenario \| Supplemental Funds Amount| |LGYSAH-3212|Calculation Scenario \| Total Grant Amount| |LGYSAH-3158|Grant Amount Refunds \| AAO Approval for Refund| |LGYSAH-3196|Grant Amount Refunds \| Submit Refund to SSD| |LGYSAH-3481|Pre-Construction Cost Reimbursement \| Collect and Validate Eligibility of Next of Kin Evidence of Costs| |LGYSAH-3142|Pre-Construction Cost Reimbursement \| Request Reimbursement Payment from SSD| |LGYSAH-3236|Builder-Only Reimbursement \| Collect and Validate Eligibility of Builder Evidence of Costs| |LGYSAH-3606|Calculation Scenarios \| Disbursement Schedule| |LGYSAH-3575|Calculation Scenarios \| Grant Funds Available| |LGYSAH-3531|Details Tab \| Grant Information Section| |LGYSAH-3230|Event Log \| Grant Amount Changed| |LGYSAH-6113|Total Grant Amounts based on Final Accounting&nbsp;&nbsp;| cc: [~CAMRON.WALL@va.gov]&nbsp;",,,,,,,,,,8.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlsn:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/16/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3766872,""testStatuses"":[]}",,,,,,,,,,,,,,Derrick.Demers@va.gov,,,,,,840.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/30/2024 11:19 AM;jennifer.spencer1@va.gov;*PO_DOR Review:*  [~CAMRON.WALL@va.gov]  ACs appears to be incomplete (no If, Then, etc.). Removed po_ready label pending review/completion of ACs.;;;","09/30/2024 12:12 PM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] 
+
+For these ""Calculation Scenarios"" stories that outline the inputs and output of complex formulas I used the ""Demonstrate that..."" pattern for Acceptance Criteria.
+
+This is an acceptable format per: [https://confluence.devops.va.gov/pages/viewpage.action?pageId=155787462#:~:text=OR%20%E2%80%9CDemonstrate%C2%A0that%20%E2%80%A6%E2%80%9D%20format]
+
+I can change the structure of these stories but believe they are easier to comprehend with this structure.;;;","09/30/2024 05:48 PM;jennifer.spencer1@va.gov;*PO_DOR Review:*  [~CAMRON.WALL@va.gov]  Thanks for the explanation, however the referenced format is inconsistent with the other stories.  Also, the description of the story is not provided.  Please update.  Thanks;;;","10/01/2024 09:23 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] updated;;;","12/11/2024 11:27 AM;eric.petanovich@va.gov;refund amount may not be incorporated until the end of the project mgmt phase. Can default to Zero for the refund amount for now
+
+[~Nish.Suchdev@va.gov]  still need Solution input for data model and solutioning for the calculations. ;;;","02/25/2025 02:54 PM;eric.petanovich@va.gov;hi [~manoj.sharma2@va.gov] on the salesforce task it calls out creating a couple fields but the field names listed in the solution notes have already been created and being used elsewhere in the system. Since the field names are specifically called out in the parent AC, can the names be different than the solution notes? e.g. Total Supplemental Grant Amount is being used on grant case already. Could we change it to Approved Supplemental Grant Amount or something similar?
+
+[~CAMRON.WALL@va.gov] ;;;","04/02/2025 01:44 PM;laila.gulshan@va.gov; Mark as ""Blocked"". "" Refund Amount"" Field didn't developed yet
+
+ ;;;","04/07/2025 10:06 AM;david.byrne@va.gov;[~CAMRON.WALL@va.gov] Looks like Eric left a note earlier on this story as well, but Total Grant Amount and Total Supplemental Grant Amount fields already exist in the org and are somewhat heavily used by other processes. Both TGA and TSGA are currently standard currency fields, however, not formula or rollup fields like this story is calling for. For now, I made some placeholder fields (Total Grant Amount Sum and Total Supplemental Grant Amount Sum) that are formula and rollup fields respectively with the intended behavior per this story. If this is not an ideal solution, let me know what would be best moving forward.;;;","04/08/2025 04:03 PM;stevie.moody@va.gov;[~david.byrne@va.gov] Aside from this story, there are 21 other stories that display the value of Total Grant Amount, update the value of Total Grant Amount, or use the value of Total Grant Amount to calculate another value (see table below). This story is the fundamental story that establishes how to calculate the value of the Total Grant Amount field. The Total Grant Amount field must be accurately used in the stories where it's being referenced. Total Grant Amount is the field that should display the total amount approved for the grant. It is the field that is displayed to the SAH users in the UI so they know the total amount that was approved for the grant. It is also critical to calculating the Grant Funds Available, which is foundational to determining whether a Veteran has funds to use for a SAHSHA grant. We have to make sure we are using the same calculated Total Grant Amount when Total Grant Amount is being referenced in a calculation. 
+
+ 
+|key|summary|
+|LGYSAH-3283|Final Accounting \| Agent to Review Grant Case for Final Accounting Approval|
+|LGYSAH-3367|Grant Termination process \| Case Action start and validation|
+|LGYSAH-3176|Grant Termination Process \| Termination Reimbursement Payment Request to SSD|
+|LGYSAH-3458|Grant Payment Process \| Final Disbursement|
+|LGYSAH-3163|Grant Payment Process \| Reimbursement Only Payment|
+|LGYSAH-3181|Grant Payment Process \| PBR Only Payment|
+|LGYSAH-3609|Grant Payment Process \| Reimbursement and PBR Payments|
+|LGYSAH-3215|Grant Payment Process \| Proceed with Final Accounting for PBR|
+|LGYSAH-3471|Grant Payment Process \| Attempt to Collect Proof of PBR|
+|LGYSAH-3562|Supplemental Grant \| Chain of concurrence|
+|LGYSAH-3503|Calculation Scenario \| Supplemental Funds Amount|
+|LGYSAH-3212|Calculation Scenario \| Total Grant Amount|
+|LGYSAH-3158|Grant Amount Refunds \| AAO Approval for Refund|
+|LGYSAH-3196|Grant Amount Refunds \| Submit Refund to SSD|
+|LGYSAH-3481|Pre-Construction Cost Reimbursement \| Collect and Validate Eligibility of Next of Kin Evidence of Costs|
+|LGYSAH-3142|Pre-Construction Cost Reimbursement \| Request Reimbursement Payment from SSD|
+|LGYSAH-3236|Builder-Only Reimbursement \| Collect and Validate Eligibility of Builder Evidence of Costs|
+|LGYSAH-3606|Calculation Scenarios \| Disbursement Schedule|
+|LGYSAH-3575|Calculation Scenarios \| Grant Funds Available|
+|LGYSAH-3531|Details Tab \| Grant Information Section|
+|LGYSAH-3230|Event Log \| Grant Amount Changed|
+|LGYSAH-6113|Total Grant Amounts based on Final Accounting  |
+
+cc: [~CAMRON.WALL@va.gov] ;;;",,,,,,,,,

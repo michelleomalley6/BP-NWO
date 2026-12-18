@@ -1,0 +1,642 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Outward issue link (Affects),Inward issue link (Blocks),Inward issue link (Cloners),Outward issue link (Cloners),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tracks Requirement),Inward issue link (Tracks Requirement),Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+Working on Builder Process Stories ,LGYSAH-4276,3552213,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,Nish.Suchdev@va.gov,madhuri.singh1@va.gov,madhuri.singh1@va.gov,07/17/2024 11:38 AM,12/22/2025 02:44 PM,12/17/2026 10:01 AM,10/08/2024 05:54 PM,,,SAHSHA,,0,Portals&Tools,,,,,,,,,,,,,,,,,madhuri.singh1@va.gov,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-4004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpk8w7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":3552213,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,883.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SF Dev: Intake Stage - list of tasks,LGYSAH-4059,3885639,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,desiree.sims@va.gov,cassidy.brown@va.gov,cassidy.brown@va.gov,10/15/2024 10:11 AM,12/22/2025 02:43 PM,12/17/2026 10:01 AM,10/23/2024 05:42 PM,,,SAHSHA,,0,sf_dev_task,Workflow&Integrations,,,,,,,,,,,,,,"Review all of the stories in the Intake Epic (LGYM-21801) and identify all of the tasks and in-app notifications that are created
+
+Look for verbiage like 
+{quote}the <persona> shall be assigned the <task name> Task
+
+Create the <task name> Task
+
+the system will assign a Work Bucket Action item to <action>
+{quote}
+ 
+
+Record the tasks and notifications in this spreadsheet: [Intake tasks.xlsx|https://dvagov-my.sharepoint.com/:x:/g/personal/cassidy_brown_va_gov/ETAQPII5OjVHrPdJ3vEiHBMB1Jj6spMHbA6dMC_MfxtWsA?e=k6dG57].
+ * Highlight any missing information
+ * Only track user stories (including in the additional key and AC columns), not Jira tasks or test cases",,cassidy.brown@va.gov,,,,,,,,,,,,,,,,,,,,,LGYSAH-2342,,LGYSAH-4241,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Cassidy Brown - Tue Oct 15 10:12:48 EDT 2024 - this list will facilitate definition of the list of task types for the Intake stage (in LGYM-31806),,,,,,,,,,3.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hr07gv:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":3885639,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,793.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"10/15/2024 10:12 AM;cassidy.brown@va.gov;this list will facilitate definition of the list of task types for the Intake stage (in LGYM-31806);;;",,,,,,,,,,,,,,,,,,,,,,,,
+Working on Foundational UI Stories ,LGYSAH-4004,3541579,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,madhuri.singh1@va.gov,Maria.OliverasDavila@va.gov,Maria.OliverasDavila@va.gov,07/12/2024 02:47 PM,12/22/2025 02:44 PM,12/17/2026 10:01 AM,09/26/2024 04:11 PM,,,SAHSHA,,0,Portals&Tools,,,,,,,,,,,,,,,,,Maria.OliverasDavila@va.gov,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-4276,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpim2f:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":3541579,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,888.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"Get Veteran Data | SPR “Fetch Person Data” Service call on Veteran lookup",LGYSAH-3446,3252450,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,4 Low,,Joe.Garcia5@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,06/03/2024 11:40 AM,12/22/2025 02:42 PM,12/17/2026 10:01 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,blocked_fetchPerson,estimate_done,intake_stories,oit_dor,po_dor,po_ready,solution_ready,spr_dep,testscenarios_done,VHB_PHASE_1,wave3,Workflow&Integrations,,,,"As a system providing Veteran profile data within the SAHSHA grant record, I need to call the SPR “Fetch Person Data” Service when a Veteran record is linked via lookup to a grant case so that I can ensure the data I provide is up to date.",,arunkumar.gopalkrishnan@va.gov,Isaac.Nguyen1@va.gov,Joe.Garcia5@va.gov,stevie.moody@va.gov,THANDEKA.NDLANGAMANDLA@va.gov,,,,,,,288000,288000,,0%,288000,288000,,,LGYSAH-4999,LGYSAH-3359,,LGYSAH-9026,,,LGYSAH-11793,,,,,LGYSAH-3268,,,,,,,LGYSAH-4990,LGYSAH-3372,,,,,,,,,,LGYSAH-4145,LGYSAH-1892,LGYSAH-1895,LGYSAH-1674,,LGYSAH-11793,,,,,,,,,,,,,,,,,,,LGYSAH-7004,LGYSAH-9835,,,,,,,,,LGYM-30691,LGYSAH-7004,,,,,,,,,,,,,,,"*AC 1: Send ""Fetch Person"" request to retrieve Veteran Data*
+
+GIVEN the need to provide accurate Veteran profile information in grant cases,
+
+WHEN a Veteran profile is linked via lookup to a grant case record,
+
+THEN I will initiate a call to the SPR “Fetch Person Data” Service, providing the following as inputs: 
+ * Record Type = ""Veteran""
+ * Requesting System
+ * First Name
+ * Last Name
+ * Social Security Number
+ * Date of Birth
+ * ICN - _if available_
+
+ ",,,,,,"API data contracts with SPR:
+https://dvagov.sharepoint.com/:x:/s/OITEPMOHomeTeam/EUU2MA4ebBlEmfh0sYwfgPEBqfXtwwsjbRnrzcbCtkFa7Q?e=OR35yZ
+
+SPR data: 
+https://dvagov.sharepoint.com/:x:/s/OITEPMOHomeTeam/EUQIKKh65sJJgw64c3HLdnwBFdd0tEs820yM0H_5yx8gGA?email=Arunkumar.Gopalkrishnan%40va.gov&e=n5cKnd",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Tue Aug 19 15:52:20 EDT 2025 - Ready for Review: All Tests passed in SAHSPRUAT,,,,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuso7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Get Veteran Data,,,,,,,,,08/27/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3252450,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,927.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/23/2024 12:16 AM;arunkumar.gopalkrishnan@va.gov;Solution:
+The ""Fetch Person"" API will be an SPR API that will be exposed to SAHSHA application and invoked from a Lambda function as part of the Intake Processing workflow execution on AWS.
+
+[~CAMRON.WALL@va.gov]
+[~THANDEKA.NDLANGAMANDLA@va.gov]
+[~Nish.Suchdev@va.gov]
+[~srikanth.vemula@va.gov]
+Partly Covered in 21926.
+SPR to expose the fetchPersonAPI for the SAHSHA functions to invoke. I do not have a timeline for this yet and this is on the critical path for the Integration Architecture. Currently we are stubbing this part. So there is a critical dependency on SPR.;;;","09/30/2024 04:33 PM;THANDEKA.NDLANGAMANDLA@va.gov;on 9/30/24 - I think we leaned towards calling search person api which will get the get api payload which we can use for this.  vs calling spr fetch (because spr fetch api will make us dependent on external systems) making sahsha a sudo spr person too. Sahsha only needs biographic and demographic data from spr then we are dependent on vbms for pending disabilities.;;;","08/19/2025 03:52 PM;Joe.Garcia5@va.gov;Ready for Review: All Tests passed in SAHSPRUAT;;;",,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Intake | Confirm or Override Agent Case Assignment ",LGYSAH-3424,3173038,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,4 Low,,Joe.Garcia5@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,05/02/2024 01:14 PM,06/18/2026 11:14 AM,12/17/2026 10:01 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_eventlog,blocked_fetchPerson,estimate_done,intake_stories,loe_L,oit_dor,po_dor,po_ready,solution_ready,spr_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,"As an SAH Coordinator, I want to indicate in the system that I have validated a grant case, so that I or the system may assign the grant case to an available SAH Agent.
+
+ 
+
+*Solutioning Notes (S Morrison 7/12/2024)*
+
+AC 1.1
+ * OmniScript Step containing a data table with fields as described
+ * Integration Procedure will retrieve an event created by AWS that returns up to 5 rows of Agent results with a distance calculation for each Agent
+ * Rows are returned, populating a table that is located under a lookup to Agent Contacts
+ * If the lookup component is used, none of the radio buttons for the returned Agents should be checked
+ * If no rows are returned, this data table must be hidden with the lookup component remaining on the screen
+
+AC 1.2
+ * Simply states that this step initiates after the Confirm Case Assignment action within this process's OmniScript
+
+AC 2
+ * Additional alert appears in branching scenario where Confirm & Assign button selected and selected Agent != pre-selected Agent (if pre-selected Agent exists)
+ * Alert contains buttons ""Cancel"" and ""Yes, Change Assignment"" 
+
+This story depends on Case creation + assignment to Coordinator, and the potential Agent results inputted from an external system. Before it is ready for development, it should be marked as dependent on the story responsible for sending this Case and Agent data to the Salesforce instance.
+
+ 
+
+ 
+
+Nish Suchdev 08/22/24
+
+AC 1.1 Updates ([~samuel.morrison@va.gov] )
+ * Initial Fetch payload will retrieve a prescribed coordinator/agent
+ * Upon reaching the step where the coordinator is selecting an agent, Omniscript will make an additional call to fetch additional available agents based on the location service, augment with the agent assigned to show the 5 agents (data raptor) along with the additional agent search capability.
+ * [~arunkumar.gopalkrishnan@va.gov] Additional endpoint required to just provide the additional agents using the location service. The original Fetch service should only provide a proposed coordinator/agent as the capacity data will get stale.
+ * Upon confirmation and save, the ""Workbasket Capacity Assignment"" should be updated with assigning a  Case Team (based on Workbasket Assignment)
+ * Mark current co-ordinator task as completed
+ * Create new task for agent to review prior usage  https://jira.devops.va.gov/browse/LGYM-27006
+ * [~srikanth.vemula@va.gov] Add more comments on Event Log updates",,arunkumar.gopalkrishnan@va.gov,CAMRON.WALL@va.gov,cassidy.brown@va.gov,courtney.swenson@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,samuel.morrison@va.gov,stevie.moody@va.gov,,,,288000,288000,,0%,288000,288000,,,LGYSAH-5023,LGYBIZ-161,,LGYSAH-9026,,,LGYSAH-11643,,,,,LGYSAH-4984,LGYSAH-5029,LGYSAH-3439,LGYSAH-5001,LGYSAH-3101,LGYSAH-3247,LGYSAH-3256,LGYSAH-3403,LGYSAH-3417,,,,,,,,,,LGYSAH-3784,LGYSAH-4298,LGYSAH-4219,LGYSAH-1808,LGYSAH-6631,,LGYSAH-16091,LGYSAH-14267,LGYSAH-14263,LGYSAH-13147,LGYSAH-14511,LGYSAH-13672,LGYSAH-11643,LGYSAH-15623,LGYSAH-13347,LGYSAH-15182,LGYSAH-15805,LGYSAH-15812,LGYSAH-17166,,,,,,LGYSAH-6830,LGYSAH-4567,LGYSAH-6650,LGYSAH-7005,,,,,,,LGYSAH-7005,,"07/01/2024 09:03 AM;jenna.honeywell@va.gov;image-2024-07-01-08-03-12-446.png;https://jira.devops.va.gov/secure/attachment/791012/image-2024-07-01-08-03-12-446.png","07/01/2024 09:08 AM;jenna.honeywell@va.gov;image-2024-07-01-08-08-46-236.png;https://jira.devops.va.gov/secure/attachment/791019/image-2024-07-01-08-08-46-236.png","11/26/2024 01:54 PM;cassidy.brown@va.gov;image-2024-11-26-13-54-36-324.png;https://jira.devops.va.gov/secure/attachment/923028/image-2024-11-26-13-54-36-324.png",,,,,,,,,,,,"*AC 1 – Show best available Agents and confirm assignment*
+
+*AC 1.1: SAH Coordinators can view best available* *Agents based on assignment rules and confirm assignment*
+
+GIVEN the need for a SAH Coordinator to review Agent assignment to a case,
+
+{color:#de350b}WHEN {color}
+ * {color:#de350b}The ""Claim Review"" task is resolved with ""Is the claim sufficient and adequate for SAHSHA entitlement?"" = Yes per LGYSAH-3239{color}
+ * OR the ""IL Referral Review"" task is resolved with 1 or more checkboxes selected per LGYSAH-3278,
+
+THEN display
+ * Text ""Please select an agent to assign to the grant case. The Agents listed have been determined to be the best available based on assignment logic.""
+ ** Logic: 
+ *** LGYSAH-3247 Create and maintain work bucket assignment rules for SAH users
+ *** LGYSAH-3415 Assignment Automation | Assign Regions and Coordinators to newly created cases
+ * Read-only table
+ ** Columns: 
+ *** Agent Name 
+ *** Distance 
+ *** State
+ *** Active Cases 
+ *** Last Assigned Date
+ ** Rows: 
+ *** Shown by best available assignment logic in descending order
+ *** Show 5
+ * Dropdown labeled: ""Assigned Agent""
+ ** Dropdown shows Agent Names
+ ** Can only select one - required
+ * Display message: ""Submitting will resolve this task""
+ * ""Submit"" button 
+ ** Allow click once dropdown selection is made
+ ** On click, 
+ *** Resolve task 
+
+ 
+
+*AC 1.2: Utilize API to callout to the agents that were pre-selected for displaying to the Coordinator*
+
+GIVEN the need to display Agent information so the Coordinator can confirm Agent case assignment,
+
+WHEN the Coordinator accesses the Confirm Case Assignment workbucket task,
+
+THEN an API call will be utilized to display Agent information as laid out in AC 1.1",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Camron Wall - Mon Aug 04 14:42:28 EDT 2025 - [~Joe.Garcia5@va.gov] it definitely should be searchable. this would display all the agents.,,,,,,,,,,40.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuwon:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Coordinator Case Review,,,,,,,,,10/14/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3173038,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,959.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"06/25/2024 04:56 PM;CAMRON.WALL@va.gov;We should chat about this one with [~jenna.honeywell@va.gov] and see if there's duplication. At the very least I think there's some conflicting logic for assigning the coordinator > assigning the agent that we should workout with the business. I'll bring this up in our biz requirements call on 6/26.;;;","07/09/2024 10:58 AM;CAMRON.WALL@va.gov;Feedback:
+ * For AC 1.1,
+ ** update the GIVEN statement to reference completing the workbucket tasks of those names; just want to call out that its task completion that triggers it.
+ ** update the THEN statement verbiage to use the ""pre-selected"" verbiage from Stevie's agent case assignment ticket.
+ * For AC 2, rename the AC to not use ""reassign""; technically the case hasn't been assigned yet at this point;;;","07/12/2024 01:36 PM;samuel.morrison@va.gov;Technical notes for AC 1.1
+ * OmniScript Step containing a data table with fields as described
+ * Based on this functionality, LGYM-25309 is a back-end procedure to return up to 5 rows of Agent results with a distance calculation for each Agent
+ * If no rows are returned, this data table must be replaced with a lookup field for a manual Agent selection
+
+AC 1.2
+ * Simply states that this step initiates after the Confirm Case Assignment action within this process's OmniScript
+
+AC 2
+ * Additional step appears in branching scenario where selected Agent != previous Agent
+ * Allow action to change assignment or cancel (go to previous step)
+
+Overall, need further clarification on where LGYM-25309's functionality ends and LGYM-21814 begins, given both of them describe user input during the assignment process.;;;","07/19/2024 10:54 AM;samuel.morrison@va.gov;[~dawn.sangree@va.gov] [~arunkumar.gopalkrishnan@va.gov] [~stevie.moody@va.gov] tagging to give visibility on my technical notes. Let me know if you would like to discuss further on defining the input for this, vs. LGYM-25309 ;;;","08/06/2024 01:59 PM;samuel.morrison@va.gov;This week, we will collaborate on an integration procedure that will be used by this and other user stories.;;;","08/12/2024 11:26 AM;samuel.morrison@va.gov;This story has solutioning, but still depends on a configured connecting with AWS.;;;","09/23/2024 10:52 AM;cassidy.brown@va.gov;*Points*
+
+SF: 5
+
+Data: 1;;;","10/02/2024 01:30 PM;courtney.swenson@va.gov;I added my label, but minor changes below: 
+
+[~stevie.moody@va.gov] [~jenna.honeywell@va.gov]  AND indicate whether section 202 applies to the case in the Claim Review workbucket task from LGYM-24535   +One is calling workbucket 'Review Claim' and the other 'Claim Review'...just needs to be consistent.+  
+
+ 
+
+[~stevie.moody@va.gov]  The Agent information should display in a table with the columns: Agent Name, Distance, State, Active Cases, Last Assigned Date  +Change State to Region based on screenshot?+;;;","10/02/2024 02:01 PM;stevie.moody@va.gov;[~courtney.swenson@va.gov] I updated the places that mentioned ""Review Claim"" instead of ""Claim Review."" The text of the story is accurate for the columns displayed for the list of agents. The screenshot was an early example of what the system could look like for this task, and it was ultimately decided Region isn't needed.;;;","10/09/2024 01:21 PM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov] [~CAMRON.WALL@va.gov] 
+
+In the name of completionism, can the outcome in AC 2 be further clarified? The current ""on click"" description only applies to ""Cancel,"" but when ""Yes, Change Assignment"" is clicked, I assume the Agent is assigned to the Case and the task is closed;;;","10/09/2024 05:14 PM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov] 
+
+Per what I can remember/how it's written, clicking either will return them to table view. They can resolve the task from there (AC 1.1) by clicking a ""Confirm & Assign"" button.  Then, there are validations to determine what task to assign the Agent (laid out in LGYM-26938);;;","11/18/2024 02:17 PM;cassidy.brown@va.gov;[~CAMRON.WALL@va.gov] [~jenna.honeywell@va.gov]
+
+Was there a business reason to only return 5 recommended agents? 
+
+ 
+
+[~arunkumar.gopalkrishnan@va.gov] 
+
+Alternatively, is there a technical limitation so that we could only return 5 recommended agents? ;;;","11/18/2024 02:27 PM;CAMRON.WALL@va.gov;[~cassidy.brown@va.gov] 
+
+no strong justification; it was an arbitrary number that was selected
+
+cc [~jenna.honeywell@va.gov] [~arunkumar.gopalkrishnan@va.gov] ;;;","11/26/2024 01:39 PM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov] 
+[~CAMRON.WALL@va.gov] 
+[~amarendra.tummala@va.gov] 
+[~THANDEKA.NDLANGAMANDLA@va.gov] 
+[~Nish.Suchdev@va.gov] 
+[~patricia.andrews4@va.gov] 
+[~srikanth.vemula@va.gov] 
+[~cassidy.brown@va.gov]
+As discussed on the call, AWS will refer to the ""Remaining Capacity"" field on ""Workbasket Capacity Assignment"" table and if the remining capacity is >0, then we will consider the Agent as available. We will return the ""Remaining Capacity"" and ""LGY_Number_Of_Tasks_Assigned"" values for each agent.;;;","11/26/2024 01:55 PM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov] [~CAMRON.WALL@va.gov] 
+
+Please provide instruction verbiage for the screen
+
+!image-2024-11-26-13-54-36-324.png|width=748,height=289!
+
+Table will be read-only, and the user must select an Agent's name from the drop down underneath
+
+ 
+
+cc [~samuel.morrison@va.gov] ;;;","11/26/2024 02:47 PM;CAMRON.WALL@va.gov;[~cassidy.brown@va.gov] 
+
+""Please select an agent to assign an agent to assign to the grant case.""
+
+cc [~jenna.honeywell@va.gov] ;;;","11/26/2024 03:52 PM;jenna.honeywell@va.gov;[~CAMRON.WALL@va.gov] 
+
+""Please select an agent to assign to the grant case."" - 
+
+[~cassidy.brown@va.gov] [~samuel.morrison@va.gov] 
+
+For the dropdown, want to confirm functionality: 
+
+1) Order = show 5 Agents from table - matching table order, then alphabetical? 
+
+2) Can search be utilized to pull up a specific person in the dropdown? E.g. Coordinator knows there's an Agent they'd like to assign whose last name begins with Z. They can search and select them w/o scrolling through the full list.;;;","12/02/2024 03:34 PM;Sakif.Arpon@va.gov;[~jenna.honeywell@va.gov] [~CAMRON.WALL@va.gov] 
+
+GIVEN the need to override the SAH Agent pre-selected by the system to work a grant case,
+
+WHEN the SAH Coordinator selects the radio button for an Agent who is not the pre-selected Agent in the table described in AC 1.1.
+
+question: +Is the first agent on the table be considered to be pre-selected?+;;;","12/03/2024 03:26 PM;jenna.honeywell@va.gov;Edited to account for Salesforce capabilities per refinement discussion. Table remains but is read-only. Selection of Agent is done via a dropdown and not a selection on the table. 
+
+cc [~CAMRON.WALL@va.gov] [~cassidy.brown@va.gov] [~samuel.morrison@va.gov] [~Nish.Suchdev@va.gov] [~srikanth.vemula@va.gov] 
+
+FYI [~jennifer.spencer1@va.gov] 
+
+[~Sakif.Arpon@va.gov]  - see updated AC 1.1 ;;;","04/03/2025 02:55 PM;cassidy.brown@va.gov;[~arunkumar.gopalkrishnan@va.gov] 
+
+The getSahAgentList API needs to return these values
+ * Agent Name 
+ * Distance 
+ * State
+ * Agent Workbasket Assignment Id
+ ** Id of the Workbasket Assignment record (Salesforce Id preferred, but we can work with the Postgres Id too, just let us know)
+ * Coordinator User Id
+ ** from LGY_Workbasket_Assignment__c.SAH_Coordinator_User__c
+
+ 
+
+We do not need the assistant adaptation officer or adaptation officer attributes
+
+[~amarendra.tummala@va.gov] [~jayamaruthyraman.jaganathan@va.gov] [~krishnakrupal.bangaloresridhar@va.gov] ;;;","08/04/2025 02:38 PM;Joe.Garcia5@va.gov;[~CAMRON.WALL@va.gov] 
+
+just checking: is the plan for the dropdown ""Assigned Agent"" list to have all possible agents? If so, should it be searchable, or scroll and select is fine?;;;","08/04/2025 02:42 PM;CAMRON.WALL@va.gov;[~Joe.Garcia5@va.gov] it definitely should be searchable. this would display all the agents.;;;",,,
+"Assignment Automation | Assign Regions and Coordinators to newly created cases",LGYSAH-3415,3173037,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,4 Low,,Joe.Garcia5@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,05/02/2024 01:12 PM,02/02/2026 04:23 PM,12/17/2026 10:01 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_eventlog,estimate_done,intake_stories,oit_dor,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,wave3,Workflow&Integrations,,,"As an SAH user, I want new cases to be automatically assigned to a Region and Coordinator based on the distance between the Veteran's zip code and my assigned Agents' zip codes, so that the best available Coordinator is assigned to a case.
+----
+High-level Solution Notes (Arun 7/22)
+ # Property Address of the Veteran from the Person Record is used for identifying the Region.
+ # If the Property Address is not available, then use mailing address as the Default Address.
+ # The Region is assigned on the Case based on one of the above addresses.
+
+Solution Notes Added by Arun Gopalkrishnan on 08/27: 
+- Confirmed that AWS Location Services cannot be used for this solution by the security team of Brian Blake and Henrique. So we will use Google and other permissible Geo Libraries. 
+- Also confirmed from Camron that the Address that is provided in the Application supersede the address from SPR and if the application address field is blank, we will use the address from SPR.",,amarendra.tummala@va.gov,arunkumar.gopalkrishnan@va.gov,CAMRON.WALL@va.gov,cassidy.brown@va.gov,ciaran.slattery@va.gov,eric.petanovich@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,john.pope6@va.gov,stevie.moody@va.gov,,576000,576000,,0%,576000,576000,,,LGYSAH-5013,LGYSAH-5029,,LGYSAH-6703,LGYSAH-3101,,LGYSAH-8699,LGYSAH-6703,LGYSAH-11786,LGYSAH-11789,,LGYSAH-5031,LGYSAH-3535,LGYSAH-5147,,,,,LGYSAH-5005,LGYSAH-3239,LGYSAH-3150,LGYSAH-3293,LGYSAH-3213,LGYSAH-3464,LGYSAH-3770,,,,,LGYSAH-3836,LGYSAH-3913,LGYSAH-3841,LGYSAH-1644,,,LGYSAH-16028,LGYSAH-8699,LGYSAH-13734,LGYSAH-14271,LGYSAH-14712,LGYSAH-11786,LGYSAH-11789,LGYSAH-11801,LGYSAH-11808,LGYSAH-15648,LGYSAH-15958,LGYSAH-17020,,LGYSAH-5025,LGYSAH-3495,LGYSAH-5087,LGYM-24858,,LGYSAH-4716,LGYSAH-4635,LGYSAH-4813,LGYSAH-4713,LGYSAH-4429,LGYSAH-6499,LGYSAH-7005,LGYSAH-8723,LGYSAH-8728,LGYSAH-11765,LGYSAH-7005,,,,,,,,,,,,,,,,"*AC 1 - Assigning a Region to a case*
+
+*AC 1.1: System assigns a case to a region based on the Veteran's mailing state*
+
+Given a case is created in the system 
+
+When the Veteran's mailing address is not null and the Region is null
+
+Then the system will assign the Region to the case using the Veteran's mailing address and the following logic:
+ * Regions:
+ ** Match the state of the mailing address to the Region state jurisdiction defined in the enterprise settings (LGYSAH-3535)
+ * Else assign to CO
+
+*AC 1.2: Coordinator, AAO, AO, AD and CO can set the Region for a case*
+
+Given the need for cases to be assigned to the appropriate Region upon intake,
+
+When a Coordinator, AAO, AO, AD or CO access a case where Region is null,
+
+Then the system will allow the user to set the value of the Region field.
+
+ 
+
+*AC 2: Agent will be pre-selected for eventual case assignment* 
+
+*AC 2.1: Rule for calculating the best available Agent* 
+
+Given the need to pre-select Agents for assignment to a case,
+
+When the Region is assigned during case creation,
+
+Then the system will pre-select Agent to assign to the case based on the following criteria: 
+ # If user is inactive, do not assign new cases
+ # If unavailable to work for an extended period, do not assign new cases
+ # If grant is subsequent use and the grant property address (or mailing address) is the same, prioritize reassignment of same Agent as prior use(s) 
+ # Compare zip code-to-zip code distance between grant property address (or mailing address) and Agents' addresses
+ ## Use working address zip code on Agent's profile
+ ## Lower distance is preferred
+ ## Only calculate distance for Agent's where working address zip code <> null
+ # If closest Agent is at max work capacity, assign to Agent with next lowest distance
+ # If Agents are equidistant, assign to Agent with more capacity
+ # If an Agent cannot be pre-selected based on the business logic criteria, the Coordinator can manually select the Agent on the case.
+
+{color:#172b4d}*AC 2.2: System will calculate distance between Agents and Veteran*{color}
+
+Given I am a system working to calculate which Agent to pre-assign for assignment to a case,
+
+When the rules for best available Agent pre-assignment need to be evaluated, 
+
+Then I will make API calls to the geocoding API to calculate the distance between Agents reporting to that Coordinator and the Veteran's address using the working address zip code of the Agent and the mailing address zip code of the Veteran.
+
+*AC 3 - Assigning a Coordinator to a case*
+
+*AC 3.1: System assigns a case to a Coordinator based on the Case Team of the Agent pre-selected for the case*
+
+Given the need to assign Coordinators to cases for review,
+
+When an Agent is pre-selected for a case,
+
+Then assign the case to the user on the pre-selected Agent's Case Team with the Coordinator role.
+
+*AC 3.2: System places a case in a Coordinator queue when a Coordinator cannot be assigned automatically*
+
+Given the need to assign a Coordinator to review a case upon intake,
+
+When the system is unable to automatically assign a Coordinator to a case,
+
+Then the system will assign the case to a Coordinator queue accessible by all users in the Coordinator permission set.
+
+ 
+
+*AC 4 - Coordinator queue is notified of new cases in the queue and permitted to assign cases to themselves*
+
+*AC 4.1: System notifies Coordinator queue group when a new case enters the Coordinator queue*
+
+Given the need for timely intake of cases,
+
+When the system assigns a case to the Coordinator queue,
+
+Then the users in the Coordinator queue group will receive a notification for the case that entered the queue.
+
+*AC 4.2: System provides a function for Coordinators to assign cases from the Coordinator queue to a Coordinator*
+
+Given the need for a Coordinator to be assigned to cases in the Coordinator queue,
+
+When a Coordinator accesses a case assigned to the Coordinator queue,
+
+Then the system will allow the Coordinator to reassign the case from the Coordinator queue to a Coordinator.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Mon Feb 02 15:19:23 EST 2026 - all tests passed in QA,,,,,,,,,,47.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqs5j3:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,21.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Assignment Automation,,,,,,,,,11/11/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3173037,""testStatuses"":[]}",,,,,,,,,,,,,,Chitra.Patel@va.gov,,,,,,959.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"06/26/2024 09:22 AM;CAMRON.WALL@va.gov;Need to pull in the specific business rules from the confluence page.
+
+Let's chat through this logic though to make sure it makes sense still.;;;","06/28/2024 03:45 PM;stevie.moody@va.gov;In order to assign a region and a Coordinator based on that region, the ability for creating and maintaining regions in enterprise settings must be complete.;;;","07/09/2024 09:17 AM;CAMRON.WALL@va.gov;Feedback:
+ * I think the AC 5 set should also include the ability for the coordinators to assign the region. One scenario that a case could live here is in the edge case where neither the mailing address nor the property address are available. So if there's no state, then the region cannot be assigned either, resulting in it going directly to the CO. The coordinator should be able to reassign the region.;;;","07/10/2024 03:09 PM;CAMRON.WALL@va.gov;biz_feedback needed:
+ * How often does reassignment occur after determining the grant address? We want to confirm whether this assignment logic will be valuable for the business
+ ** if not enough value, ideally we rethink the assignment logic, as it is very complex and will be difficult to maintain 
+ * Are there any legal risks we need to consider if we're asking users to enter their working location zip code?;;;","07/11/2024 02:26 PM;CAMRON.WALL@va.gov;[~THANDEKA.NDLANGAMANDLA@va.gov] FYI;;;","07/15/2024 11:47 AM;CAMRON.WALL@va.gov;Business Feedback:
+ * Ensure we're not including inactive staff in the assignment rules
+ * Double check with labor and employment relations -> Follow up with Bridget
+ * The ""address"" that's provided on the 4555 is close enough to be considered for assignment of the Agent;;;","07/22/2024 01:00 AM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov]
+[~CAMRON.WALL@va.gov]
+I believe this has been solutioned.
+# Property Address of the Veteran from the Person Record is used for identifying the Region.
+# If the Property Address is not available, then use mailing address as the Default Address.
+# The Region is assigned on the Case based on one of the above addresses.;;;","07/23/2024 04:18 PM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] 
+
+How would the maintenance efforts change if the region assignment rule was simplified to remove the Virginia Counties check and only refer to the list of region jurisdiction as defined in the enterprise settings [LGYM-21930] Create and maintain groups of regions and their associated users - VA DTE Jira?
+
+I ran a query and the scenarios where that would be relevant is around 0.2% of the time. Here's the result of the query:
+||TABLE_NAME||Count||
+|Total Grant Cases|71396|
+
+|VA Counties|130|
+
+So I'm considering we connect with the business and if we can keep this simple. Let me know if this would make a significant difference. (ping me offline if you need to chat);;;","07/23/2024 04:40 PM;stevie.moody@va.gov;[~CAMRON.WALL@va.gov] Feedback on the consolidation?;;;","07/24/2024 09:39 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] -note: I'd like to discuss this one with you.-
+
+nvm, discussed with the business about the state=VA counties;;;","07/24/2024 01:01 PM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] FYI, we spoke with the business and we do not need to include the logic for the counties for the regions;;;","08/27/2024 02:14 PM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov]
+[~CAMRON.WALL@va.gov]
+[~Nish.Suchdev@va.gov]
+[~srikanth.vemula@va.gov]
+[~THANDEKA.NDLANGAMANDLA@va.gov]
+
+Should the Address that is provided in the Application supersede the address from SPR and if the application address field is blank, we will use the address from SPR?;;;","09/17/2024 10:09 AM;amarendra.tummala@va.gov;[~CAMRON.WALL@va.gov] , This is regarding AC2.1 bullet 4. *Compare zip code-to-zip code* distance between grant property address (or mailing address) and Agents' addresses.
+
+Here are we calculating distance from Veteran's zip code to Agent's zip code or Veteran's mailing address to Agent's mailing address?;;;","09/27/2024 04:41 PM;CAMRON.WALL@va.gov;[~amarendra.tummala@va.gov] 
+
+The Agent's will have a zip code value on their profile, we want to use this value.
+
+For the veteran, use the zip code of the mailing address.
+
+Calculate the linear distance between these zip codes.;;;","11/26/2024 12:54 PM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov] 
+
+[~CAMRON.WALL@va.gov] 
+
+[~amarendra.tummala@va.gov] 
+
+[~THANDEKA.NDLANGAMANDLA@va.gov] 
+
+[~Nish.Suchdev@va.gov] 
+
+[~patricia.andrews4@va.gov] 
+
+[~srikanth.vemula@va.gov] 
+
+[~hailey.cho@va.gov] 
+Need More information on calculating the Available Capacity and Available for Work factor for Agents (Workbasket Capacity Assignment). 
+
+The Enterprise Settings (LGYSAH-3247) has the following 3 fields, but no values for it:
+ * Unavailable to Work
+ * Extended Period
+ * Maximum Capacity;;;","11/26/2024 01:20 PM;CAMRON.WALL@va.gov;answered in refinement call 
+
+[~arunkumar.gopalkrishnan@va.gov] [~jenna.honeywell@va.gov] [~amarendra.tummala@va.gov] ;;;","11/26/2024 01:31 PM;arunkumar.gopalkrishnan@va.gov;[~stevie.moody@va.gov] 
+[~CAMRON.WALL@va.gov] 
+[~amarendra.tummala@va.gov] 
+[~THANDEKA.NDLANGAMANDLA@va.gov] 
+[~Nish.Suchdev@va.gov] 
+[~patricia.andrews4@va.gov] 
+[~srikanth.vemula@va.gov] 
+As discussed on the call, AWS will refer to the ""Remaining Capacity"" field on ""Workbasket Capacity Assignment"" table and if the remining capacity is >0, then we will consider the Agent as available. We will return the ""Remaining Capacity"" and ""LGY_Number_Of_Tasks_Assigned"" values for each agent.;;;","01/08/2025 02:12 PM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov] [~stevie.moody@va.gov] 
+
+Can we remove AC 1.3 from this story? I think the event log is covered in LGYSAH-3464
+
+ 
+
+[~julie.haswell@va.gov]  ;;;","01/09/2025 11:11 AM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov]  Yes, event log creation is covered in LGYSAH-3464 and AC 1.3 is redundant - removed. 
+
+FYI [~jennifer.spencer1@va.gov] 
+
+cc [~julie.haswell@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] ;;;","01/12/2025 12:06 PM;eric.petanovich@va.gov;[~jose.cruz10@va.gov] FYI, please see below about event log AC being removed;;;","04/07/2025 06:02 PM;ciaran.slattery@va.gov;Moving back to Code Review - blocked from testing due to incomplete SPR integration [~eric.petanovich@va.gov] [~sarah.mason-stprix@va.gov] ;;;","05/05/2025 10:04 AM;john.pope6@va.gov;[~cassidy.brown@va.gov] , [~ciaran.slattery@va.gov] this is partially blocked (AC 1.1) by defect LGYSAH-6703, is there a specific blocked label I should assign? Do we have an update on the AWS work needed to accomplish the Region auto-assignment logic?;;;","07/25/2025 01:58 PM;Joe.Garcia5@va.gov;[~CAMRON.WALL@va.gov] 
+
+For AC 1.1
+ * Regions:
+ ** Match the state of the mailing address to the Region state jurisdiction defined in the enterprise settings (LGYSAH-3535)
+ * Else assign to CO
+
+Are we assuming ""assign to CO"" is equivalent to assign to the SAH Central Office Queue? Makes sense to me,  just want to verify that is intended;;;","07/25/2025 02:01 PM;CAMRON.WALL@va.gov;[~Joe.Garcia5@va.gov] that is correct. 
+
+Since the Regions should cover all of the US territories, then the expectation is that the CO queue would be assign _because_ the address is for OCONUS and is overseas.;;;","02/02/2026 03:19 PM;Joe.Garcia5@va.gov;all tests passed in QA;;;"
+"Grant Case Processing: Intake | Assign RLCs to newly created cases",LGYSAH-3291,3796069,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,4 Low,,Isaac.Nguyen1@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,09/10/2024 03:51 PM,12/22/2025 02:42 PM,12/17/2026 10:01 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,blocked_eventlog,blocked_fetchPerson,estimate_done,intake_stories,oit_dor,po_dor,po_ready,solution_ready,spr_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,"As an SAH user, I want new cases to be automatically assigned to an RLC based on the state of the veteran's mailing address and the jurisdiction of the RLC.
+----
+ ",,CAMRON.WALL@va.gov,cassidy.brown@va.gov,courtney.swenson@va.gov,eric.petanovich@va.gov,Isaac.Nguyen1@va.gov,jennifer.spencer1@va.gov,,,,,,144000,144000,,0%,144000,144000,,,,,,LGYSAH-9026,,,LGYM-53280,LGYSAH-11677,LGYSAH-11678,LGYSAH-16843,,,,,,,,,LGYSAH-4349,LGYSAH-3150,LGYSAH-3239,LGYSAH-3293,,,,,,,,LGYSAH-4264,LGYSAH-4265,LGYSAH-1876,LGYSAH-1650,,,LGYSAH-16036,LGYM-53280,LGYSAH-16843,,,,,,,,,,,LGYSAH-7372,,,,,LGYSAH-6070,LGYSAH-6072,LGYSAH-6074,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1 - Assigning an RLC to a case*
+
+*AC 1.1: System assigns a case to a RLC based on the Veteran's mailing state*
+
+Given a case is created in the system 
+
+When the Veteran's mailing address is not null and the RLC is null
+
+Then the system will assign the RLC to the case using the Veteran's mailing address and the following logic:
+ * RLC:
+ ** Match the state of the mailing address to the RLC state jurisdiction defined in for the VHB org
+ * Else assign to CO queue for determination
+
+*AC 1.2: System places a case in a CO queue when an RLC cannot be assigned*
+
+Given the need to assign a RLC to a case upon intake,
+
+When the system is unable to automatically assign a RLC to a case,
+
+Then the system will assign the case to a CO queue accessible by all users in the Central Office permission set.
+
+*AC 1.3: Coordinator, AAO, AO, AD and CO can set the RLC for a case*
+
+Given the need for cases to be assigned to the appropriate RLC upon intake,
+
+When a Coordinator, AAO, AO, AD or CO access a case,
+
+Then the the system will allow the user to edit the value of the RLC field.
+
+ ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Camron Wall - Tue Mar 04 12:25:46 EST 2025 - [~jennifer.spencer1@va.gov]&nbsp; I'm moving what was AC 1.4 to it's own user story under the Events Epic LGYSAH-3044: *AC 1.4: Audit log record tracked whenever the value of the RLC field is changed* Given the need to know when an RLC is changes on a case, When the value for RLC is set or changed, Then the system will create an audit log record with the following values:&nbsp; * Case = lookup to&nbsp;_Case_ that initiated the event log record * Name =&nbsp;_auto-number, format: SAH-Log-00000_ * Event Description = RLC Assigned * Event User = lookup to&nbsp;_User_ who changed the field value * Event Date/Time = date/time when the field value changed &nbsp;",,,,,,,,,,19.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqmae7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Assignment Automation,,,,,,,,,11/07/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3796069,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,828.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/18/2024 02:18 PM;julie.haswell@va.gov;NOTE: not having this field exist yet is blocking Conditional Approval stories. Field added to Grant Case, API: LGY_SAH_Regional_Loan_Center__c
+
+[~CAMRON.WALL@va.gov];;;","09/25/2024 10:45 AM;cassidy.brown@va.gov;*Points*
+
+SF + Test: 5
+
+Data: 3;;;","10/10/2024 06:43 PM;jennifer.spencer1@va.gov;*PO_DOR Review:*  [~cassidy.brown@va.gov]  /  [~CAMRON.WALL@va.gov]  What is {color:#DE350B}""VHB""{color} in AC1.1?;;;","10/11/2024 09:21 AM;cassidy.brown@va.gov;[~jennifer.spencer1@va.gov]  ""VHB org"" refers to the Salesforce environment. RLC jurisdictions will be stored in Salesforce, like Regions were in LGYM-21930
+
+ 
+
+[~jenna.honeywell@va.gov] ;;;","12/13/2024 03:36 PM;courtney.swenson@va.gov;[~CAMRON.WALL@va.gov]  [~ciaran.slattery@va.gov] Need test scenarios before oit_dor;;;","03/04/2025 11:42 AM;eric.petanovich@va.gov;[~CAMRON.WALL@va.gov]  86 ac 1.4;;;","03/04/2025 12:25 PM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] 
+
+I'm moving what was AC 1.4 to it's own user story under the Events Epic LGYSAH-3044:
+
+*AC 1.4: Audit log record tracked whenever the value of the RLC field is changed*
+
+Given the need to know when an RLC is changes on a case,
+
+When the value for RLC is set or changed,
+
+Then the system will create an audit log record with the following values: 
+ * Case = lookup to _Case_ that initiated the event log record
+ * Name = _auto-number, format: SAH-Log-00000_
+ * Event Description = RLC Assigned
+ * Event User = lookup to _User_ who changed the field value
+ * Event Date/Time = date/time when the field value changed
+
+ ;;;",,,,,,,,,,,,,,,,,,
+Create and maintain work bucket assignment rules for SAH users,LGYSAH-3247,3226177,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,azahidur.rahman@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,05/22/2024 10:19 AM,10/28/2026 01:31 PM,12/17/2026 10:01 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,enterprise_settings,estimate_done,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,waiting_reapproval,Workflow&Integrations,"As a platform admin, I want to be able to configure work bucket assignment rules so that the system can leverage those rules to accurately assign work bucket tasks.",,arianne.brown@va.gov,arunkumar.gopalkrishnan@va.gov,dawn.sangree@va.gov,eric.petanovich@va.gov,kamanashis.nath@va.gov,stevie.moody@va.gov,sunetra.parnaik@va.gov,,,,,,,,,,,,,LGYSAH-4984,,,,,,LGYSAH-15982,LGYSAH-15010,LGYSAH-16426,LGYSAH-15850,LGYSAH-15999,,,,,,,,LGYSAH-5005,LGYSAH-5023,LGYSAH-5029,LGYSAH-3239,LGYSAH-5001,LGYSAH-3101,LGYSAH-3424,LGYSAH-3150,LGYSAH-3201,LGYSAH-3293,LGYSAH-3213,LGYSAH-2305,LGYSAH-1723,LGYSAH-2814,LGYSAH-2799,,,LGYSAH-8603,LGYSAH-11691,LGYSAH-15850,LGYSAH-15982,LGYSAH-15983,LGYSAH-18191,LGYSAH-17146,LGYSAH-17150,,,,,,LGYSAH-5025,LGYSAH-3495,,,LGYSAH-16426,LGYSAH-4611,LGYSAH-4904,LGYSAH-13768,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: A logged in SAH Admin user can access {color:#00875a}Workbasket Assignments{color} for SAH users*
+
+Given I am a logged in SAH Admin user,
+
+When I click on {color:#00875a}Workbasket Assignments{color},
+
+Then I can:
+ * indicate {color:#00875a}when {color}a user will be out of office {color:#00875a}so the system may check/uncheck the ""Available"" flag for the user{color}
+ * set the number of days that constitute an ""Extended Period""
+ * set the number that represents the maximum capacity for active {color:#00875a}workbaskets{color}
+ * set the Region assigned to a user
+
+*AC 2: System will not assign {color:#00875a}workbaskets {color}to users when {color:#00875a}Available = false{color} or when a user's active assigned {color:#00875a}workbaskets {color}are at the maximum capacity allowed*
+
+Given I am a system with access to the {color:#00875a}Workbasket Assignments{color} and SAHSHA app
+When I am triggered to create a {color:#00875a}workbasket{color}
+Then I will not assign any {color:#00875a}workbaskets {color}to users where:
+ * {color:#00875a}Available = false {color}for the user
+ * the user's number of active {color:#00875a}workbaskets {color}is equal to their maximum capacity
+
+ 
+
+*Solutioning Notes (Sangree - 7-20-24)*
+
+1) What are the trigger points here, for instance, we know this will occur off platform when coordinator is assigned.  When coordinator assigns agent is one.  Are there any other times?
+
+2) The fields needed to mark someone unavailable already exist.  Need to make sure SAH has the proper permissions to see and set them for the appropriate SAH employees.  Workbasket Assignment should be part of the SAH console application for appropriate employees.
+
+3) In SF, PPM uses the business rule engine to make these assignments.  We know this will have some off platform calculation that will not use the same business logic. Will we then use change data capture to keep the data up to date in Postgres? (M Fuller//Thandekka/Arun discussion needed).
+
+4) SF Business Rules Engine can be called via API.  Discuss with Arun if this would be easier than what is being planned off platform since we've already used for PPM.
+
+5) Document out of office functionality in User Management Confluence page.  Enhance the workbasket assignment confluence page with details about off platform use.
+
+ ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3138,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Fri Apr 04 17:14:58 EDT 2025 - [~jennifer.spencer1@va.gov] I've added the waiting_reapproval label to this story. It was updated to reflect the implemented solution, which uses a shared Workbasket Assignment object. [~cassidy.brown@va.gov]&nbsp;[~ciaran.slattery@va.gov]&nbsp;[~kamanashis.nath@va.gov]&nbsp;[~sarah.mason-stprix@va.gov]&nbsp;[~CAMRON.WALL@va.gov]&nbsp;[~MADOUSSOU.DOSSO@va.gov]&nbsp;",,,,,,,,,,34.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnus93:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,08/19/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3226177,""testStatuses"":[]}",,,,,,,,,,,,,,kamanashis.nath@va.gov,,,,,,939.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/20/2024 11:10 AM;dawn.sangree@va.gov;[~srikanth.vemula@va.gov] Please map this one out.  Basic features already exist, need to document the flow SAH will use and additional work needed to support it.;;;","03/11/2025 11:57 AM;cassidy.brown@va.gov;[~stevie.moody@va.gov] 
+
+AC 2 ""When I am triggered to create a work bucket task . . .""
+
+Does this refer to initial agent assignment to a case? Or are we supposed to check agent availability every time a new task is created on a case?
+
+ 
+
+[~arunkumar.gopalkrishnan@va.gov] 
+
+Does the getSahAgentList process (e.g. in LGYSAH-3424) factor in the Available flag on Workbasket Assignment?;;;","03/11/2025 01:38 PM;arunkumar.gopalkrishnan@va.gov;[~cassidy.brown@va.gov] [~amarendra.tummala@va.gov] 
+
+We are not using the available flag, but using the following condition as discussed previously:
+
+- Remaining Capacity (LGY_Remaining_Capacity__c) is GREATER than Zero (>0) ;;;","03/11/2025 02:07 PM;stevie.moody@va.gov;[~cassidy.brown@va.gov] this is for assignment to a case. ;;;","03/11/2025 02:13 PM;cassidy.brown@va.gov;[~arunkumar.gopalkrishnan@va.gov] does that logic need to be updated to accommodate AC 2? 
+{quote}[The system] will not assign any work bucket tasks to users where:
+ * the status of a user is ""unavailable for work""{quote}
+i.e., LGY_Available__c = false;;;","03/13/2025 05:04 PM;sunetra.parnaik@va.gov;[~cassidy.brown@va.gov] 
+
+Do you think do we need to work on the AC2?;;;","03/14/2025 10:53 AM;arunkumar.gopalkrishnan@va.gov;[~cassidy.brown@va.gov] [~amarendra.tummala@va.gov] 
+
+The following check will be added to the logic and design.
+
+The value for Workbasket_Assignment.LGY_Available__c = 'Y' for the Agent to be considered as available.;;;","03/14/2025 11:16 AM;cassidy.brown@va.gov;[~sunetra.parnaik@va.gov] AC #2 will be handled by AWS when they send the list of Agents, so no Salesforce work needed;;;","03/31/2025 11:43 AM;arianne.brown@va.gov;[~sunetra.parnaik@va.gov] As an SAH Admin user in QA, I am unable to uncheck the ""Available"" check box in order to set the user status as unavailable for work. ;;;","03/31/2025 01:24 PM;eric.petanovich@va.gov;hey [~arianne.brown@va.gov] if the admin sets the out of office dates to TODAY the available for work checkbox will be updated to FALSE. we re used part of the solution from the work PPM had already created in the system. if they truly need a checkbox where they can toggle the available option directly we will have to create a different solution;;;","04/03/2025 08:44 PM;kamanashis.nath@va.gov;I am working on this story ;;;","04/04/2025 05:14 PM;stevie.moody@va.gov;[~jennifer.spencer1@va.gov] I've added the waiting_reapproval label to this story. It was updated to reflect the implemented solution, which uses a shared Workbasket Assignment object.
+
+[~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] [~kamanashis.nath@va.gov] [~sarah.mason-stprix@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] ;;;",,,,,,,,,,,,,
