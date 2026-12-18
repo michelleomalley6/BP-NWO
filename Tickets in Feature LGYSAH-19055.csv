@@ -1,0 +1,758 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Cloners),Inward issue link (Cloners),Inward issue link (Cloners),Outward issue link (Cloners),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Depends On),Outward issue link (Depends On),Inward issue link (Issue split),Outward issue link (Issue split),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Inward issue link (Relates),Outward issue link (Relates),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tracks Requirement),Attachment,Attachment,Attachment,Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+"Grant Case Processing: Conditional Approval | Generate Suitability to Adapt Letter",LGYSAH-3580,3715439,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/08/2024 03:45 PM,09/10/2026 04:49 PM,12/16/2026 03:02 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,conditional_approval_stories,DemoSet4,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,"As an SAH Agent, I would like the system to generate a suitability to adapt letters and send to the Veteran via their preferred contact method in order to inform them that their property meets requirements for adaptation.",,arianne.brown@va.gov,ashley.pontiff@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,julie.haswell@va.gov,melyssa.dehart@va.gov,stevie.moody@va.gov,sunetra.parnaik@va.gov,,,,144000,144000,,0%,144000,144000,,,LGYBIZ-226,,,LGYSAH-3537,LGYSAH-3197,LGYSAH-8768,LGYSAH-8803,LGYSAH-8814,LGYSAH-14714,LGYSAH-3368,,,LGYSAH-3325,LGYSAH-10823,LGYSAH-10822,LGYSAH-7953,LGYSAH-10937,LGYSAH-10938,LGYSAH-10941,LGYSAH-10942,,,,LGYSAH-3566,,,,LGYSAH-4019,LGYSAH-2434,LGYSAH-4129,LGYSAH-1701,,LGYSAH-13810,LGYSAH-14153,LGYSAH-14179,,LGYSAH-8925,LGYSAH-8878,LGYSAH-10823,LGYSAH-10822,LGYSAH-10753,LGYSAH-10937,LGYSAH-10938,LGYSAH-10941,LGYSAH-10942,LGYSAH-11299,LGYSAH-16915,LGYSAH-13802,LGYSAH-11443,LGYSAH-10142,,LGYSAH-5640,LGYSAH-5664,LGYSAH-7982,,,,,,,LGYSAH-7969,,,,,,,,,,,,,,,,,,"*AC 1: Generate Suitability to Adapt Letter when Property Suitability Study passes*
+
+GIVEN the need to send a letter to a veteran informing them that their property is suitable to adapt,
+
+WHEN the ""Property Suitability"" task is resolved with ""Is the property suitable for adaptation?"" = Yes per LGYSAH-3566
+
+THEN
+ * Generate the Suitability to Adapt Letter:
+ ** [[approved] Letter: Suitability to Adapt Letter_Template.docx (sharepoint.com|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B98B1137D-18FC-49D4-9F6E-DFFEA5182B84%7D&file=Suitability%20to%20Adapt%20Letter_Template.docx&action=default&mobileredirect=true]
+ ** Email: [[approved] Suitability to Adapt Letter_Template – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/2%20-%20Conditional%20Approval/%5Breviewed%5D%20Suitability%20to%20Adapt%20Letter_Template%20--%20email.docx?d=w0a7cd7360d154c478564f937766066fb&csf=1&web=1&e=A5V099]
+ * The following fields are used to generate the letter:
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {color:#172b4d}{Property_Suitability_Assessment_Date}{color}
+{color:#172b4d}= ""Property Suitability Completed Date"" per LGYSAH-3566 AC 3.2 or LGYSAH-3197 AC 4.1{color}
+
+ * 
+ ** {Property_Observations}= ""Property Observations"" from LGYSAH-3566
+
+ * 
+ ** {SAH_Agent_Phone_Number}
+ *** {Ext_ Number}
+ ** {SAH_Agent_Email}
+ ** {SAH_Agent_Name}
+ * The system will send the suitability to adapt letter to the Veteran via their preferred contact method
+
+ 
+
+*AC 2: Save the generated Letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN a Suitability to Adapt Letter is generated,
+
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** File name: \{Veteran First Name} \{Veteran Last Name} Suitability to Adapt Letter.pdf
+ ** {color:#00875a}Category=Feasibility Data{color}
+ ** {color:#00875a}Type=Suitability to Adapt{color}",,,,,,Dependency of  LGYM-23540,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Thu May 01 15:12:41 EDT 2025 - CR created and approved in response to UAT finding by the business - changes applied to story and child SF task (LGYSAH-10142) created to implement changes. FYI&nbsp;[~cassidy.brown@va.gov]&nbsp;[~eric.petanovich@va.gov]&nbsp;[~ciaran.slattery@va.gov] [~max.prown@va.gov] [~julie.haswell@va.gov] [~Nathan.Alvarez@va.gov]&nbsp;",,,,,,,,,,38.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnux1r:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/17/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3715439,""testStatuses"":[]}",,,,,,,,,,,,,,Nathan.Alvarez@va.gov,,,,,,860.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/11/2024 10:08 AM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov]
+
+1. in the letter template:
+{quote}In Reply Refer to: 339/339 
+{quote}
+Is the number hard coded or dynamic? I see they are different in different templates. Is it related to the RLC?
+
+ 
+
+2. Do the users need to preview the letter before it is sent?
+
+3. for {VA Observation Free Text}  and other ""free text"" variables, where does the user enter that text?
+
+4. Handbook for Design link: Should the full URL be included in the letter (especially for the sake of paper mail recipients)?;;;","09/16/2024 03:30 PM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov] 
+ # Changed the letter template to make it a dynamic field
+ # No
+ # Discussed this Friday and we can pull in text from text boxes on tasks.  Updated this story to indicate as such and added a line to LGYM-23540 to include a text box from which that free text can be pulled
+ # Keep full URL (confirmed w/ business on 9/16 call);;;","09/18/2024 12:46 PM;julie.haswell@va.gov;[~jenna.honeywell@va.gov] there is a field in the letter template called  {Property_Suitability_Inspection_Date} - where does this come from? The Tasks? 
+[~cassidy.brown@va.gov];;;","09/18/2024 01:04 PM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] [~cassidy.brown@va.gov] 
+
+I think that field got added to the template later so I just adjusted the story to include it. 
+
+There are two potential dates to pull depending on whether the property suitability is completed concurrently with the interview or not.  They do come from the tasks and I linked the relevant other stories.  Lmk if I need to make other adjustments/if this is feasible to pull into the template.;;;","09/23/2024 01:43 PM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov]  In Suitability to Adapt letter,  where does these fields(
+
+{Enclosure/CC}:  
+
+{VA_form}   
+
+) come from?
+
+ ;;;","09/24/2024 11:35 AM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov] 
+
+In Suitability to adapt letter, where does this come from \{Enclosure/CC}:
+{VA_form}?;;;","09/24/2024 12:43 PM;jenna.honeywell@va.gov;[~sunetra.parnaik@va.gov] 
+
+Just spoke to Julie about this - the field does not make sense in the context of the letter since there are no additional forms/letters/documents being sent with this letter.  The Handbook for Design is mentioned, but not sent additionally.  I removed the field from the template;;;","09/30/2024 12:02 PM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] [~sunetra.parnaik@va.gov] [~james.bryant21@va.gov] 
+
+Note: just edited AC 2.  Changed: 
+
+Category=Letters ---> Document Category = Feasibility Data
+
+Type=Suitability to Adapt ---> Document Type = Suitability to Adapt;;;","12/06/2024 05:10 PM;stevie.moody@va.gov;* Updated \{VA_Observation} to \{Property_Observations} to have consistent language. 
+ * Fixed an incorrect field reference
+ ** ""Property Suitability Assessment Date"" per LGYM-21827 AC 5 changed to ""Initial Interview Date"" per LGYM-21827 AC 5;;;","02/19/2025 02:31 PM;arianne.brown@va.gov;Updated the following fields to reflect what is on the template: 
+ * Changed \{State} to \{State Abbreviation}
+
+ * Changed \{Current Date} to \{Date}
+
+ * Deleted \{SAH_Agent_Signature}
+
+[~sarah.mason-stprix@va.gov] [~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","04/24/2025 11:53 AM;ashley.pontiff@va.gov;[~jenna.honeywell@va.gov][~CAMRON.WALL@va.gov][~jennifer.spencer1@va.gov] AC1: Letter field generation for (Property Suitability Inspection Date) Then Property_Suitability_Inspection_Date = ""Initial Interview Date"" per LGYM-21827 AC 5 appears should be updated to state resolution of ""Complete Interview Task"" then date from AC2 as that would be the interview completed date where as the one reference above appears to be just the schedule date.  Also, the second population of this case if notated as coming from OR ""Property Suitability Assessment Date"" per LGYM-21828 AC 4.2 but that is only a scheduled date in that story. We need the actual completed date of property suitability and I could not find it and put a question in LGYSAH-3566 and LGYSAH3197. ;;;","04/25/2025 10:40 AM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov]  Change Request DSO-357222 created to capture a property suitability completion date to use to populate this date field. 
+
+cc [~CAMRON.WALL@va.gov] [~jennifer.spencer1@va.gov] ;;;","05/01/2025 03:12 PM;jenna.honeywell@va.gov;CR created and approved in response to UAT finding by the business - changes applied to story and child SF task (LGYSAH-10142) created to implement changes.
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~max.prown@va.gov] [~julie.haswell@va.gov] [~Nathan.Alvarez@va.gov] ;;;",,,,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | Generate Conditional Approval Denial Letter - IL",LGYSAH-3506,3834251,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,subbaramaiah.rayani@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,09/24/2024 01:31 PM,09/10/2026 04:58 PM,12/16/2026 03:03 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked,conditional_approval_stories,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,requirements_change,ss_dep,template_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,"As an SAH Agent, I would like the system to generate a conditional approval denial letter and send to the Veteran via their preferred contact method in order to inform them that their grant has been denied.  [Chapter 4, Section 5(d)]",,arianne.brown@va.gov,ashley.pontiff@va.gov,azahidur.rahman@va.gov,CAMRON.WALL@va.gov,Isaac.Nguyen1@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,madhuri.singh1@va.gov,stevie.moody@va.gov,,,,,,,,,,,LGYDSO-4519,LGYDSO-4543,LGYBIZ-226,LGYSAH-5109,LGYSAH-8768,LGYSAH-8810,LGYSAH-8814,,,,,,LGYSAH-3325,LGYSAH-10723,LGYSAH-11192,LGYSAH-11191,,,,,,,,,,,,LGYSAH-4146,LGYSAH-2539,LGYSAH-1972,LGYSAH-3736,LGYSAH-8681,LGYSAH-14153,LGYSAH-14187,LGYSAH-14179,,LGYSAH-11191,LGYSAH-10723,LGYSAH-11192,LGYSAH-17749,,,,,,,,,,,LGYSAH-9072,LGYSAH-4480,LGYSAH-7961,,,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Generate IL Conditional Approval Denial Letter*
+
+GIVEN the need to send a letter to a veteran inform them that their grant case is denied during the Conditional Approval status
+
+WHEN
+ * Grant Type = IL 
+ * {color:#172b4d}AND ( The ""VR&E Conditional Approval Denial Review""  task is resolved with ""Do you concur with LGY's decision to deny this grant?"" = Yes per LGYSAH-3632{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Generate the IL Initial Conditional Approval Denial Letter:
+ ** {color:#172b4d} Letter:{color} [[approved] Initial Conditional Approval Denial IL Template.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/Denials/%5Bapproved%5D%20Initial%20Conditional%20Approval%20Denial%20IL%20Template.docx?d=wbaf442cc71904513a171ab1f236e9941&csf=1&web=1&e=1Fp3zt]
+ ** Email: [[approved] Initial Conditional Approval Denial IL – email|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/Denials/%5Bapproved%5D%20Initial%20Conditional%20Approval%20Denial%20IL%20--%20email.docx?d=we025bdcad98b4f06b30a92eef0744bcd&csf=1&web=1&e=N1bwfU]
+ * The following fields are used to generate the letter:
+ ** {State Abbreviation}
+ ** {Grant_Number}
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {What We Decided} =
+ *** If denial is based on property suitability ({color:#00875a}LGYSAH-3566 or LGYSAH-3617{color})
+ **** The nature and condition of the proposed housing unit are not suitable to meet your current and proposed residential living needs.
+ *** If denial is based on prior use review (LGYSAH-3403): 
+
+ * 
+ ** 
+ *** 
+ **** You have exceeded the usages or; 
+ **** Dollar limitations prescribed by §§ 36.4402(b)(c)(d) and 36.4403. 
+ ** {color:#172b4d}{Denial_Rationale_from_Denial_Task} ={color}
+ *** {color:#172b4d}If denial is based on ""VR&E Conditional Approval Denial Review"" task =  ""Provide rationale for decision"" text from LGYSAH-3632{color}
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403):{color}
+ **** {color:#172b4d}Our system indicated and the Staff verified that you have reached the maximum grant usage prescribed in *§§* 36.4402(d) and 36.4403.{color}
+ ** {color:#172b4d}{What Is Needed to Reverse Our Decision?}  = {color}
+ *** {color:#172b4d}If denial is based on property suitability (LGYSAH-3566 or LGYSAH-3617{color})
+ **** The nature and condition of the proposed housing unit are suitable to meet your current and proposed residential living needs
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403): {color}
+ **** {color:#172b4d}You have not exceeded the usage or dollar limitations prescribed by §§ 36.4402(d) and 36.4403. {color}
+ ** {User Name}
+ ** {User Title}
+ ** {Authorized Representative for Appeals Name}
+
+ * The system will send the letter to the Veteran via their preferred contact method
+
+ 
+
+*AC 2: Save the generated letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN an IL Initial Conditional Approval Denial Letter is generated,
+
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** File name: \{Veteran First Name} \{Veteran Last Name} IL Initial Conditional Approval Denial Letter.pdf
+ ** {color:#00875a}Category=Grant Approval Data{color}
+ ** Type= IL Conditional Approval Denial
+
+ 
+
+*AC 3: Send appeals information* 
+
+GIVEN Veterans have the right to appeal denials, 
+
+WHEN
+ * Grant Type = IL 
+ * {color:#de350b}AND ( The ""VR&E Conditional Approval Denial Review""  task is resolved with ""Do you concur with LGY's decision to deny this grant?"" = Yes per LGYM-27069{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Send appeals information [form|https://confluence.devops.va.gov/display/VAExternal/Letters%2C+Forms%2C+and+Other+Documents+-+SAHSHA?preview=/132388117/144620133/VA%20Form%2020-0998.pdf] 20-0998 to the Veteran via their preferred contact method",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Mon Feb 02 14:53:20 EST 2026 - all tests passed in UAT or QA,,,,,,,,,,25.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqsdov:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/10/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3834251,""testStatuses"":[]}",,,,,,,,,,,,,,subbaramaiah.rayani@va.gov,,,,,,813.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/24/2024 03:01 PM;jenna.honeywell@va.gov;[~oscar.hines@va.gov] The existing conditional approval denial is specific to SAH - we need another version that includes language and citations relevant to IL.  The letter is very similar to the letters used for SC and HLR denials based on conditional approval.;;;","09/25/2024 09:11 AM;CAMRON.WALL@va.gov;[~jenna.honeywell@va.gov] please create a RAID item to track the action item on creating this letter and link it to this story;;;","09/25/2024 10:23 AM;jenna.honeywell@va.gov;[~CAMRON.WALL@va.gov] RAID item already exists - LGYM-30095;;;","10/04/2024 02:35 PM;madhuri.singh1@va.gov;[~CAMRON.WALL@va.gov] letter template missing ;;;","01/16/2025 05:24 PM;jenna.honeywell@va.gov;Per Oscar, this denial letter with appeal rights should be sent if an Agent finds that a Veteran has met maximum dollar/usage limits during intake. Currently, the sending of this letter is not triggered by these maximum limits and denial on that basis does not include a mechanism to populate the free text portion of this letter.
+
+In addition, the edited letter provided does not mention medical feasibility which is a potential reason for sending this letter. 
+
+This story is pending further discussion with the business and likely will be changed.
+
+FYI [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] ;;;","02/12/2025 12:01 PM;stevie.moody@va.gov;Letter templates updated in story with approved templates. ;;;","02/19/2025 03:42 PM;arianne.brown@va.gov;Updated following fields to reflect what is on the template: 
+ * Deleted \{Mailing_Routing_Code}
+ * Changed \{Letter_Created_Date} to \{Date}
+ * Added \{Reviewed Documents} 
+ * Deleted \{RLC_Name}
+ * Deleted \{RLC_Mailing_Address_Block}
+ * Deleted \{RLC_Station_Email}
+ * Deleted \{SAH_Agent_Signature}
+ * Added \{Authorized Representative for Appeals Name}
+
+ 
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","03/28/2025 02:04 PM;jenna.honeywell@va.gov;Edited task per approved Change Request DSO-353490:
+ * Edited trigger for letter/appeals documentation to include the prior use review task 
+ * Edited letter fields to include prior use language 
+
+Please ensure that changes are incorporated into dev and test scenarios
+
+cc [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~subbaramaiah.rayani@va.gov] [~azahidur.rahman@va.gov] ;;;","04/07/2025 02:59 PM;jenna.honeywell@va.gov;Linked CR DSO-353504 approved. AC 1 updated accordingly to ensure \{What_We_Decided} and \{What_Is_Needed_to_Reverse_Our_Decision?} fields generate correctly  [~jennifer.spencer1@va.gov] 
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~subbaramaiah.rayani@va.gov] [~azahidur.rahman@va.gov] ;;;","04/11/2025 10:16 AM;ashley.pontiff@va.gov;[~jenna.honeywell@va.gov][~CAMRON.WALL@va.gov] [~jennifer.spencer1@va.gov]Per the demo yesterday it was brought up reference the conditional approval letters (denial/approval) that these stories are written AC 1: last bullet the system will send the letter to the Veteran via their preferred contact method. Based on the demo this needs to be updated to capture if preferred is mail then a prompt to agent to download and print the letter will occur and then if the preferred is email the system sends the email and then have the AC2 show if any of the fields are different for email. ;;;","04/11/2025 02:09 PM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov] You'll see this throughout the letter stories - they typically just reference sending correspondence via the Veteran's preferred method. We do have this task: https://jira.devops.va.gov/browse/LGYSAH-3529 to account for letter mailing.  It will be triggered if a letter is generated and the preferred contact method is Paper Mail
+
+cc [~CAMRON.WALL@va.gov] [~jennifer.spencer1@va.gov] ;;;","02/02/2026 02:53 PM;Joe.Garcia5@va.gov;all tests passed in UAT or QA;;;",,,,,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | Generate Conditional Approval Letter - IL",LGYSAH-3419,3846689,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,kamanashis.nath@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,09/30/2024 10:50 AM,09/10/2026 04:59 PM,12/16/2026 03:03 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,conditional_approval_stories,DemoSet4,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,solutioning_needed,ss_dep,template_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,"As an SAH Agent, I would like the system to generate a conditional approval letter and send to the Veteran via their preferred contact method in order to keep them informed of the status of their grant.  [Chapter 4, Section 5(h)]",,arianne.brown@va.gov,azahidur.rahman@va.gov,jenna.honeywell@va.gov,madhuri.singh1@va.gov,,,,,,,,,,,,,,,,LGYBIZ-226,,,LGYSAH-5133,LGYSAH-8768,LGYSAH-8814,,,,,,,,LGYSAH-7873,LGYSAH-7874,LGYSAH-14993,LGYSAH-14394,,,,,,,,,LGYSAH-3368,,LGYSAH-2417,LGYSAH-3786,LGYSAH-1673,LGYSAH-3923,,LGYSAH-14153,LGYSAH-14179,,,LGYSAH-7787,LGYSAH-7874,LGYSAH-7873,LGYSAH-8925,LGYSAH-10028,LGYSAH-11454,LGYSAH-13803,LGYSAH-18041,,,,,,,,LGYSAH-4624,LGYSAH-7558,LGYSAH-7654,LGYSAH-7653,,,,,,LGYSAH-7969,,,,,,,,,,,,,,,,,,"*AC 1: Generate IL Conditional Approval Letter*
+
+GIVEN the need to send a letter to a veteran informing them that their grant has been conditionally approved,
+
+WHEN
+ * Grant Type = IL
+ * {color:#172b4d}( (AND ""Coordinator Conditional Approval Review"" is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617{color}
+ ** {color:#172b4d}AND Grant Case.Section 202 = false) {color}
+ * {color:#172b4d}OR ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540 ) {color}
+ * {color:#172b4d}AND ""Paper Mail"" selected per LGYSAH-3537 AC 4,{color}
+
+THEN
+ * Generate the IL Conditional Approval Letter: [[approved] IL Conditional Approval Template.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B1C1A1EA4-60D0-4AB5-A977-B5F2F6D8B3E4%7D&file=%5Breviewed%5D%20IL%20Conditional%20Approval%20Template.docx&action=default&mobileredirect=true]
+ * The following fields are used to generate the letter:
+ ** {Date}
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Veteran Full Name}
+ ** {Veteran Mailing Address Block}
+ ** {SAH Agent Phone}
+ ** {SAH Agent Email}
+ ** {SAH Agent Name}
+ * Once generated, allow Agent to mail & send per LGYSAH-3529
+ 
+
+*AC 2: Generate IL Conditional Approval Email*
+
+GIVEN the need to send a letter to a veteran informing them that their grant has been conditionally approved,
+
+WHEN
+ * Grant Type = IL
+ * ( (AND ""Coordinator Conditional Approval Review"" is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617
+ * AND Grant Case.Section 202 = false)
+ * OR ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540 )
+ * AND ""Electronic"" selected per LGYSAH-3537 AC 4,
+
+THEN
+ * Generate the IL Conditional Approval email: [[approved] IL Conditional Approval Template – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B5FC0425E-2852-44E2-8A00-47D646461FCE%7D&file=%5Breviewed%5D%20IL%20Conditional%20Approval%20Template%20--%20email.docx&action=default&mobileredirect=true]
+ * The following fields are used to generate the body of the email:
+ ** {Veteran Full Name}
+ ** {SAH Agent Phone}
+ ** {SAH Agent Email}
+ ** {SAH Agent Name}
+ * Once generated, send to Veteran via email
+
+ 
+
+*AC 3: Save the generated correspondence to the grant case*
+
+GIVEN the system has generated the IL Conditional Approval Letter
+
+THEN
+ * Save to the grant case
+ ** IF letter generated per AC 1, 
+ *** Save as document and display in Files tab
+ *** Set the following for the document
+ **** Document Name: \{Veteran First Name} \{Veteran Last Name} IL Conditional Approval Letter.pdf
+ **** Category: Grant Approval Data
+ **** Type: Conditional Approval
+ ** IF email generated per AC 2, 
+ *** Save as email and display in Correspondence tab",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Arianne Brown - Thu Feb 20 12:55:29 EST 2025 - Updated following fields to reflect what is on the template:&nbsp; AC 1 * Changed \{Current Date} to \{Date} * Deleted \{SAH Agent Signature} {color:#172b4d}AC 2{color} * Deleted \{SAH Agent Signature} &nbsp; [~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,28.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqu9nj:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/16/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3846689,""testStatuses"":[]}",,,,,,,,,,,,,,kamanashis.nath@va.gov,,,,,,807.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"10/04/2024 02:39 PM;madhuri.singh1@va.gov;[~CAMRON.WALL@va.gov] letter template missing ;;;","12/19/2024 04:52 PM;jenna.honeywell@va.gov;Story edited 
+ * Approved letter template received from business 12/18 - added for both letter and email generation scenarios
+ * Added email generation (new AC 2) to account for decision to use letter content as the body of emails
+ * Edited AC 3 to account for saving emails;;;","02/20/2025 12:55 PM;arianne.brown@va.gov;Updated following fields to reflect what is on the template: 
+
+AC 1
+ * Changed \{Current Date} to \{Date}
+
+ * Deleted \{SAH Agent Signature}
+
+{color:#172b4d}AC 2{color}
+ * Deleted \{SAH Agent Signature}
+
+ 
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | Generate Conditional Approval Letter - AH/PH",LGYSAH-3368,3715465,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,laila.gulshan@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/08/2024 04:00 PM,09/10/2026 05:00 PM,12/16/2026 03:03 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked,conditional_approval_stories,DemoSet4,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,requirements_change,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,waiting_reapproval,Workflow&Integrations,"As an SAH Agent, I would like the system to generate a conditional approval letter and send to the Veteran via their preferred contact method in order to keep them informed of the status of their grant.  [Chapter 4, Section 5(h)]",,arianne.brown@va.gov,azahidur.rahman@va.gov,jenna.honeywell@va.gov,julie.haswell@va.gov,laila.gulshan@va.gov,,,,,,,144000,144000,,0%,144000,144000,,,LGYSAH-3590,LGYBIZ-226,,LGYSAH-8768,LGYSAH-8814,,,,,,,,LGYSAH-3580,LGYSAH-10906,LGYSAH-14394,LGYSAH-14631,LGYSAH-14721,,,,,,,LGYSAH-3540,LGYSAH-3617,,LGYSAH-3419,LGYSAH-4033,LGYSAH-2211,LGYSAH-3914,LGYSAH-1391,,LGYSAH-14153,LGYSAH-14179,,,LGYSAH-8925,LGYSAH-12604,LGYSAH-11311,LGYSAH-11336,LGYSAH-11444,LGYSAH-14631,LGYSAH-14721,LGYSAH-11656,LGYSAH-17750,,,,,,,LGYSAH-4715,LGYSAH-4781,LGYSAH-7744,LGYSAH-10952,,,,,,LGYSAH-7969,"09/20/2024 10:48 AM;julie.haswell@va.gov;conditional-approval-letter-date-address-spacing.png;https://jira.devops.va.gov/secure/attachment/864104/conditional-approval-letter-date-address-spacing.png","08/08/2024 04:31 PM;jenna.honeywell@va.gov;image-2024-08-08-16-31-03-364.png;https://jira.devops.va.gov/secure/attachment/825847/image-2024-08-08-16-31-03-364.png","09/24/2024 12:52 PM;jenna.honeywell@va.gov;image-2024-09-24-11-52-14-549.png;https://jira.devops.va.gov/secure/attachment/866478/image-2024-09-24-11-52-14-549.png",,,,,,,,,,,,,,,"*AC 1.1: Generate AH Conditional Approval Letter*
+
+GIVEN the need to send a letter to a veteran informing them that their grant has been conditionally approved,
+
+WHEN
+ * Grant Type = AH
+ * {color:#172b4d}( (AND ""Coordinator Conditional Approval Review"" is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617{color}
+ ** {color:#172b4d}( AND Grant Case.Section 202 = false{color}
+ ** {color:#de350b}OR (Grant Case.Section 202 = true AND grant is not first time use){color} ) )  
+ * OR ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540 )
+ * {color:#172b4d}AND ""Paper Mail"" selected per LGYSAH-3537 AC 4{color}
+
+THEN
+ * Generate the AH Conditional Approval Letter: [approved] [AH Conditional Approval Template.docx (sharepoint.com)|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B961C73E8-0E65-4A48-AF89-8573C9B4EDAC%7D&file=AH%20Conditional%20Approval%20Template.docx&action=default&mobileredirect=true]
+ * The following fields are used to generate the letter:
+ ** {Date}
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Veteran Full Name}
+ ** {Veteran Mailing Address Block}
+ ** {SAH Agent Phone Number}
+ ** {Ext Number}
+ ** {SAH Agent Email}
+ ** {SAH Agent Name}
+ * Once generated, allow Agent to mail & send per LGYSAH-3529
+
+ 
+
+*AC 1.2: Generate AH Conditional Approval Email*
+
+GIVEN the need to send an email to a veteran informing them that their grant has been conditionally approved,
+
+WHEN
+Grant Type = AH
+ * {color:#172b4d}( (AND ""Coordinator Conditional Approval Review"" is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617{color}
+ ** ( {color:#172b4d}AND Grant Case.Section 202 = false{color}
+ ** {color:#ff0000}OR (Grant Case.Section 202 = true AND grant is not first time use){color} ) )
+ * {color:#172b4d}OR ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540 ){color}
+ ** * {color:#172b4d}AND ""Electronic"" selected per LGYSAH-3537 AC 4{color}
+THEN
+ * Generate the AH Conditional Approval email: [[approved] AH Conditional Approval Template – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7BF7A42B87-4F50-4F10-8C91-5411E12B298B%7D&file=%5Breviewed%5D%20AH%20Conditional%20Approval%20Template%20--%20email.docx&action=default&mobileredirect=true]
+ * The following fields are used to generate the letter
+ ** {Veteran Full Name}
+ ** {SAH Agent Phone Number}
+ ** {Ext Number}
+ ** {SAH Agent Email}
+ ** {SAH Agent Name}
+ * Once generated, send to Veteran via email
+
+*AC 2.1: Generate PH Conditional Approval Letter*
+
+GIVEN the need to send a letter to a veteran informing them that their grant has been conditionally approved,
+
+WHEN
+ * Grant Type = PH
+{color:#172b4d}* ( (AND ""Coordinator Conditional Approval Review"" is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3617{color}
+{color:#172b4d}**( AND Grant Case.Section 202 = false{color}
+ ** {color:#de350b}OR (Grant Case.Section 202 = true AND grant is not first time use){color} ) ) 
+{color:#172b4d}* OR ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = Yes per LGYSAH-3540 ) {color}
+ ** THEN
+ * Generate the PH Conditional Approval Letter
+ ** Letter: [approved] [PH Conditional Approval_template.docx (sharepoint.com)|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B38803F56-FF17-4F52-9E4D-26E3E4692A46%7D&file=PH%20Conditional%20Approval_template.docx&action=default&mobileredirect=true]
+ ** Email: [[approved] PH Conditional Approval_template – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/2%20-%20Conditional%20Approval/%5Breviewed%5D%20PH%20Conditional%20Approval_template%20--%20email.docx?d=wd52c64127de34c9f82c505207fac9b61&csf=1&web=1&e=jDZCK4]
+ * The following fields are used to generate the letter:
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {SAH_Agent_Phone_Number}
+ *** {Ext_Number}
+ ** {SAH_Agent_Email}
+ ** {SAH_Agent_Name}
+ * The system will send the letter to the Veteran via their preferred contact method
+
+ 
+
+*AC 3: Save the generated letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN any of the below letters are generated
+ * AH Conditional Approval Letter
+ * PH Conditional Approval Letter
+
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** File name: \{Veteran First Name} \{Veteran Last Name} \{Grant Type} Conditional Approval Letter.pdf 
+ ** {color:#00875a}Category=Grant Approval Data{color}
+ ** {color:#00875a}Type=Conditional Approval{color}",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Wed Apr 02 14:31:14 EDT 2025 - [~jennifer.spencer1@va.gov] Text added (in red) to include a trigger for letters to send when section 202 = true AND grant is not first time use.&nbsp; The CO review task is triggered only if section 202 = true AND grant is a first time use.&nbsp; Otherwise Coordinator approval is sufficient and will trigger the sending of an approval letter. These letters were previously triggered on Coordinator approval when section 202 = false.&nbsp; This did not account for a scenario where section 202 = true AND grant is not a first time use.&nbsp; Please update dev and test cases as needed. FYI&nbsp;[~cassidy.brown@va.gov]&nbsp;[~eric.petanovich@va.gov]&nbsp;&nbsp;[~ciaran.slattery@va.gov]&nbsp;[~CAMRON.WALL@va.gov]&nbsp;[~MADOUSSOU.DOSSO@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~azahidur.rahman@va.gov]&nbsp;",,,,,,,,,,32.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnux27:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/29/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3715465,""testStatuses"":[]}",,,,,,,,,,,,,,subbaramaiah.rayani@va.gov,,,,,,860.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/20/2024 10:48 AM;julie.haswell@va.gov;[~jenna.honeywell@va.gov] Not sure how particular we are on spacing but let me know if this is accurate:
+
+ !conditional-approval-letter-date-address-spacing.png|thumbnail! ;;;","09/24/2024 12:52 PM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] looked at the original letter from the VA Sharepoint and the spacing seems to match
+
+
+
+!image-2024-09-24-11-52-14-549.png|width=582,height=157!;;;","09/30/2024 02:04 PM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] [~desiree.sims@va.gov] [~azahidur.rahman@va.gov] 
+
+Note: removed AC 3 (Generate IL Conditional Approval Letter) because letter template does not currently exist - created new story LGYM-30347 .
+
+Changed the below in AC 3 (formerly AC 4):
+
+Document Category = Letters ---> Document Category = Grant Approval Data;;;","02/19/2025 02:58 PM;arianne.brown@va.gov;Updated the following fields to reflect what is on the template: 
+
+AC 1.1
+ * Changed \{Current Date} to \{Date}
+ * Changed \{State} to \{State Abbreviation}
+ * Deleted \{SAH Agent Signature}
+
+AC 1.2
+ * Deleted \{SAH Agent Signature}
+
+AC 2.1
+ * Changed \{Current Date} to \{Date}
+ * Changed \{State} to \{State Abbreviation}
+ * Deleted \{SAH Agent Signature}
+
+ 
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] 
+
+ ;;;","03/19/2025 10:59 AM;laila.gulshan@va.gov;Letter Generation in Salesforce is not Developed yet. Julie Haswell working on it;;;","04/02/2025 02:31 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] Text added (in red) to include a trigger for letters to send when section 202 = true AND grant is not first time use. 
+
+The CO review task is triggered only if section 202 = true AND grant is a first time use.  Otherwise Coordinator approval is sufficient and will trigger the sending of an approval letter. These letters were previously triggered on Coordinator approval when section 202 = false.  This did not account for a scenario where section 202 = true AND grant is not a first time use. 
+
+Please update dev and test cases as needed.
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov]  [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~azahidur.rahman@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | Generate Conditional Approval Denial Letter - SHA",LGYSAH-3347,3834250,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,jenna.honeywell@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,09/24/2024 01:30 PM,09/10/2026 05:00 PM,12/16/2026 03:03 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,Blocked,conditional_approval_stories,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,requirements_change,solutioning_needed,ss_dep,template_needed,testscenarios_done,VHB_PHASE_1,waiting_reapproval,Workflow&Integrations,"As an SAH Agent, I would like the system to generate a conditional approval denial letter and send to the Veteran via their preferred contact method in order to inform them that their grant has been denied.  [Chapter 4, Section 5(d)]",,arianne.brown@va.gov,ashley.pontiff@va.gov,azahidur.rahman@va.gov,CAMRON.WALL@va.gov,jenna.honeywell@va.gov,julie.haswell@va.gov,laila.gulshan@va.gov,madhuri.singh1@va.gov,stevie.moody@va.gov,,,,,,,,,,,LGYDSO-4519,LGYDSO-4543,LGYBIZ-226,LGYSAH-5137,LGYSAH-8768,LGYSAH-8814,LGYSAH-8810,,,,,,LGYSAH-3325,LGYSAH-10906,LGYSAH-14394,LGYSAH-14584,,,,,,,,,,,,LGYSAH-3938,LGYSAH-2024,LGYSAH-3858,LGYSAH-2934,LGYSAH-8680,LGYSAH-14153,LGYSAH-14154,LGYSAH-14179,LGYSAH-14186,LGYSAH-14584,LGYSAH-11316,LGYSAH-17753,,,,,,,,,,,,LGYSAH-9072,LGYSAH-4915,LGYSAH-7793,,,,,,,,,"03/21/2025 04:30 PM;julie.haswell@va.gov;image-2025-03-21-16-30-40-352.png;https://jira.devops.va.gov/secure/attachment/1026700/image-2025-03-21-16-30-40-352.png",,,,,,,,,,,,,,,,,"*AC 1: Generate SHA Conditional Approval Denial Letter*
+
+GIVEN the need to send a letter to a veteran inform them that their grant case is denied during the Conditional Approval status
+
+WHEN
+ * Grant Type = AH
+ * {color:#172b4d}AND ( The ""AAO Denial Review"" task is resolved with ""Can conditional approval be granted if additional information is provided? = No per LGYSAH-3528{color}
+ * {color:#172b4d}OR The ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = ""No, deny grant""{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Generate the SHA Initial Conditional Approval Denial Letter:
+ ** Letter: [[approved] Initial Conditional Approval Denial SHA|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/Denials/%5Bapproved%5D%20Initial%20Conditional%20Approval%20Denial%20SHA.docx?d=w594f05d5cfbb4db09ce25209dcaed35d&csf=1&web=1&e=bfCaC4]
+ ** Email: [[approved] Initial Conditional Approval Denial SHA – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/Denials/%5Bapproved%5D%20Initial%20Conditional%20Approval%20Denial%20SHA%20--%20email.docx?d=w4e8925ef739f4069839736102731fe94&csf=1&web=1&e=6QvfpV]
+ * The following fields are used to generate the letter:
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {color:#de350b}{What We Decided} ={color} 
+*** If denial is based on intent to reside (LGYSAH-3280, LGYSAH-3617, or LGYSAH-3540):
+ *** 
+ **** {color:#172b4d}The individual is *+not+* residing in, or reasonably intends to continue residing in a housing unit owned by the individual or a member of the individual's family; or{color}
+ **** If the individual's housing unit is to be constructed or purchased, the individual *+does not+* intend to reside in, or reasonable +*does not*+ intend to reside in a housing unit purchased by the individual or a member of the individual's family.
+ *** If denial is based on prior use review (LGYSAH-3403): 
+ **** You have exceeded the usages or; 
+ **** Dollar limitations prescribed by §§ 36.4402(b)(c)(d) and 36.4403. 
+ ** {color:#172b4d}{Denial_Rationale_from_Denial_Task} ={color}
+ *** {color:#172b4d}If denial is based on ""AAO Denial Review"" task =  ""Provide rationale for decision"" text from LGYSAH-3528{color}
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403):{color}
+ **** {color:#172b4d}Our system indicated and the Staff verified that you have reached the maximum grant usage prescribed in *§§* 36.4402(d) and 36.4403.{color}
+ ** {color:#de350b}{What Is Needed to Reverse Our Decision?}  = {color}
+ *** If denial is based on intent to reside ({color:#00875a}LGYSAH-3280, LGYSAH-3617, or LGYSAH-3540{color}):
+ **** The individual is residing in and reasonably intends to continue residing in a housing unit owned by the individual or a member of the individual's family; or
+ **** {color:#172b4d}If the individual's housing unit is to be constructed or purchased, the individual will be residing in and reasonably intends to continue residing in a housing unit purchased by the individual or a member of the individual's family{color}
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403): {color}
+ **** {color:#de350b}You have not exceeded the usage or dollar limitations prescribed by §§ 36.4402(d) and {color}{color:#172b4d}36.4403{color}. 
+ ** {User Name}
+ ** {User Title}
+ ** {Authorized_Representative_For_Appeals_Name}
+ * The system will send the letter to the Veteran via their preferred contact method
+
+ 
+
+*AC 2: Save the generated letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN an SHA Initial Conditional Approval Denial Letter is generated,
+
+THEN
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** File name: \{Veteran First Name} \{Veteran Last Name} SHA Initial Conditional Approval Denial Letter.pdf
+ ** Category=Grant Approval Data
+ ** Type = SHA Conditional Approval Denial
+
+ 
+
+*AC 3: Send appeals information* 
+
+GIVEN Veterans have the right to appeal denials, 
+
+WHEN
+ * Grant Type = AH
+ * {color:#de350b}AND ( The ""AAO Denial Review"" task is resolved with ""Can conditional approval be granted if additional information is provided? = No per LGYSAH-3528{color}
+ * {color:#172b4d}OR The ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = ""No, deny grant""{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Send appeals information [form|https://confluence.devops.va.gov/display/VAExternal/Letters%2C+Forms%2C+and+Other+Documents+-+SAHSHA?preview=/132388117/144620133/VA%20Form%2020-0998.pdf] 20-0998 to the Veteran via their preferred contact method",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Thu Apr 24 15:18:09 EDT 2025 - [~ashley.pontiff@va.gov] Updated WHEN statements in AC 1 and AC 3 to reflect CO denial cc [~CAMRON.WALL@va.gov]&nbsp;",,,,,,,,,,27.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqsdnz:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/04/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3834250,""testStatuses"":[]}",,,,,,,,,,,,,,james.bryant21@va.gov,,,,,,813.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/25/2024 09:11 AM;CAMRON.WALL@va.gov;[~jenna.honeywell@va.gov] please create a RAID item to track the action item on creating this letter and link it to this story;;;","09/25/2024 10:23 AM;jenna.honeywell@va.gov;[~CAMRON.WALL@va.gov] RAID item already exists - LGYM-30096;;;","09/25/2024 10:24 AM;jenna.honeywell@va.gov;[~oscar.hines@va.gov] The existing conditional approval denial is specific to SAH - we need another version that includes language and citations relevant to SHA.  The letter is very similar to the letters used for SC and HLR denials based on conditional approval.;;;","10/04/2024 02:32 PM;madhuri.singh1@va.gov;[~CAMRON.WALL@va.gov] letter template missing ;;;","01/16/2025 05:24 PM;jenna.honeywell@va.gov;Per Oscar, this denial letter with appeal rights should be sent if an Agent finds that a Veteran has met maximum dollar/usage limits during intake. Currently, the sending of this letter is not triggered by these maximum limits and denial on that basis does not include a mechanism to populate the free text portion of this letter.
+
+In addition, the edited letter provided does not mention medical feasibility which is a potential reason for sending this letter. 
+
+This story is pending further discussion with the business and likely will be changed.
+
+FYI [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] ;;;","02/12/2025 12:42 PM;stevie.moody@va.gov;Updated story to add links to approved letter template.;;;","02/19/2025 03:31 PM;arianne.brown@va.gov;Updated following fields to reflect what is on the template: 
+ * Deleted \{SAH_Agent_Name}
+ * Added \{User Name}
+ * Added \{User Title}
+ * Added {Denial_Rationale_from_Denial_Task
+ * Added \{Authorized_Representative_For_Appeals_Name}
+
+ 
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","03/19/2025 02:17 PM;laila.gulshan@va.gov;Letter Generation in Salesforce is not Developed yet. Can't verify letter content in Salesforce [~julie.haswell@va.gov]  working on it;;;","03/21/2025 04:32 PM;julie.haswell@va.gov;[~arianne.brown@va.gov] [~stevie.moody@va.gov] 
+
+We have an issue with the File Name. Due to some these denial letters not having a differentiating ""task"" (AH/PH) we have to make a single template with conditional formatting. Unfortunately we can't use conditional formatting for File/Attachment names.
+
+Because there is no field that says PH = SAH and AH = SHA, we currently are not able to make the File name:  \{Veteran First Name} \{Veteran Last Name} *SHA* Initial Conditional Approval Denial Letter.pdf but we can do  \{Veteran First Name} \{Veteran Last Name} *AH* Initial Conditional Approval Denial Letter.pdf
+
+Would this be okay?
+
+!image-2025-03-21-16-30-40-352.png|width=818,height=401!
+
+cc: [~jose.cruz10@va.gov] ;;;","03/21/2025 04:58 PM;stevie.moody@va.gov;[~julie.haswell@va.gov] I'd like to get a better understanding of the limitations and possible solutions for this. Can we discuss it on the next refinement call?
+
+cc: [~arianne.brown@va.gov] [~jose.cruz10@va.gov] ;;;","03/21/2025 05:06 PM;julie.haswell@va.gov;[~stevie.moody@va.gov] Yeah, we can talk about it at SolRef™. I mayyyybe have a solution, and it'll solve another issue for me. But I need to think on it over the weekend.
+cc: [~arianne.brown@va.gov][~jose.cruz10@va.gov];;;","03/28/2025 02:01 PM;jenna.honeywell@va.gov;Edited task per approved Change Request DSO-353490:
+ * Edited trigger for letter/appeals documentation to include the prior use review task 
+ * Edited letter fields to include prior use language 
+
+Please ensure that changes are incorporated into dev and test scenarios
+
+Additionally, removed reference to fields filling based on medical feasibility and property suitability denials. Change Request DSO-353494 was approved to restrict medical feasibility to PH grants only so the language was not needed in this AH letter. Property suitability is not a task that is ever triggered for an AH case so that language was also not needed. [~jennifer.spencer1@va.gov] FYI
+
+cc [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~azahidur.rahman@va.gov] ;;;","04/07/2025 02:52 PM;jenna.honeywell@va.gov;Linked CR DSO-353504 approved. AC 1 updated accordingly to ensure \{What_We_Decided} and \{What_Is_Needed_to_Reverse_Our_Decision?} fields generate correctly  [~jennifer.spencer1@va.gov] 
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~azahidur.rahman@va.gov] ;;;","04/24/2025 02:49 PM;ashley.pontiff@va.gov;[~jenna.honeywell@va.gov][~CAMRON.WALL@va.gov] under AC1 WHEN just need to add OR the ""CO Conditional Approval 202 Task"" LGYSAH-3540 is resolved with.....;;;","04/24/2025 03:18 PM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov] Updated WHEN statements in AC 1 and AC 3 to reflect CO denial
+
+cc [~CAMRON.WALL@va.gov] ;;;",,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | Generate Conditional Approval Denial Letter - SAH",LGYSAH-3325,3714092,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,laila.gulshan@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,08/08/2024 12:19 PM,09/10/2026 05:01 PM,12/16/2026 03:03 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked,conditional_approval_stories,estimate_done,letter,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,requirements_change,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,"As an SAH Agent, I would like the system to generate a conditional approval denial letter and send to the Veteran via their preferred contact method in order to inform them that their grant has been denied.  [Chapter 4, Section 5(d)]",,arianne.brown@va.gov,ashley.pontiff@va.gov,azahidur.rahman@va.gov,CAMRON.WALL@va.gov,jenna.honeywell@va.gov,jennifer.spencer1@va.gov,jose.cruz10@va.gov,julie.haswell@va.gov,laila.gulshan@va.gov,sunetra.parnaik@va.gov,,144000,144000,,0%,144000,144000,,,LGYDSO-4519,LGYDSO-4543,LGYBIZ-226,LGYSAH-6446,LGYSAH-8768,LGYSAH-8810,LGYSAH-8814,,,LGYSAH-3580,LGYSAH-3347,LGYSAH-3506,LGYSAH-3528,LGYSAH-10094,LGYSAH-10934,LGYSAH-10939,LGYSAH-10906,LGYSAH-10908,LGYSAH-10088,LGYSAH-14394,LGYSAH-14636,LGYSAH-14584,LGYSAH-14643,LGYSAH-3528,LGYSAH-3632,,,LGYSAH-3918,LGYSAH-2547,LGYSAH-3843,LGYSAH-1926,LGYSAH-8676,LGYSAH-13811,LGYSAH-14153,LGYSAH-14179,,LGYSAH-10094,LGYSAH-10939,LGYSAH-10906,LGYSAH-10908,LGYSAH-10934,LGYSAH-10088,LGYSAH-14628,LGYSAH-11450,LGYSAH-14629,LGYSAH-14636,LGYSAH-14643,LGYSAH-14791,LGYSAH-16382,,LGYSAH-9072,LGYSAH-4453,LGYSAH-6672,LGYSAH-6673,LGYSAH-7774,LGYSAH-7769,LGYSAH-7746,LGYSAH-7955,LGYSAH-9998,LGYSAH-10000,,"09/19/2024 02:10 PM;sunetra.parnaik@va.gov;image-2024-09-19-11-10-30-136.png;https://jira.devops.va.gov/secure/attachment/862785/image-2024-09-19-11-10-30-136.png","09/19/2024 02:12 PM;sunetra.parnaik@va.gov;image-2024-09-19-11-12-23-509.png;https://jira.devops.va.gov/secure/attachment/862786/image-2024-09-19-11-12-23-509.png","09/19/2024 02:15 PM;sunetra.parnaik@va.gov;image-2024-09-19-11-15-37-791.png;https://jira.devops.va.gov/secure/attachment/862793/image-2024-09-19-11-15-37-791.png","09/19/2024 05:54 PM;jenna.honeywell@va.gov;image-2024-09-19-16-54-04-154.png;https://jira.devops.va.gov/secure/attachment/863602/image-2024-09-19-16-54-04-154.png","09/19/2024 05:54 PM;jenna.honeywell@va.gov;image-2024-09-19-16-54-28-353.png;https://jira.devops.va.gov/secure/attachment/863601/image-2024-09-19-16-54-28-353.png","09/19/2024 01:52 PM;julie.haswell@va.gov;screenshot-1.png;https://jira.devops.va.gov/secure/attachment/862938/screenshot-1.png",,,,,,,,,,,,"*AC 1: Generate SAH Conditional Approval Denial Letter*
+
+GIVEN the need to send a letter to a veteran inform them that their grant case is denied during the Conditional Approval status
+
+WHEN
+ * {color:#172b4d}Grant Type = PH{color}
+ * {color:#172b4d}AND ( The ""AAO Denial Review"" task is resolved with ""Can conditional approval be granted if additional information is provided? = No per LGYSAH-3528{color}
+ * {color:#172b4d}OR The ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = ""No, deny grant""{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Generate the SAH Initial Conditional Approval Denial Letter:
+ ** Letter: [approved] [Initial Conditional Approval Denial.docx (sharepoint.com)|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B594F05D5-CFBB-4DB0-9CE2-5209DCAED35D%7D&file=Initial%20Conditional%20Approval%20Denial.docx&wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&action=default&mobileredirect=true]
+ ** Email: [https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7B3D1A0062-6E81-4EC1-B417-A73641F51B5D%7D&file=%5BPENDING%5D%20Initial%20Conditional%20Approval%20Denial%20SAH%20--%20email.docx&action=default&mobileredirect=true]
+ * The following fields are used to generate the letter:
+ ** {State Abbreviation}
+ ** {Grant_Number}
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {color:#172b4d}{What_We_Decided} = {color}
+ *** {color:#172b4d}If denial is based on medical feasibility (LGYSAH-3516, LGYSAH-3617, or LGYSAH-3540):{color}
+ **** {color:#172b4d}It is not medically feasible for you to reside outside of an institutional setting and in the proposed housing unit/locality.{color}
+ *** {color:#172b4d}If denial is based on financial feasibility (LGYSAH-3542, LGYSAH-3617, or LGYSAH-3540) {color}
+ **** {color:#172b4d}The cost of the proposed housing unit does not bear a proper relation to your present and anticipated income and expenses.{color}
+ *** {color:#172b4d}If denial is based on property suitability (LGYSAH-3566, LGYSAH-3617, or LGYSAH-3450) {color}
+ **** {color:#172b4d}The nature and condition of the proposed housing unit are not suitable to meet your current and proposed residential living needs. {color}
+ *** If denial is based on prior use review (LGYSAH-3403): 
+ **** You have exceeded the usages or; 
+ **** Dollar limitations prescribed by §§ 36.4402(b)(c)(d) and 36.4403. 
+ ** {color:#172b4d}{Denial_Rationale_from_Denial_Task} = ""Provide rationale for decision"" text from LGYSAH-3528{color}
+ *** {color:#172b4d}If denial is based on ""AAO Denial Review"" task =  ""Provide rationale for decision"" text from LGYSAH-3528{color}
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403):{color}
+ **** {color:#172b4d}Our system indicated and the Staff verified that you have reached the maximum grant usage prescribed in *§§* 36.4402(d) and 36.4403.{color}
+ ** {color:#172b4d}{What_Is_Needed_to_Reverse_Our_Decision?} {color}
+ *** {color:#172b4d}If denial is based on medical feasibility (LGYSAH-3516, LGYSAH-3617, or LGYSAH-3540){color}
+ **** {color:#172b4d}It is medically feasible for you to reside outside of an institutional setting and in the proposed housing unit/locality.{color}
+ *** {color:#172b4d}If denial is based on financial feasibility (LGYSAH-3542, LGYSAH-3617, or LGYSAH-3540){color}
+ **** {color:#172b4d}The cost of the propose housing unit bears a proper relation to your present and anticipated income and expenses.{color}
+ *** {color:#172b4d}If denial is based on property suitability (LGYSAH-3566, LGYSAH-3617, or LGYSAH-3540){color}
+ **** {color:#172b4d}The nature and condition of the proposed housing unit are suitable to meet your current and proposed residential living needs. {color}
+ *** {color:#172b4d}If denial is based on prior use review (LGYSAH-3403): {color}
+ **** {color:#172b4d}You have not exceeded the usage or dollar limitations prescribed by §§ 36.4402(d) and 36.4403.{color} 
+ ** {color:#172b4d}{User_Name}{color}
+ ** {color:#172b4d}{User_Title}{color}
+ ** {color:#172b4d}{Authorized_Representative_For_Appeals_Name}  {color}
+ * The system will send the letter to the Veteran via their preferred contact method
+
+ 
+
+*AC 2: Save the generated letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN an SAH Initial Conditional Approval Denial Letter is generated,
+
+THEN 
+ * File name: \{Veteran First Name} \{Veteran Last Name} {color:#de350b}SAH{color} Initial Conditional Approval Denial Letter.pdf
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** {color:#00875a}Category=Grant Approval Data{color}
+ ** {color:#00875a}Type= SAH {color}Conditional Approval Denial
+
+ 
+
+*AC 3: Send appeals information* 
+
+GIVEN Veterans have the right to appeal denials, 
+
+WHEN
+ * {color:#172b4d}Grant Type = PH{color}
+ * {color:#de350b}AND ( The ""AAO Denial Review"" task is resolved with ""Can conditional approval be granted if additional information is provided? = No per LGYSAH-3528{color}
+ * {color:#172b4d}OR The ""CO Conditional Approval Review"" task is resolved with ""Is there sufficient information to grant conditional approval?"" = ""No, deny grant""{color}
+ * {color:#172b4d}OR the ""Prior Use Review"" task (LGYSAH-3403) is resolved with ""Based on the Veteran's prior grant usage(s), can the case proceed?"" = {color}
+ ** {color:#172b4d} ( ""No. Maximum amount reached."" {color}
+ ** {color:#172b4d}OR ""No. Maximum usages reached."" ) ){color}
+
+THEN
+ * Send appeals information [form|https://confluence.devops.va.gov/display/VAExternal/Letters%2C+Forms%2C+and+Other+Documents+-+SAHSHA?preview=/132388117/144620133/VA%20Form%2020-0998.pdf] 20-0998 to the Veteran via their preferred contact method",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Thu Apr 24 15:17:33 EDT 2025 - [~ashley.pontiff@va.gov] Updated WHEN statements in AC 1 and AC 3 to reflect CO denial cc [~CAMRON.WALL@va.gov]&nbsp;",,,,,,,,,,47.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnux1z:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/23/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3714092,""testStatuses"":[]}",,,,,,,,,,,,,,laila.gulshan@va.gov,,,,,,860.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/08/2024 01:38 PM;jenna.honeywell@va.gov;* IL cases
+ ** Should the denial/appeals come from VR&E/RES system? ;;;","08/12/2024 04:51 PM;jennifer.spencer1@va.gov;*PO_DOR REVIEW:*  This story seem incomplete, specifically AC2.  How is this story different from AC4 of LGYM-24542?;;;","08/14/2024 01:53 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov]  Story revised.  This story is specific to letter generation, which is triggered by actions taken in LGYM-24542 ;;;","08/22/2024 11:24 AM;jennifer.spencer1@va.gov;[~jenna.honeywell@va.gov]  Please correct AC3 appeal form (20-099 vs 20-0998);;;","08/23/2024 02:10 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] Form corrected;;;","09/17/2024 08:52 AM;jenna.honeywell@va.gov;[~oscar.hines@va.gov] need to edit letter to make versions applicable to IL and SHA;;;","09/19/2024 01:52 PM;julie.haswell@va.gov;[~jenna.honeywell@va.gov] For this section, should we only show the item that applies and remove ""choose one""?
+
+ !screenshot-1.png|thumbnail! ;;;","09/19/2024 02:10 PM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov] where should the value for this field come from?(\{Property_Suitability_Inspection_Date}    ) in Suitability to Adapt letter !image-2024-09-19-11-10-30-136.png!;;;","09/19/2024 02:12 PM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov]  where should this PO box number, city state come from? !image-2024-09-19-11-12-23-509.png!;;;","09/19/2024 02:15 PM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov] In Denial letter, from where does this 
+
+ {{+}Authorized_rep_name}{+}
+
+{Authorized_Rep_Mailing_Address_Block} get displayed?
+
+!image-2024-09-19-11-15-37-791.png!;;;","09/19/2024 05:53 PM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] 
+
+Is it possible to just populate that section and the ""What is Needed to Reverse Our Decision?"" section of the letter using the task that caused the denial.  So if denial was on medical feasibility, then 
+
+!image-2024-09-19-16-54-28-353.png!
+
+AND 
+
+!image-2024-09-19-16-54-04-154.png!;;;","09/19/2024 05:56 PM;jenna.honeywell@va.gov;[~sunetra.parnaik@va.gov] Added Property_Suitability_Inspection_Date field to LGYM-27244;;;","09/19/2024 05:59 PM;jenna.honeywell@va.gov;[~sunetra.parnaik@va.gov] PO Box Number and city, state, zip should NOT be dynamic.  Template was edited mistakenly - I just changed the values.;;;","09/23/2024 01:38 PM;sunetra.parnaik@va.gov;[~jenna.honeywell@va.gov] In Denial letter, from where does this 
+
+ {{+}Authorized_rep_name}{+}
+
+{Authorized_Rep_Mailing_Address_Block}
+
+get displayed?;;;","09/24/2024 02:33 PM;jenna.honeywell@va.gov;[~sunetra.parnaik@va.gov] Letter template did not exist when I made the story originally and so I edited the user story accordingly.  Per a conversation with the business about a similar letter, this version is applicable only when Grant Type = SAH so I edited the conditionality accordingly.  Changes are in red text. 
+
+As for Authorized_Rep info, I believe it should be captured per: LGYM-21914
+
+cc [~julie.haswell@va.gov] ;;;","09/24/2024 02:59 PM;jenna.honeywell@va.gov;Update: I removed the authorized_rep fields from the template and the story [~sunetra.parnaik@va.gov] [~julie.haswell@va.gov] 
+
+They do not appear in the version of the letter I see on the VA Sharepoint;;;","09/30/2024 12:05 PM;jenna.honeywell@va.gov;[~sunetra.parnaik@va.gov] [~julie.haswell@va.gov] [~azahidur.rahman@va.gov] 
+
+{color:#172b4d}Note: changed AC 2.{color}
+
+{color:#172b4d}Document Category=Letters ---> Document Category=Grant Approval Data{color};;;","01/09/2025 02:59 PM;jenna.honeywell@va.gov;PSA - talked to the business yesterday and this letter is not consistent with changes they made to the IL and SHA conditional approval denial letters. Therefore, they wanted to take another look at this letter. I created and linked a new RAID item
+
+FYI [~julie.haswell@va.gov] [~jose.cruz10@va.gov] [~eric.petanovich@va.gov] ;;;","01/13/2025 11:08 AM;jose.cruz10@va.gov;[~jenna.honeywell@va.gov] Would this mean that the template is on hold for now?;;;","01/13/2025 01:09 PM;jenna.honeywell@va.gov;[~jose.cruz10@va.gov] - Yes, template is pending additional review - plan to discuss tomorrow 1/14 w/ the business ;;;","01/16/2025 05:26 PM;jenna.honeywell@va.gov;Per Oscar, this denial letter with appeal rights should be sent if an Agent finds that a Veteran has met maximum dollar/usage limits during intake. This letter does not contain any reference to denial based on those max usage/dollar limits which is not consistent with the edited IL and SHA letters. Currently, the sending of this letter is not triggered by these maximum limits and denial on that basis does not include a mechanism to populate the free text portion of this letter. 
+
+This story is pending further discussion with the business and likely will be changed.
+
+FYI [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] ;;;","02/19/2025 02:43 PM;arianne.brown@va.gov;Updated the following fields to reflect what is on the template:
+ * Deleted \{RLC_Name}
+ * Deleted \{RLC_Mailing_Address}
+ * Deleted \{Mailing_Routing_Code}
+
+ * Changed \{Grant_Case_Number} to \{Grant_Number}
+
+ * Change \{Letter_Created_Date} to \{Date}
+
+ * Deleted \{RLC_Station_Email}
+ * Changed \{SAH_Agent_Signature} to \{User_Name}
+ * Changed \{SAH_Agent_Name} to \{User_Title}
+ * Added {color:#172b4d}{Authorized_Representative_For_Appeals_Name}  {color}
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","03/19/2025 02:17 PM;laila.gulshan@va.gov;Letter Generation in Salesforce is not Developed yet. Can't verify letter content in Salesforce [~julie.haswell@va.gov]  working on it;;;","03/24/2025 05:07 PM;laila.gulshan@va.gov;Letter generation in Salesforce is not developed yet. That's why we can't verify letter content in Salesforce for now .Talked to  Developer (Julie Haswell)
+
+ ;;;","03/28/2025 02:03 PM;jenna.honeywell@va.gov;Edited task per approved Change Request DSO-353490:
+ * Edited trigger for letter/appeals documentation to include the prior use review task 
+ * Edited letter fields to include prior use language 
+
+Please ensure that changes are incorporated into dev and test scenarios
+
+cc [~eric.petanovich@va.gov] [~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~Joe.Garcia5@va.gov] ;;;","04/07/2025 02:44 PM;jenna.honeywell@va.gov;Linked CR DSO-353504 approved. AC 1 updated accordingly to ensure \{What_We_Decided} and \{What_Is_Needed_to_Reverse_Our_Decision?} fields generate correctly  [~jennifer.spencer1@va.gov] 
+
+FYI [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~CAMRON.WALL@va.gov] [~MADOUSSOU.DOSSO@va.gov] [~jose.cruz10@va.gov] [~julie.haswell@va.gov] [~laila.gulshan@va.gov] [~Joe.Garcia5@va.gov] 
+
+ 
+
+ 
+
+ ;;;","04/24/2025 02:49 PM;ashley.pontiff@va.gov;[~jenna.honeywell@va.gov][~CAMRON.WALL@va.gov] under AC1 WHEN just need to add OR the ""CO Conditional Approval 202 Task LGYSAH-3540 is resolved with.....;;;","04/24/2025 03:17 PM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov] Updated WHEN statements in AC 1 and AC 3 to reflect CO denial
+
+cc [~CAMRON.WALL@va.gov] ;;;"

@@ -1,0 +1,1558 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Cloners),Inward issue link (Cloners),Outward issue link (Cloners),Outward issue link (Creates),Outward issue link (Creates),Outward issue link (Creates),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Inward issue link (Depends On),Inward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Inward issue link (Relates),Outward issue link (Relates),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tracks Requirement),Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+"Product Test: INT-025 | From VRE Referral: Agent is assigned and is able to complete the initial interview",LGYSAH-13142,4715924,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,Joe.Garcia5@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,07/02/2025 09:33 AM,02/12/2026 12:10 PM,12/17/2026 09:53 AM,07/10/2025 04:53 PM,,,SAHSHA,,0,IL_Scenario,LGYSAH-10246,path_to_uat,product_test,,,,,,,,,,,,,,,,,,"Demonstrate that an Agent can move the workbasket to Conditional Approval for IL grant scenarios
+
+ 
+|misc VRE referral stories
+*Prior usage validation
+Schedule Interview
+Complete Initial Interview
+*Event Log \| Interview Completed|various
+3139
+3537
+3197
+3243|various
+system
+Agent - Southeast 1
+Agent - Southeast 1
+system|",,CAMRON.WALL@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-13318,LGYSAH-13319,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/09/2025 02:21 PM;Joe.Garcia5@va.gov;BEL success.png;https://jira.devops.va.gov/secure/attachment/1128114/BEL+success.png","07/10/2025 04:44 PM;Joe.Garcia5@va.gov;Complete Interview completed correctly.png;https://jira.devops.va.gov/secure/attachment/1129701/Complete+Interview+completed+correctly.png","07/09/2025 02:20 PM;Joe.Garcia5@va.gov;Complete Interview task compltes.png;https://jira.devops.va.gov/secure/attachment/1128111/Complete+Interview+task+compltes.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,SAHSPRUAT,,,LGYSAH-11982,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hum4qf:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4715924,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,533.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"Product Test: INT-019 | From VR&E Referral: Coordinator is assigned based on 'best available' agent and works on ""IL Referral Review"" task and then assigns an Agent.",LGYSAH-13136,4715918,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,Joe.Garcia5@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,07/02/2025 09:33 AM,02/12/2026 12:10 PM,12/17/2026 09:53 AM,07/14/2025 04:37 AM,,,SAHSHA,,0,IL_Scenario,LGYSAH-10246,path_to_uat,product_test,,,,,,,,,,,,,,,,,,"Demonstrate that a coordinator is assigned based on the agent information and is able to review the Scope of the IL referral.
+
+ 
+|misc of grant referral submitted
+*Assign region and coordinator
+*Event Log \| Region Assigned
+Coordinator IL Memo and CILA Review
+*Event Log \| Eligibility Established
+*Generate a Grant Number
+Confirm Agent Assignment
+*Event Log \| SAH Agent Assigned|referral
+3415
+3464
+3278
+3306
+3388
+3424
+3451|various
+system
+system
+Coordinator - Southeast 1
+system
+system
+Coordinator - Southeast 1
+system|",,CAMRON.WALL@va.gov,Joe.Garcia5@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/07/2025 12:06 PM;Joe.Garcia5@va.gov;The ability to select an Agent is present and table accuratly shows the correct region.png;https://jira.devops.va.gov/secure/attachment/1125598/The+ability+to+select+an+Agent+is+present+and+table+accuratly+shows+the+correct+region.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,SAHSPRUAT,,,LGYSAH-11982,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Mon Jul 14 04:37:53 EDT 2025 - Done: Essentially covered in LGYSAH-13137,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hum4o7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4715918,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,533.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/03/2025 02:00 PM;Joe.Garcia5@va.gov;Passed: Assigned correct region and coordinator
+
+Failed: No BEL for Region and Coordinator assignment
+
+Failed: No BEL for Eligibility Established
+
+Passed: IL Referral Review Assigned
+
+Passed: Grant Number Generated
+
+Failed: No Events in Correspondance Tab
+
+Passed: Agent Assignement;;;","07/14/2025 04:37 AM;Joe.Garcia5@va.gov;Done: Essentially covered in LGYSAH-13137;;;",,,,,,,,,,,,,,,,,,,,,,,,,,,
+OmniScript updates: IL Referral Review & IL Referral Rejection Review,LGYSAH-12541,4697848,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,2 High,Done,cassidy.brown@va.gov,cassidy.brown@va.gov,cassidy.brown@va.gov,06/25/2025 03:11 PM,02/12/2026 12:13 PM,12/17/2026 09:53 AM,06/27/2025 11:55 AM,,,SAHSHA,,0,LGYSAH-10246,path_to_uat,,,,,,,,,,,,,,,,,,,,"IL Referral Review
+ * Remove Steps sidebar (/)
+
+IL Referral Rejection Review
+ * Upload component showing undefined grant case id (/)
+ ** undefined grant case id addressed separately
+ ** updated configuration with category, type, and correct originating application name and business area
+ * Remove Steps sidebar (/)
+ * Notes are not getting saved (/)
+ * !image-2025-06-25-15-46-38-482.png|width=348,height=232!
+
+ 
+
+*Out of scope (will be tracked in other defect tickets)*
+ * Sent emails show up in the checklist
+!image-2025-06-25-15-53-01-745.png|width=545,height=266!",,cassidy.brown@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-12542,LGYSAH-12554,LGYSAH-12526,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"06/25/2025 03:46 PM;cassidy.brown@va.gov;image-2025-06-25-15-46-38-482.png;https://jira.devops.va.gov/secure/attachment/1117834/image-2025-06-25-15-46-38-482.png","06/25/2025 03:53 PM;cassidy.brown@va.gov;image-2025-06-25-15-53-01-745.png;https://jira.devops.va.gov/secure/attachment/1117845/image-2025-06-25-15-53-01-745.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-11982,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hujogn:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4697848,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,540.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Conditional Approval | VR&E Counselor - Conditional Approval Denial Reviews",LGYSAH-3632,3666381,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Joe.Garcia5@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/02/2024 02:06 PM,10/27/2026 02:40 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_eventlog,conditional_approval_stories,DemoSet1,estimate_done,field(s)_added,fields,inapp_notifications,LGYBIZ-191,LGYSAH-3125,oit_dor,po_dod,po_dor,po_ready,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,"As a VR&E Counselor, I want to be assigned a task to review when a denial is determined by SAH staff, so that I may take necessary steps to communicate with the veteran.",,ashley.pontiff@va.gov,CAMRON.WALL@va.gov,jenna.honeywell@va.gov,oscar.hines@va.gov,vanel.kako@va.gov,,,,,,,,288000,,,,288000,,,LGYSAH-7253,LGYSAH-7251,LGYSAH-7276,LGYSAH-7275,LGYSAH-7271,LGYDSO-4519,,,,,LGYSAH-3540,,,,LGYSAH-7271,LGYSAH-6704,LGYSAH-7273,LGYSAH-7276,LGYSAH-7275,LGYSAH-7253,LGYSAH-7251,LGYSAH-7711,LGYSAH-7758,LGYSAH-7759,LGYSAH-10759,LGYSAH-10758,LGYSAH-7927,LGYSAH-7999,LGYSAH-11325,LGYSAH-14740,LGYSAH-16443,LGYSAH-3325,LGYSAH-3548,LGYSAH-3528,,,,LGYSAH-4102,LGYSAH-4159,LGYSAH-2217,LGYSAH-1443,LGYSAH-8806,,,,LGYSAH-14151,LGYSAH-14210,LGYSAH-14208,LGYSAH-14211,,,,,,,,,,,,,LGYSAH-7759,LGYSAH-10760,LGYSAH-7999,LGYSAH-10428,LGYSAH-10429,LGYSAH-10425,LGYSAH-10933,LGYSAH-7273,LGYSAH-11324,LGYSAH-11325,LGYSAH-11326,LGYSAH-14716,LGYSAH-16443,LGYSAH-15316,LGYSAH-15317,,,,,,LGYSAH-6812,LGYSAH-6813,LGYSAH-5641,LGYSAH-5642,LGYSAH-7824,,,,,LGYSAH-7051,,,,,,,,,,,,,,,"*AC 1: VR&E Counselors will be assigned the VR&E Conditional Approval Denial Review workbucket task*
+
+GIVEN the need for VR&E users to review cases that have been denied by SAHSHA users,
+
+WHEN
+ * {color:#172b4d}""AAO Denial Review"" is resolved with ""Can conditional approval be granted if additional information is provided?"" = No per LGYSAH-3528{color}
+ * {color:#172b4d}AND Grant Type = IL{color}
+
+THEN
+ * ""VR&E Conditional Approval Denial Review"" workbucket task shall be created
+ * The VR&E Counselor associated with the grant case shall be assigned to the task
+ * The VR&E Counselor will receive an in-app notification of the new task 
+ * {color:#172b4d}The due date for task completion will be:{color}
+ ** 5 business days from task assignment
+
+ 
+
+*AC 2:* *VR&E Counselor* *will be able to view and take action on denials* 
+
+GIVEN the need for VR&E Counselors to see a reason for rejection by an SAH Coordinator and either concur or revise the project scope,
+
+WHEN the VR&E Counselor accesses the ""VR&E Conditional Approval Denial Review"" workbucket task,
+
+THEN  display
+ * Text instructions reading: 
+ ** {color:#de350b}This grant has been recommended for denial. Review the case and respond with your decision.{color}
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Financial information can be viewed in the Processing tab 
+ ** Comments and actions taken on related concurrence tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ * Required question: ""Do you concur with LGY's decision to deny this grant?""
+ ** {color:#172b4d}Options: {color}
+ *** {color:#172b4d}Yes{color}
+ **** {color:#172b4d}On select, {color}
+ ***** {color:#172b4d}Display message: ""Submitting will result in case denial for conditional approval.""{color}
+ ***** {color:#172b4d}On submit,{color} 
+ ****** All individuals assigned to the case will receive an in-app notification of the case closure
+ ****** Resolve task
+ ****** Set on Case:
+ ******* Grant Status = Denied
+ ******* Status = Closed - Denied by LGY
+ ****** Close any open workbucket tasks related to the case
+ ****** Record the Grant Status and Status field changes in the case's audit history
+ ****** Send a denial letter and appeals information form 20-0998 to the Veteran via their preferred contact method (see LGYSAH-3506)
+ *** {color:#172b4d}No{color}
+ **** {color:#de350b}On select,{color}
+ ***** Display text: ""If revising project scope, upload additional documentation""
+ ***** {color:#de350b}""Upload Files"" button below{color} 
+ ****** On click, allow the user to select a document from their computer 
+ ****** When documents are uploaded, set the following:
+ ******* Category = Independent Living Documents
+ ******* Type = CILA/Referral Memo 
+ **** {color:#de350b}Display message: ""Submitting will send the case back to the Agent for review.""{color}
+ **** {color:#172b4d}On submit, {color}
+ ***** Resolve task
+ ***** Send Agent an in-app notification
+ ***** The Agent will be able to access the task in which they had previously issued a denial
+ ** A _required_ text box with the label: ""Provide rationale for decision.""",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3133,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Mon Apr 14 13:38:48 EDT 2025 - [~ashley.pontiff@va.gov]&nbsp; Yes, that's the one. When they click the notification, they're taken to the task record. cc [~CAMRON.WALL@va.gov]&nbsp;",,,,,,,,,,49.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnux13:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,NOK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,09/29/2025 12:00 AM,09/12/2024 12:00 AM,,,,,,,,,,,,,,,,,,,"{""issueId"":3666381,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,867.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/05/2024 01:35 PM;jenna.honeywell@va.gov;* Does VRC contact the Veteran? 
+ ** Does the Veteran OR VRC need to be provided w/ denial and appeals letters?
+ * Timeliness? 
+ * What information does VRC need to be able to see? 
+ ** Denial note 
+ ** Documents and/or notes in prerequisite CA tasks
+ * Can VRC take any action?
+ ** Include Concur/Appeal (or similar) buttons?;;;","08/08/2024 04:31 PM;CAMRON.WALL@va.gov;[~ashley.pontiff@va.gov] what should be the due date for the VRC to review the Conditional Approval denial? We were thinking 5 business days
+
+Also questions from jenna (which we can discuss offline if necessary):
+ * Does VRC contact the Veteran? 
+ ** Does the Veteran OR VRC need to be provided w/ denial and appeals letters?
+ * Timeliness? 
+ * What information does VRC need to be able to see? 
+ ** Denial note 
+ ** Documents and/or notes in prerequisite CA tasks
+ * Can VRC take any action?
+ ** Include Concur/Appeal (or similar) buttons?;;;","08/09/2024 01:59 PM;oscar.hines@va.gov;Five (5) business days should be sufficient ;;;","01/23/2025 11:56 AM;vanel.kako@va.gov;[~jenna.honeywell@va.gov]   Do we have to check the veteran's contact preference for the Denial letter for Print vs Email ?
+[~julie.haswell@va.gov] ;;;","01/23/2025 12:14 PM;jenna.honeywell@va.gov;[~vanel.kako@va.gov] Yes, preferred contact method is applicable for any letter post-interview (so basically post-intake).  This is mentioned in the story that actually generates that letter (3506) 
+
+cc [~julie.haswell@va.gov] ;;;","01/27/2025 02:40 PM;vanel.kako@va.gov;[~jenna.honeywell@va.gov]  Is the letter on this story different than the standard conditional approval denial letter?;;;","01/27/2025 04:51 PM;jenna.honeywell@va.gov;[~vanel.kako@va.gov] the letter is the standard IL denial letter - its generation and sending are outlined in the task mentioned in the AC ;;;","02/20/2025 04:29 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+
+Button labels/message - note messages shown in Intake and Conditional Approval stories were reviewed on a call and okayed by the larger group
+ # WHEN statement in AC 1 edited because it previously mentioned a conditionally labeled button
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes"" selected
+ ### ""No"" selected ;;;","04/11/2025 10:11 AM;ashley.pontiff@va.gov;[~CAMRON.WALL@va.gov][~jenna.honeywell@va.gov] the AC:2 No path notification verbiage is missing; Send Agent an in-app notification is not showing for this one in the excel that Jennifer supplied for us to utilize, thanks.  ;;;","04/11/2025 02:03 PM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov] That notification to the Agent is just referencing the notification that they'll receive to inform them that they have a new task (returning to the task in which the original denial was issued). Since it's applicable to so many stories, it's not tied to this particular one in that notifications spreadsheet but it's in there. In my unfiltered view, it's line 159.
+
+cc [~CAMRON.WALL@va.gov] ;;;","04/11/2025 02:39 PM;ashley.pontiff@va.gov;[~jenna.honeywell@va.gov] Thank you for the response to confirm is this the notification you reference? ""You have a new task: {Task Name}
+ 
+Please access this task for {Grant Number} here: {link to task}."" If so, when they click the link in that notification it will take them to the task that they had previously issued the denial from correct?;;;","04/14/2025 01:38 PM;jenna.honeywell@va.gov;[~ashley.pontiff@va.gov] 
+
+Yes, that's the one. When they click the notification, they're taken to the task record.
+
+cc [~CAMRON.WALL@va.gov] ;;;",,,,,,,,,,,,,,,,,
+"IL Grant Denial Concurrence | VR&E Final Approval Denial Review",LGYSAH-3620,3736017,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Joe.Garcia5@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/16/2024 02:16 PM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_eventlog,estimate_done,final_approval_stories,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,"As a VR&E Counselor, I want to be able to review final approval denials in order to either concur or revise project scope.",,eric.petanovich@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,srinivas.viswanadha@va.gov,,,,,,,,,,,,,,,,,,,,,,LGYSAH-10818,,LGYSAH-7042,,,,,,LGYSAH-8535,LGYSAH-10818,LGYSAH-10724,LGYSAH-8525,,,,,,,,,,,,,,LGYSAH-3548,,,,,,LGYSAH-4136,LGYSAH-1699,LGYSAH-2565,LGYSAH-4143,LGYSAH-7076,,,,LGYSAH-14915,LGYSAH-14378,LGYSAH-14377,LGYSAH-14380,LGYSAH-14382,LGYSAH-14385,LGYSAH-14387,,,,,,,,,,LGYSAH-15014,LGYSAH-14318,LGYSAH-14957,LGYSAH-14967,LGYSAH-14968,LGYSAH-13154,LGYSAH-13764,LGYSAH-18152,,,,,,,,,,,LGYSAH-3539,,LGYSAH-4688,LGYSAH-8467,LGYSAH-8525,LGYSAH-8473,,,,,,,,,,,,,,,,,,,,,"*AC 1: VR&E Counselors will be assigned the VR&E Final Approval Denial Review workbucket task*
+
+GIVEN I am the VR&E Counselor associated with the grant case
+
+WHEN
+ * (The AO resolves ""AO Final Approval Review"" task per LGYSAH-3192 with ""No, deny grant"" AND Grant Type = IL)
+ * OR denial of monetary waiver as outlined in ""VR&E Counselor IL Monetary Waiver Review"" task per LGYSAH-3377
+ * OR denial of monetary waiver as outlined in ""CO Monetary Waiver Review"" task per LGYSAH-3365
+ * OR denial of monetary waiver as outlined in ""Chief Monetary Waiver Review"" task per LGYSAH-3539
+
+THEN
+ * Create the ""VR&E Final Approval Denial Review"" task
+ * I am assigned to the task
+ * I receive an email notification of task assignment
+ * Set Due date = 5 business days
+
+ 
+
+*AC 2:* *VR&E Counselor* *will be able to view and take action on denials* 
+
+GIVEN I am the VR&E Counselor working on the ""VR&E Final Approval Denial Review"" task
+
+THEN display
+ * Text instructions reading: 
+ ** {color:#de350b}IF task triggered by LGYSAH-3192 THEN {color}
+ *** {color:#de350b}This grant has been denied by LGY. Please review the grant case and respond with your decision.{color}
+ ** {color:#de350b}ELSE {color}
+ *** {color:#de350b}The monetary waiver required to proceed with this case has been denied{color}{color:#de350b}. Please review the grant case and respond with your decision.{color}
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Financial information can be viewed in the Processing tab 
+ ** The disbursement schedule can be viewed in the Finances/Inspections tab
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ * Required question ""Does VR&E concur with the denial?""
+ ** Options
+ *** Yes, concur with denial
+ **** On select, display message: {color:#de350b}""Submitting will result in case denial for final approval.""{color}
+ *** No, propose scope revision
+ **** On select, display message: {color:#de350b}""Submitting will send the case back to the Agent to review scope revision documents.""{color}
+ ***** On select, display: 
+ ****** Text instruction: ""Upload supporting documentation for scope revision.""
+ ****** ""Upload Files"" button - allow for multiple uploads, require at least 1 
+ ******* On upload, set
+ ******** Category = Independent Living Documents 
+ ******** Type = Scope Revision
+ * Required text box labeled: ""Decision Rationale"" 
+ ** Text entered will display in the Task Outcomes component  
+ * ""Submit"" button 
+ ** Enable only when all required components are complete 
+
+ 
+
+*AC 3.1:* *VR&E Counselor can concur with denial*
+
+GIVEN I am the VR&E Counselor working on the ""VR&E Final Approval Review"" task
+
+WHEN I
+ * Click ""Submit"" 
+ * AND ""Does VR&E concur with the denial?"" = Yes, concur with denial
+
+THEN 
+ * Send in-app notification of denial to Agent, Coordinator, AAO, and AO
+ * Send in-app notification of denial to builder
+ * Task Agent with the ""De-Obligate CI Pre-Approval Funds"" task per LGYSAH-3343
+ * Change status & grant status:
+ ** {color:#172b4d}Grant Status = Closed{color}
+ ** {color:#172b4d}Status = Closed - Denied by VR&E{color}
+ * Clear any open workbucket tasks related to the case
+ * Record the Grant Status and Status field changes in the case's audit history
+ * Resolve task
+
+ 
+
+*AC 3.2: VR&E Counselor can revise the project scope*
+
+GIVEN I am the VR&E Counselor working on the ""VR&E Final Approval Review"" task
+
+WHEN I 
+ * Click ""Submit"" 
+ * AND ""Does VR&E concur with the denial? = No, propose scope revision
+
+THEN
+ * Assign Agent to new ""Agent Final Approval"" task per LGYSAH-3616
+ * Send in-app notification to Agent, Coordinator, AAO and AO that the case was returned for scope change 
+ * Resolve task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Jenna Honeywell - Mon Apr 14 11:20:07 EDT 2025 - Note: edited AC 1 since it still referenced a conditionally labeled button - doesn't materially change the trigger of this task. Just edited to reference the response to the question asked on the triggering task rather than referencing a defunct button.,,,,,,,,,,33.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd96n:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/20/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3736017,""testStatuses"":[]}",,,,,,,,,,,,,,srinivas.viswanadha@va.gov,,,,,,853.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/22/2024 09:56 AM;jenna.honeywell@va.gov;-VR&E appeals/denial documentation in VBMS [~CAMRON.WALL@va.gov] - contact Gina.  Want denial letter in the system.
+
+-periodic check for document (30 day cut off) - confirm SLA w/ Gina
+
+ 
+
+ ;;;","12/13/2024 11:49 AM;eric.petanovich@va.gov;[~jenna.honeywell@va.gov]  need updates re discussion during 12/13 review;;;","12/17/2024 04:29 PM;jenna.honeywell@va.gov;[~eric.petanovich@va.gov] [~elody.kach@va.gov] 
+
+Edited story:
+ * Accounting for previously discussed changes to approval/concurrence story mechanics
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration 
+ * Added additional triggering task 
+ * Edited task language to account for various triggers;;;","02/24/2025 03:11 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+ # Language added to AC 2 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks
+
+Button labels/message 
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes, concur with denial"" selected
+ ### ""No, propose scope revision"" selected
+ # WHEN statements in ** AC 3.1 and AC 3.2 because they previously mentioned conditionally labeled buttons;;;","04/03/2025 06:28 PM;srinivas.viswanadha@va.gov;Unable to Complete AO final Approval Review Task;;;","04/14/2025 11:20 AM;jenna.honeywell@va.gov;Note: edited AC 1 since it still referenced a conditionally labeled button - doesn't materially change the trigger of this task. Just edited to reference the response to the question asked on the triggering task rather than referencing a defunct button.;;;",,,,,,,,,,,,,,,,,,,,,,,
+"IL Change Orders | Agent to review change order request",LGYSAH-3561,3787132,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,divante.parness@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,09/06/2024 12:06 PM,01/27/2026 02:34 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,,"As a user working on an IL grant case in project management, I want the IL Change Order workflow to be triggered when a Change Order form is uploaded to the case, so that I can work through the required steps to process the change order.",,azahidur.rahman@va.gov,ciaran.slattery@va.gov,jenna.honeywell@va.gov,stevie.moody@va.gov,THANDEKA.NDLANGAMANDLA@va.gov,tugba.khoury@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-9733,LGYSAH-9710,LGYSAH-13310,,,,,,,,,,,,,,,,,LGYSAH-3438,,,,LGYSAH-2238,LGYSAH-2185,LGYSAH-1407,LGYSAH-2468,LGYSAH-7523,,,,,,,,,,,,,,,,,,,,LGYSAH-16029,LGYSAH-15578,LGYSAH-16209,LGYSAH-15398,LGYSAH-16311,LGYSAH-16313,LGYSAH-15414,LGYSAH-15407,LGYSAH-15408,LGYSAH-15286,LGYSAH-15410,LGYSAH-15412,LGYSAH-15430,LGYSAH-15411,LGYSAH-15433,LGYSAH-16184,LGYSAH-15351,LGYSAH-16321,,,LGYSAH-5368,LGYSAH-7381,LGYSAH-7382,LGYSAH-7383,LGYSAH-9568,LGYSAH-9565,LGYSAH-9566,LGYSAH-9567,LGYSAH-9681,,"03/09/2025 04:11 PM;THANDEKA.NDLANGAMANDLA@va.gov;image-2025-03-09-16-11-48-866.png;https://jira.devops.va.gov/secure/attachment/1011516/image-2025-03-09-16-11-48-866.png","03/09/2025 04:12 PM;THANDEKA.NDLANGAMANDLA@va.gov;image-2025-03-09-16-12-37-864.png;https://jira.devops.va.gov/secure/attachment/1011517/image-2025-03-09-16-12-37-864.png",,,,,,,,,,,,,"*AC 1.1: An IL Change Order task will be assigned when a Change Order form is uploaded to an IL grant case*
+
+Given the need to review submitted change orders,
+
+When a Change Order form is uploaded to a case AND Grant Type = IL,
+ * Document Category: Construction Data
+ * Document Type: Change Order
+
+OR
+ * ( ""Reinspection for Compliance"" = ""Builder will submit change order to address noncompliance"" (see LGYSAH-3492 AND LGYSAH-3410)
+ * AND Grant Type = IL )
+
+Then
+ * Create the ""IL Change Order"" task
+ * Assign this task to the Agent on the case
+ ** Notify the Agent in-app
+ * Set the due date of the task to 5 business days after the task is created
+
+*AC 1.2: The user will review the Change Order and indicate sufficiency*
+
+Given I am a user assigned an IL Change Order task,
+
+When I access the task, 
+
+Then 
+ * Display any Form 26-1844 uploaded where Status does not equal Accepted
+ * Agent will update the Document Status for the Change Order form based on the Agent's review
+ * Display text
+ ** Change orders must contain the following: 
+ *** the parties to the change order and specified roles, along with signatures of all parties and the dates of signatures
+ *** the address of the subject property
+ *** the terms and cost of the change order (specifically highlighting any increase or decrease in contract price)
+ *** a reference to specific plans and specifications
+ *** a revised scope of work (if applicable)
+ *** the revised estimated time to complete the project (if applicable)
+ *** revised/additional documentation (e.g. plans, specifications, descriptions of materials) as necessary""
+ * A required field to indicate sufficiency:
+ ** *Does the provided Change Order contain sufficient information for approval?*
+ *** Options
+ **** Yes
+ **** No
+ ***** {color:#de350b}On select, display message: ""Submitting will notify the builder that the change order needs to be revised.""{color}
+
+ * {_}""{_}Submit"" button
+ ** Enable only when all required components are complete
+
+*AC 1.3: If insufficient information is provided by the builder for a change order, the user will obtain additional information from the builder*
+
+Given the need for sufficient information to be provided to approve a change order,
+
+When the user selects ""No"" AND the Status for the uploaded change order form is set to ""Returned,"" 
+
+Then the system will: 
+ * Display required paragraph text field with label: ""Requested Revision(s) to Change Order:""
+ ** {color:#de350b}Text entered will display in Task Outcomes component {color}
+ * When ""Submit"" is clicked
+ ** Notify the builder in the Builder Portal and via Email that insufficient information was provided for the Change Order and request the builder to submit a revised Change Order
+ ** Notify the Veteran that insufficient information was provided for the Change Order
+ ** Resolve the IL Change Order task
+
+*AC 1.4: Create a new Change Order task when the builder provides a revised Change Order*
+
+Given the need to review Change Orders for sufficiency before approval,
+
+When the builder uploads a revised Change Order after an Agent resolves an IL Change Order task by returning the Change Order to the builder,
+
+Then
+ * Create a new IL Change Order task
+ * Assign this task to the Agent on the case
+ ** Notify the Agent in-app
+ * Set the due date of the task to 5 business days after the task is created
+
+*AC 2.1: If sufficient information is provided by the builder for a Change Order, the user will be prompted to answer additional validation questions*
+
+Given I am a user working through an IL Change Order task, 
+
+When I select ""Yes"" to ""Does the provided Change Order contain sufficient information for approval?"" AND the Status for the uploaded change order form is set to ""Accepted,"" 
+
+Then the system will prompt me to validate the scope and cost impact of the Change Order: 
+ * display the calculated Grant Funds Available (LGYSAH-3575)
+ * display required currency field ""Change Order Amount""
+ ** allow for a negative number
+ ** display helper text: ""use negative values for a reduction to the total project costs""
+ * display required field ""Does the change order increase construction costs?""
+ ** Options
+ *** Yes
+ **** {color:#de350b}On select, display message: ""Submitting will create a review for concurrence task for the Coordinator.""{color}
+ *** No
+ * display required field ""Does the change order change the approved IL scope of work?""
+ ** Options
+ *** Yes
+ **** {color:#de350b}On select, display message: ""Submitting will create a review for concurrence task for the Coordinator.""{color}
+ *** No
+
+*AC 2.2: Allow Agent to approve or deny the change order when ""No"" is selected for both validation questions in AC 2.1*
+
+Given the need to resolve the IL Change Order task,
+
+When
+ * ""Does the change order increase construction costs?"" = ""No (see AC 2.1)
+
+AND
+ * ""Does the change order change the approved IL scope of work?"" = ""No"" (see AC 2.1)
+
+Then
+ * display ""Do you approve the change order?""
+ ** Options
+ *** Yes
+ **** {color:#de350b}On select, display message: ""Submitting will serve as change order approval.""{color}
+ *** No
+ **** {color:#de350b}On select, display message: ""Submitting will reject the change order.""{color}
+ * IF ""Do you approve the change order?"" = ""Yes""
+ ** On submit,
+ *** Resolve the IL Change Order task
+ *** Create CI Schedule and Supplemental Confirmation task (see LGYSAH-3507)
+ * IF ""Do you approve the change order?"" = ""No""
+ ** On submit, 
+ *** Resolve the IL Change Order task
+ *** Send the following notifications:
+ **** Send in-app notification to Builder in the Builder Portal
+ **** Send email notification to the Builder
+ **** Send email notification to the Veteran
+
+*AC 2.3: Initiate concurrence when ""Yes"" is selected for either validation question in AC 2.1*
+
+Given the need to receive concurrence to approve a change order meeting certain criteria,
+
+When a user answers ""Yes"" to at least 1 validation question (see AC 2.1), 
+
+Then
+ * On submit,
+ ** Resolve the IL Change Order task
+ ** Create an IL Change Order Coordinator Concurrence task (see LGYSAH-3298)",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Stevie Moody - Tue Jan 27 14:34:14 EST 2026 - Document category referenced in AC 1.1 updated to Construction Data to align with consolidated document category list.,,,,,,,,,,38.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlpj:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/02/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3787132,""testStatuses"":[]}",,,,,,,,,,,,,,tarani.dc@va.gov,,,,,,832.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/17/2025 05:12 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration ;;;","03/09/2025 04:13 PM;THANDEKA.NDLANGAMANDLA@va.gov;[~cassidy.brown@va.gov]  - please note that the code for this document type will be '26' as seen in screen shot below. database will expect 26 (string) from salesforce during change data capture.  thanks
+
+!image-2025-03-09-16-12-37-864.png!;;;","04/16/2025 02:53 PM;ciaran.slattery@va.gov;Moving back to Code Review - this story is dependent on LGYSAH-3410 which is in Code Review, and is heavily dependent on document upload functionality which is not implemented in QA yet [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov] ;;;","01/27/2026 02:34 PM;stevie.moody@va.gov;Document category referenced in AC 1.1 updated to Construction Data to align with consolidated document category list.;;;",,,,,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Intake | VR&E Counselor IL Referral Rejection Review",LGYSAH-3501,3318328,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,anam.masroor@va.gov,Eden.Mekonnen@va.gov,Eden.Mekonnen@va.gov,06/18/2024 10:11 AM,12/14/2026 04:09 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,estimate_done,field(s)_added,intake_stories,oit_dor,phx_sahsha_nwo,po_dor,po_ready,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,"As a VR&E Counselor, I shall be told when the SAH Coordinator rejects my Independent Living referral and be able to revise the scope or agree to close the case, so that every rejected referral ends in a decision.
+
+_Intake step:_ Eligibility and entitlement decided. _Task:_ IL Referral Rejection Review. _Exception handled:_ Independent Living referral does not meet the criteria. On-site decision of 7 December 2026: send the referral back to VR&E to revise the scope, or reject and close, with a log and a notification.",,CAMRON.WALL@va.gov,cassidy.brown@va.gov,Eden.Mekonnen@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,julie.haswell@va.gov,Sakif.Arpon@va.gov,,,,,288000,288000,,0%,288000,288000,,,,,,,,,,,,,,LGYSAH-9426,LGYSAH-9431,LGYSAH-9436,LGYSAH-9848,LGYSAH-10919,LGYSAH-9990,,,,,,,,,,,,,,,,,,,,,LGYSAH-1530,LGYSAH-4222,LGYSAH-4176,LGYSAH-2838,,,,,,,,,,,,,,,,,,,,,LGYSAH-10919,LGYSAH-9848,LGYSAH-9990,LGYSAH-15978,LGYSAH-15650,LGYSAH-15654,,,,,,,,,,,,,,,LGYSAH-4512,LGYSAH-4426,LGYSAH-6712,LGYSAH-7266,LGYSAH-7005,LGYSAH-4795,,,,LGYSAH-7005,"10/29/2024 10:51 AM;julie.haswell@va.gov;screenshot-1.png;https://jira.devops.va.gov/secure/attachment/897428/screenshot-1.png",,,,,,,,,,,,,,"||AC||Step||Statement||
+| *AC 1: Counselor is notified of the rejection* | Given | the IL Referral Review task resolved with the outcome ""Send to VRE"" (LGYSAH-3278) |
+| | When | the IL Referral Rejection Review task is created |
+| | Then | the VR&E Counselor on the case receives an email |
+| | And | the Counselor can open the task and has read access to the case |
+| | And | the due date is 5 business days after creation |
+| *AC 2: Counselor revises the scope* | Given | the Counselor opens the task, which shows ""This project has been recommended for rejection. Review the case and respond with your decision."" |
+| | When | the Counselor answers ""Will this project proceed with a revised scope?"" = Yes, uploads documents with ""Upload Files"", enters Scope Revision Notes (both required) and clicks Submit |
+| | Then | the message ""Submitting will create a review task for the SAH Coordinator assigned to the case."" is shown |
+| | And | the task resolves with the outcome ""Revise Project Scope"" |
+| | And | the IL Referral Review task reopens for the Coordinator, due in 5 business days, and the Coordinator is notified |
+| | And | uploaded files get Category = Independent Living Documents and Type = CILA/Referral Memo |
+| *AC 3: Counselor agrees with the rejection* | Given | the Counselor opens the task |
+| | When | the Counselor answers No and clicks Submit |
+| | Then | the message ""Submitting will resolve this task and close this case for SAH."" is shown |
+| | And | the task resolves with the outcome ""Concur with LGY Decision"" |
+| | And | Status = Closed - Rejected Referral and Grant Status = Closed |
+| | And | the Coordinator is notified of the closure |
+| | And | a log entry records the closure |",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Mon Sep 22 15:15:16 EDT 2025 - Ready for Review: all tests passed in QA or UAT,,,,,,,,,,21.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuwlz:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,NOTRUN,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Coordinator Case Review,,,,,,,,,10/12/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3318328,""testStatuses"":[]}",,,,,,,,,,,,,,mitchell.shaver@va.gov,,,,,,912.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/18/2024 12:15 PM;jenna.honeywell@va.gov;biz_feedback needed:
+ * What is the timeliness requirement for VR&E? 
+ ** Should grant status change to suspended while potentially pending new info from them re: scope?
+ * What should the Closed status be? 
+ ** Used Closed - Denied by LGY
+ *** May be a desire for something different
+ * What document(s) will be uploaded for scope revision?
+ ** Memo?
+ * How many scope revisions are permitted? 
+ ** Can the Coordinator/Counselor go back and forth indefinitely until either the referral is accepted or there is concurrence on rejection?;;;","09/23/2024 10:46 AM;cassidy.brown@va.gov;*Points*
+
+SF: 8
+
+Data: 2;;;","10/08/2024 12:23 PM;cassidy.brown@va.gov;[~CAMRON.WALL@va.gov] [~jenna.honeywell@va.gov] 
+
+AC 1: Is the VRC really supposed to receive an email, or can we send them an in-app notification?
+
+AC 3: Is the Coordinator's new task the ""IL Referral Review"" task from LGYM-24537 again (can we use that same UI), or is this a different task?;;;","10/08/2024 12:30 PM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov] 
+
+1) The preference was to send emails to VR&E users since they will likely not be in the system often. 
+
+2) Yes, same task, use the same UI
+
+cc [~CAMRON.WALL@va.gov] ;;;","10/08/2024 12:31 PM;CAMRON.WALL@va.gov;[~cassidy.brown@va.gov] 
+
+AC 1: yes they need both because these users will not be working out of the SAHSHA module primarily, so they need email notification to log in.
+
+AC 3: same UI but need to show any feedback provided by the VRC.;;;","10/29/2024 10:51 AM;julie.haswell@va.gov;[~jenna.honeywell@va.gov] AC 4.2, Closed - Rejected Referral is not a valid status on the case object, should we add it? This is what exists:
+
+ !screenshot-1.png|thumbnail! ;;;","10/29/2024 10:55 AM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] Yes - the business was very specific about wanting that.  Adding would be ideal - ty!;;;","02/20/2025 02:51 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+
+Button labels/message - note messages shown in Intake and Conditional Approval stories were reviewed on a call and okayed by the larger group
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes"" selected
+ ### ""No"" selected ;;;","09/22/2025 03:15 PM;Joe.Garcia5@va.gov;Ready for Review: all tests passed in QA or UAT;;;",,,,,,,,,,,,,,,,,,,,
+"IL Supplemental Grant | Agent to request and upload supporting documentation",LGYSAH-3493,3788805,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,srinivas.viswanadha@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,09/06/2024 05:38 PM,10/27/2026 12:46 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_eventlog,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,"As an SAH user, when supplemental funds are being requested, I want to work through the grant plan calculation for the supplemental funds, so that I can submit the request for approval and continue with the project.",,arianne.brown@va.gov,jenna.honeywell@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-10097,LGYSAH-10113,,,,,,,LGYSAH-10097,LGYSAH-10113,,,,,,,,,,,,,,,,,,LGYSAH-3198,,,,LGYSAH-2785,LGYSAH-2935,LGYSAH-2700,LGYSAH-1633,,,,,,,,,,,,,,,,,,,,,LGYSAH-10097,LGYSAH-10113,LGYSAH-15624,LGYSAH-15462,LGYSAH-15464,LGYSAH-15472,LGYSAH-15474,LGYSAH-15374,LGYSAH-15445,,,,,,,,,,,,LGYSAH-5386,LGYSAH-5387,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Create ""IL Supplemental Grant Funds"" task*
+
+Given the need to calculate supplemental grant funds and obtain approvals,
+
+When
+ * a user selects ""Yes"" for ""Is supplemental funding requested?"" (LGYSAH-3507) AND Grant Type = IL
+
+Then
+ * Create an ""IL Supplemental Grant Funds"" task
+ * Assign the task to {color:#de350b}Agent{color}
+ ** Send in-app notification to assignee
+ * Set the due date for 5 business days from the date the task is created
+
+*AC 2: Obtain supporting documentation*
+
+Given an ""IL Supplemental Grant Funds"" task is created and assigned,
+
+When a user views the task,
+
+Then,
+ * send a notification to the Builder via the Builder Portal and email requesting supporting documentation for the supplemental funds
+ * Display list of documents uploaded to the case that meet the following criteria: 
+ ** {color:#172b4d}Document Type: Description of Materials{color}
+ ** {color:#de350b}Document Type: Floor Plans{color}
+ ** {color:#de350b}Document Type: Mechanical Plans{color}
+ ** {color:#de350b}Document Type: Electrical Plans{color}
+ ** {color:#172b4d}Document Type: Change Order{color}
+ ** Display only most recently uploaded document that meets the document type criteria
+ ** For each document display the following: 
+ *** Document Type
+ *** Date Uploaded
+ *** Uploaded by
+ *** Document Status
+ * {color:#de350b}Display required field labeled ""Purpose of Supplemental""{color}
+ ** {color:#de350b}Options:{color}
+ *** {color:#de350b}Change Order{color}
+ *** {color:#de350b}Other{color}
+ **** {color:#de350b}If selected, display required text box labeled: ""Other - Purpose of Supplemental""{color}
+ * Display a required field labeled ""Has sufficient documentation been provided to support the supplemental grant fund request?""
+ ** Options
+ *** Yes
+ **** On select,
+ ***** Continue to AC 3
+ *** No
+ **** On select,
+ ***** display text ""Contact the builder to request supporting documentation.""
+ ***** Display text ""Upload supporting documentation, if applicable""
+ ****** display file upload function
+ ***** Display required checkbox field ""Sufficient supporting documentation gathered to proceed.""
+ ****** On select, 
+ ******* Continue to AC 3
+
+*AC 3: Supplemental grant plan calculation*
+
+Given the need to perform a grant plan calculation for supplemental funds,
+
+When a user completes the field ""Has sufficient documentation been provided to support the supplemental grant fund request?"" OR ""Sufficient supporting documentation gathered to proceed."" = TRUE
+
+Then
+ * Display {color:#DE350B}+*read-only*+{color} Original Grant Plan Calculation (see LGYSAH-3453)
+ * Display {color:#DE350B}+*read-only*+{color} Original Grant Amount
+ * Display ""Requested Amount of Supplemental Funding"" 
+ * Display {color:#DE350B}+*read-only*+{color} ""Grant Funds Available""
+ * Display {color:#DE350B}+*read-only*+{color} ""Total Project Cost""
+ * Display text ""Review supplemental funds request. Are values correct?""
+ * IF Are Values Correct? = No display ""Please correct values and submit for approval""
+ * IF Are Values Correct? = Yes {color:#de350b}enable{color} ""{color:#de350b}Submit{color}"" button 
+ ** On click, 
+ *** Set value of ""Supplemental Funds Status"" = ""Pending Approval""
+ *** Trigger ""Supplemental Funds Coordinator Concurrence"" task (see LGYSAH-3562)
+ *** resolve ""IL Supplemental Grant Funds"" task
+ * {color:#de350b}Display message: ""Submitting will create a review for concurrence task for the Coordinator.""{color}
+ * {color:#de350b}Display ""Submit"" button {color}
+ ** {color:#de350b}Enable once all task criteria are met{color}",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Tue May 06 14:45:17 EDT 2025 - Updated AC 3 to provide additional clarity that the previously entered fields from the grant plan calculation, cost analysis, and grant funds available should be read-only and not editable.",,,,,,,,,,18.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlrj:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/11/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3788805,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,832.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"12/19/2024 10:03 AM;jenna.honeywell@va.gov;Per discussion in 12/18 call, added ""Purpose of Supplemental"" field in order to capture ""Other"" scenarios.;;;","01/27/2025 12:55 PM;arianne.brown@va.gov;[~cassidy.brown@va.gov]  Edited AC 1 from ""assign task to Case Owner"" to ""assign task to Agent"";;;","02/03/2025 03:51 PM;jenna.honeywell@va.gov;Edited to account for previously discussed changes related to conditionally labeled buttons - explicitly added a Submit button and accompanying message.
+
+cc: [~cassidy.brown@va.gov] [~srikanth.vemula@va.gov] [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","02/25/2025 01:35 PM;stevie.moody@va.gov;Updated document types being displayed to align with the types provided to the builder when uploading plans. 
+
+From: 
+ * Document Type: Plans
+
+To: 
+ * Document Type: Floor Plans
+ * Document Type: Electrical Plans
+ * Document Type: Mechanical Plans
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","04/30/2025 02:57 PM;stevie.moody@va.gov;Updated AC 1 to reflect the correct language for the question that is asked in LGYSAH-3507 from ""Is a supplemental grant requested?"" to ""Is supplemental funding requested?"" and added ""AND Grant Type = IL"" to keep it consistent with the criteria for triggering this task as defined in LGYSAH-3507.;;;","05/06/2025 02:45 PM;stevie.moody@va.gov;Updated AC 3 to provide additional clarity that the previously entered fields from the grant plan calculation, cost analysis, and grant funds available should be read-only and not editable.;;;",,,,,,,,,,,,,,,,,,,,,,,
+"IL Grant Denial Concurrence | Check eFolder for VR&E denial letter",LGYSAH-3476,3748660,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,kamanashis.nath@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/22/2024 12:02 PM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,estimate_done,final_approval_stories,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,,,"As the SAHSHA System, I want to check for existence of VR&E denial letter in the veteran's eFolder in VBMS, so that I can download it and save it to the case.",,amarendra.tummala@va.gov,arunkumar.gopalkrishnan@va.gov,CAMRON.WALL@va.gov,eric.petanovich@va.gov,jayamaruthyraman.jaganathan@va.gov,jenna.honeywell@va.gov,jennifer.spencer1@va.gov,srikanth.vemula@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3711,LGYSAH-3909,LGYSAH-2216,LGYSAH-2158,,,,,LGYSAH-14915,LGYSAH-14377,LGYSAH-14378,LGYSAH-14380,LGYSAH-14382,LGYSAH-14385,LGYSAH-14387,,,,,,,,,,LGYSAH-10867,LGYSAH-15545,LGYSAH-15546,LGYSAH-11928,LGYSAH-11929,,,,,,,,,,,,,,,,LGYSAH-4708,,,,,,,,,,"05/14/2025 09:22 AM;CAMRON.WALL@va.gov;image-2025-05-14-09-22-06-756.png;https://jira.devops.va.gov/secure/attachment/1079055/image-2025-05-14-09-22-06-756.png",,,,,,,,,,,,,,"*AC 1: System will check eFolder for document existence*
+
+GIVEN I am CO and want the VR&E Denial Letter to be uploaded to the grant case
+
+WHEN
+ * VR&E denial issued per:
+ ** LGYSAH-3620 AC 3.1
+ ** LGYSAH-3234 AC 3.3
+
+THEN
+ * I want the system to periodically check the veteran's eFolder in VBMS for existence of VR&E denial letter 
+ ** Look for a document via Claims Evidence API where
+ *** Document ID = 1297    
+ *** Document Description = VR-58 Decision Letter 
+ ** The periodic check is
+ *** Every 5 days after the denial has issued until 30 business days have passed
+
+ 
+
+*AC 2: When document found, download*
+
+GIVEN I am the system querying the veteran's eFolder in VBMS
+
+WHEN I have found a document via Claims Evidence API where
+ * Document ID = 1297    
+ * Document Description = VR-58 Decision Letter 
+
+THEN
+ * I will download the found documents and set
+ ** Document Category = Independent Living Documents
+ ** Document Type = VR&E Denial Letter
+
+ 
+
+*AC 3: When not found, create task for VR&E Counselor*
+
+GIVEN I am the system querying the veteran's eFolder in VBMS
+
+WHEN
+ * I have not found a document that has a ""Document Type Label"" like ""denial""
+ * AND 30 days have passed since first SLA
+
+THEN
+ * I will create a task for the VR&E Counselor to upload the denial letter as outlined in LGYSAH-3143
+
+ ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Camron Wall - Fri Jun 06 09:12:32 EDT 2025 - Updating the AC based on the refined requirements in the previous comments.,,,,,,,,,,19.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd96v:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/21/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3748660,""testStatuses"":[]}",,,,,,,,,,,,,,kamanashis.nath@va.gov,,,,,,847.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/10/2024 12:39 AM;jennifer.spencer1@va.gov;*PO_DOR REVIEW:*  [~CAMRON.WALL@va.gov]  Please review AC3.  Should read as 
+
+WHEN
+-I have found- a document that has a ""Document Type Label"" like ""denial"" {color:#4C9AFF}is not found{color}
+AND 30 days have passed since first SLA
+
+If you agree, please update.  Thanks;;;","09/10/2024 07:54 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] AC 3 has been updated. Note that I'm using syntax that assumes the perspective of the ""system"" ;;;","10/23/2024 01:24 PM;srikanth.vemula@va.gov;[~jenna.honeywell@va.gov] Need to discuss all the stories under IL Grant Denial Concurrence, what is the reason for polling ? Is the VRE Final Approver expected to upload the Denial letter directly to VBMS and in the case that they dont we end up creating  a reminder task ? (27845);;;","10/24/2024 01:09 PM;jenna.honeywell@va.gov;[~srikanth.vemula@va.gov] 
+
+Discussed 10/24 - search for document similar to claim/26-4555 and download/save to case if found.  If next, create subsequent task outlined in LGYM-27845
+
+cc [~Nish.Suchdev@va.gov] ;;;","10/25/2024 11:39 AM;srikanth.vemula@va.gov;[~arunkumar.gopalkrishnan@va.gov] we need an API for SF to trigger which would make a call to VBMS and download letter if present if not the check needs to happen periodically per AC1;;;","10/25/2024 11:40 AM;srikanth.vemula@va.gov;[~jenna.honeywell@va.gov] in AC2 when document is found do we need to create some sort of notification to be sent to the VRE Counselor that this document has been found and uploaded to the Case ?;;;","10/29/2024 10:59 AM;jenna.honeywell@va.gov;[~srikanth.vemula@va.gov] I think we are fine without it - we have a notification if the document is missing and they need to upload (LGYM-27845).  There has been a lot of discussion about wanting to minimize notifications so I think this is not needed since no action is required.;;;","12/16/2024 04:01 PM;jenna.honeywell@va.gov;Note: did not need to edit for button language, Updated w/ new story numbers;;;","04/09/2025 07:53 AM;eric.petanovich@va.gov;hey [~amarendra.tummala@va.gov]  do you know if the connection for this is available?;;;","04/09/2025 10:51 PM;amarendra.tummala@va.gov;[~eric.petanovich@va.gov] , this story relates to checkDocuemnt API, and that API is up and running.;;;","04/15/2025 03:24 PM;sharon.perry@va.gov;[~CAMRON.WALL@va.gov]  AC1 says that there is a periodic check based on  ""SLA from Gina"" every 5 days after first SLA.  How do I determine that?
+
+ ;;;","04/15/2025 03:34 PM;CAMRON.WALL@va.gov;[~sharon.perry@va.gov] you can do every 5 days from case creation;;;","04/18/2025 11:55 AM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov] 
+
+On VBMS E-Folder, we identify the Denial Letter as - VR-20 - VRE Denial of Request Letter.
+
+Which of these do they equate to on SAHSHA side:
+
+- Denial Notification
+- SAH Appeal Denial Letter;;;","04/18/2025 12:32 PM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] 
+
+that's defined in AC 2:
+
+THEN
+ * I will download the found documents and set
+ ** *Document Category = Independent Living Documents*
+ ** *Document Type = VR&E Denial Letter*;;;","04/22/2025 02:02 PM;sharon.perry@va.gov;[~CAMRON.WALL@va.gov]  Do we need to check for the existence on the file in S3 before we look in the veteran's eFolder?;;;","04/22/2025 02:33 PM;CAMRON.WALL@va.gov;[~sharon.perry@va.gov] right, per AC 2, the goal is to download the document to the SAHSHA system, so if it already exists, then this process no longer needs to run.
+
+ ;;;","04/24/2025 02:51 PM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov] 
+
+This is what the Claims Evidence People Say:
+
+""Based on the Master Document Type list, 1244 VR-20 Denial of Request was made inactive in 2020.
+
+It still shows on the Document type list, but status is inactive. We have test cases with that doc type in their eFolder, but it will not allow you to upload because of the status.""
+
+ ;;;","04/25/2025 09:58 AM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] thanks for the update. I'll need to reach out to Oscar to confirm with him how to proceed.;;;","04/28/2025 09:14 AM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov] - This is what Danielle Lassiter came back today with.
+
+Good Morning! Follow-up about the inactive document type. After further research VR&E requested that document type 1244 be deleted/inactive in 08/2020. We looked through the requirement and Master Document Type List, and there is no mention of a direct replacement. ;;;","05/07/2025 09:53 AM;CAMRON.WALL@va.gov;[~jayamaruthyraman.jaganathan@va.gov] [~eric.petanovich@va.gov] [~arunkumar.gopalkrishnan@va.gov] [~amarendra.tummala@va.gov] 
+
+`Adverse Decision Letter – VR -58` should be used.
+
+Response from the business:
+
+Good morning Cameron,
+
+I reached out to Gina, and she confirmed that is correct that the letter is no longer utilized. The new letter is Adverse Decision Letter – VR -58. There are also, two positive decision letters VR-64 and VR-67.
+
+Hopefully, this helps.
+
+*Ashley Pontiff*
+
+*Accounts Management Officer (AMO)*
+
+Loan Guaranty Service (LGS)
+
+U.S. Department of Veteran Affairs;;;","05/07/2025 10:00 AM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov] What is the Document_Type_Id for the ""Adverse Decision Letter – VR -58""?
+
+For the earlier one (VR-20 - VRE Denial of Request Letter ), we were told the value is - 1244.
+
+""providerData.documentTypeId"": {
+    ""evaluationType"": ""EQUALS"",
+    ""value"": ""\""[1244]\""""
+}
+
+CC- [~amarendra.tummala@va.gov] ;;;","05/07/2025 10:28 AM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] I dont know.
+
+I don't have access to the list. If you look at the list, I would expect you should find a match on the description.;;;","05/07/2025 03:23 PM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov] [~cassidy.brown@va.gov] [~amarendra.tummala@va.gov] 
+
+Response from Claims Evidence Team:
+
+Good Afternoon Arun,
+
+On our side we see ""VR-58 Decision Letter"" having a Document_Type_Id value of 1297. It does not say Adverse in front, is that the same document you were looking for? For ""VR-20 - VRE Denial of Request Letter"" the Document_Type_Id has a value of 1244. Thank you! ;;;","05/07/2025 03:39 PM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] [~amarendra.tummala@va.gov] 
+
+I will be reaching out to confirm with the business.;;;","05/13/2025 09:59 AM;jennifer.spencer1@va.gov;*CONCERNS from AD* {color:#4c9aff}(Bryant Lacey{color}):  [~CAMRON.WALL@va.gov] / [~jenna.honeywell@va.gov]  
+
+The concept of denial currently in SAHSHA seems to be carrying over here.  This original SAHSHA approve or deny functionality was designed prior to AMA, so a denial was the end of a process.  With AMA, anything denied can be appealed, so it seems like we’d want to perhaps revisit our terminology?  These grants aren’t denied.  They are basically stopped until the paperwork is revised to ensure compliance w/ program requirements.  Just seems like we’re building out extra steps for a process that is based on the use of the terminology ‘denial’.  Perhaps instead of approve or deny, we replace deny with ‘pending further development.’{color:#4c9aff} {color}[05/09/2025]
+
+ ;;;","05/14/2025 09:23 AM;CAMRON.WALL@va.gov;[~amarendra.tummala@va.gov] [~arunkumar.gopalkrishnan@va.gov] [~jayamaruthyraman.jaganathan@va.gov] [~cassidy.brown@va.gov] 
+
+Confirmed with the business.
+
+!image-2025-05-14-09-22-06-756.png!
+
+Please use the ""VR-58 Decision Letter"" document type that corresponds to: 
+{code:java}
+        {
+            ""id"": 1297,
+            ""createDateTime"": ""2019-06-03"",
+            ""modifiedDateTime"": ""2024-10-28T15:14:48"",
+            ""name"": ""L1297"",
+            ""description"": ""VR-58 Decision Letter"",
+            ""isUserUploadable"": true,
+            ""is526"": false,
+            ""documentCategory"": {
+                ""id"": 215,
+                ""createDateTime"": ""2014-01-15"",
+                ""modifiedDateTime"": ""2014-04-28T14:44:52"",
+                ""description"": ""Vocational Rehabilitation and Employment Documents""
+            }
+        } {code};;;","05/14/2025 04:52 PM;jayamaruthyraman.jaganathan@va.gov;[~amarendra.tummala@va.gov] what is the document type id for this, 1297 or 215? cc: [~samuel.morrison@va.gov] [~sharon.perry@va.gov] ;;;","05/18/2025 09:33 PM;amarendra.tummala@va.gov;[~jayamaruthyraman.jaganathan@va.gov] ,
+
+You can get these descriptions from cmmn_lookup extract that was shared by Data team with all of you.
+|1297|VR-58 Decision Letter|
+
+|215|Monthly Utility Statement|;;;","06/06/2025 09:12 AM;CAMRON.WALL@va.gov;Updating the AC based on the refined requirements in the previous comments.;;;"
+"Cashflow Analysis | VR&E Counselor IL Monetary Waiver Review",LGYSAH-3377,3744776,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Joe.Garcia5@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/21/2024 11:12 AM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,final_approval_stories,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,"As an VR&E Counselor, I want to review the Monetary Waiver so that we can ensure additionally required funds are available for the veteran's project.",,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,Jota.Yamaguchi@va.gov,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-9649,,,,,,,,LGYSAH-9649,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-2536,LGYSAH-3701,LGYSAH-1668,LGYSAH-4090,LGYSAH-6774,,,,LGYSAH-14916,LGYSAH-14449,LGYSAH-14450,LGYSAH-14455,LGYSAH-14451,LGYSAH-14452,LGYSAH-14453,LGYSAH-14454,LGYSAH-14456,LGYSAH-14458,,,,,,,LGYSAH-9649,LGYSAH-10890,LGYSAH-14627,LGYSAH-17055,LGYSAH-17056,LGYSAH-17085,,,,,,,,,,,,,,,LGYSAH-4612,LGYSAH-4470,LGYSAH-9571,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Assign task to VR&E Counselor*
+
+GIVEN I am the VR&E Counselor associated with a grant case
+
+WHEN 
+ * Grant Type = IL
+ * AND ""Monetary Waiver"" selected as funding source in LGYSAH-3436
+ * AND other funds not available (as indicated by Agent):
+ ** HISA
+ ** Personal funds
+ ** SAH/SHA grant funds
+ * AND the ""Additional Funds Needed"" task is resolved with sufficient proof being documented
+
+THEN
+ * Create the ""VR&E Counselor IL Monetary Waiver Review"" task
+ * I am assigned to the task 
+ ** I will be notified via email and in-app notification
+ ** Set Due Date to 30 business days from task creation.
+ * While the task is open -
+ ** I shall be required to contact Veteran every 20 business days instead of the Agent being required
+
+ 
+
+*AC 2: VR&E will be able to review the monetary waiver* 
+
+GIVEN I am the VR&E Counselor working on the ""VR&E Counselor IL Monetary Waiver Review"" task
+
+THEN
+ * Display text instructions reading: 
+ ** {color:#de350b}It has been indicated that a monetary waiver is needed to proceed with this case. Please review the grant case and respond with your decision.{color}
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Financial information can be viewed in the Processing tab 
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ *** {color:#172b4d}Relevant story outcomes to display:{color}
+ **** {color:#172b4d}LGYSAH-3251 - AAO bid waiver review {color}
+ **** {color:#172b4d}LGYSAH-3436 - additional funds needed task - show response to reasonable/customary question{color}
+ * I will be able to upload the Preliminary Waiver Submission when all VR&E necessary approvals granted (outside of system)
+ ** Document Category = Waivers Data
+ ** Type = Preliminary Waiver Submission
+ * I will see a required question - ""Does VR&E Service Team concur with waiver request?""
+ ** Options
+ *** Yes
+ **** {color:#de350b}On select, display message: ""Submitting will create a review for concurrence task for Central Office."" {color}
+ *** No
+ **** {color:#de350b}On select, display message: ""Submitting will deny the monetary waiver and create a review for concurrence task for grant denial.""{color}
+ * When I select ""Yes""
+ ** I will be able to upload a signed copy of the waiver
+ *** Document Category = Waivers Data
+ *** Document Type = Signed Monetary Waiver
+ * When I select ""No""
+ ** I will be able to enter reason in a required paragraph text box, labeled ""Decision rationale""
+ *** {color:#de350b}Text entered will be displayed in the Task Outcomes component{color}
+ ** I will be able to optionally upload denial documentation
+ *** On upload, set
+ **** Document Category = Waivers Data
+ **** Document Type = Waiver Denial
+ * Display ""Submit"" button 
+ ** Enable only when all required components are complete
+ ** If ""Yes"" selected, 
+ *** Resolve task
+ *** Send in-app notification of decision to Agent
+ *** Task CO queue with the ""CO Monetary Waiver Review"" task per LGYSAH-3365
+ ** If ""No"" selected, 
+ *** Resolve task
+ *** Send in-app notification of decision to Agent
+ *** Create a the VR&E counselor task per LGYSAH-3620 to review the denial",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jota Yamaguchi - Mon Aug 18 14:10:21 EDT 2025 - updating AC per&nbsp;LGYSAH-14627 cc&nbsp;[~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,26.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd41r:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/02/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3744776,""testStatuses"":[]}",,,,,,,,,,,,,,srinivas.viswanadha@va.gov,,,,,,848.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"12/16/2024 05:15 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed changes to approval/concurrence story mechanics
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration 
+ * Fleshed out denied waiver path. Previously did not specify which task would occur next. Edited to be consistent with waiver denial path from CO and Chief waiver review stories.;;;","01/13/2025 06:00 PM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov] [~stevie.moody@va.gov] 
+
+AC 1 says the task should be created 
+{quote}WHEN 
+ * Grant Type = IL
+ * AND ""Monetary Waiver"" selected as funding source in LGYSAH-3436
+ * *AND other funds not available (as indicated by Agent)*{quote}
+ 
+
+But AC 2 of LGYSAH-3436 indicates that the task should always be created if Grant Type = IL and Monetary Waiver is selected (Regardless of other documents)
+{quote}I can see an option indicating source of funds with document upload (each document) 
+ * Liquid assets
+ * Loan
+ * HISA
+ * Home assistance program
+ * Monetary waiver
+ ** _display only if Grant Type = IL_ 
+ ** _display a required question -_ ""Is it reasonable and customary?""
+ *** Yes
+ *** No
+ *** *Regardless of response, trigger LGYSAH-3377*{quote}
+Which is correct?;;;","01/15/2025 01:35 PM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov] 
+
+The trigger is still valid - the ""regardless of response.."" refers specifically to that question. So it's basically indicating that the answer to the ""Is it reasonable and customary?"" does not impact the triggering of LGYSAH-3377. 
+
+cc [~stevie.moody@va.gov] ;;;","02/21/2025 12:37 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+ # Language added to AC 2 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks
+
+Button labels/message 
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes"" selected
+ ### ""No"" selected ;;;","07/23/2025 01:51 AM;Joe.Garcia5@va.gov;All tests passed in SAHSPRQA;;;","08/18/2025 02:10 PM;Jota.Yamaguchi@va.gov;updating AC per LGYSAH-14627
+
+cc [~jennifer.spencer1@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,,
+"IL Change Orders | VRE Counselor decision on change order request",LGYSAH-3344,3787656,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Nathan.Alvarez@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,09/06/2024 01:49 PM,11/07/2025 06:01 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,,"As a VRE Counselor, I want to provide final approval for change orders for IL grants, so that I can ensure the change order is in line with all VRE requirements.",,jenna.honeywell@va.gov,jennifer.spencer1@va.gov,naphtali.famoh@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,LGYDSO-4489,,,,,,LGYSAH-9211,,,,LGYSAH-3384,,,,LGYSAH-9211,LGYSAH-11654,LGYSAH-16241,,,,,,,,,,,,,,,,,LGYSAH-3438,,,,LGYSAH-2163,LGYSAH-2161,LGYSAH-2320,LGYSAH-1956,LGYSAH-7261,,,,,,,,,,,,,,,,,,,,LGYSAH-15578,LGYSAH-11654,LGYSAH-16411,LGYSAH-16410,LGYSAH-15438,LGYSAH-15306,LGYSAH-15441,LGYSAH-15442,LGYSAH-15443,LGYSAH-16188,,,,,,,,,LGYSAH-7688,LGYSAH-9073,LGYSAH-5374,LGYSAH-7399,LGYSAH-7401,LGYSAH-7404,,,,,,,,,,,,,,,,,,,,,"*AC 1: Create an ""IL VRE Counselor Change Order Approval"" task*
+
+Given the need to provide approval for change orders meeting certain criteria,
+
+When an AAO resolves an ""IL AAO Change Order Review"" task by ""Do you recommend approval of the change order?"" = ""Yes, recommend approval"" (LGYSAH-3438 AC 3)
+
+Then
+ * Create the ""IL VRE Counselor Change Order Approval"" task
+ * Assign this task to the VRE Counselor for the case
+ ** Notify the assignee in-app
+ * Set the due date of the task to 5 business days after the task is created
+
+*AC 2.1: VRE Counselor will approve, deny, or request revisions for a change order*
+
+Given I am a user assigned an ""IL VRE Counselor Change Order Approval"" task ,
+
+When I access the task, 
+
+Then 
+ * Display text instructions reading: 
+ ** Confirm whether the change order meets requirements.
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Financial information can be viewed in the Processing tab 
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ * Display selected values from LGYSAH-3561 AC 2.1 in the
+ ** ""Does the change order increase construction costs?""
+ ** ""Does the change order change the approved IL scope of work?""
+ * Display a required field to indicate approval:
+ ** ""Do you approve the change order?""
+ ***  Options
+ **** Yes, change order approved
+ ***** {color:#de350b}On select, display message: ""Submitting will serve as change order approval.""{color}
+ **** No, request revisions
+ ***** {color:#de350b}On select, display message: ""Submitting will send the change order back to the Agent for revision.""{color}
+ **** No, reject change order
+ ***** {color:#de350b}On select, display message: ""Submitting will reject this change order.""{color}
+ * {color:#172b4d}Display ""Submit"" button {color}
+ ** {color:#172b4d}Enable once all required components are complete{color}
+
+*AC 2.2: VRC provides reason for requesting revisions*
+
+Given I am a user working on an ""IL VRC Change Order Approval"" task 
+
+When ""Do you approve the change order?"" = ""No, request revisions""
+
+Then
+ * Display a required paragraph text field ""Revisions Needed""
+ ** Display entered text in the {color:#de350b}Task Outcomes component{color}
+ * On submit, 
+ ** Create a new task for ""Agent Change Order Request Review"" for the Agent (LGYSAH-3292)
+ *** Notify Agent via in-app notification
+ **** Include the ""Revisions Needed"" field content for Agent reference 
+ ** Notify Coordinator via in-app notification of Revision Needed
+ ** Notify AAO via in-app notification of Revision Needed
+ ** Resolve the ""IL VRC Change Order Approval"" task 
+
+*AC 2.3: VRE Counselor rejects change order*
+
+Given I am a user working on an ""IL VRE Counselor Change Order Approval"" task
+
+When ""Do you approve the change order?"" = ""No, reject change order""
+
+Then
+ * Display a required field ""Reason for Rejection""
+ ** Display entered text in the {color:#de350b}Task Outcomes component{color}
+ * On submit, 
+ ** Notify builder via email and in-app notification of Rejection 
+ ** Notify Agent via in-app notification
+ ** Notify Coordinator via in-app notification
+ ** Notify AAO via in-app notification
+ ** Resolve the ""IL VRE Counselor Change Order Approval"" task
+
+*AC 2.4: VRE Counselor approves change order*
+
+Given I am a user working on an ""IL VRE Counselor Change Order Approval"" task,
+
+When ""Do you approve the change order?"" = ""Yes, change order approved""
+
+Then 
+ * On submit, 
+ ** Resolve ""IL VRE Counselor Change Order Approval"" task
+ ** System will update the Total Project Cost field to ( Total Project Cost + Change Order Amount ). 
+ ** Notify Agent of Approved Change Order
+ ** Notify Coordinator of Approved Change Order
+ ** Notify AAO of Approved Change Order
+ ** Create an ""CI Schedule and Supplemental Confirmation"" task (LGYSAH-3507) ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Thu Feb 27 11:07:51 EST 2025 - [~naphtali.famoh@va.gov]&nbsp; 1) Yes 2) I think this may be a solutioning/architecture question - we don't have anything explicit laid out.&nbsp; I would think that if a change order is submitted, it would be confined to a distinct concurrence flow.&nbsp; cc [~samuel.morrison@va.gov] [~stevie.moody@va.gov] [~cassidy.brown@va.gov] [~manoj.sharma2@va.gov]&nbsp;",,,,,,,,,,28.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlq7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/05/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3787656,""testStatuses"":[]}",,,,,,,,,,,,,,mitchell.shaver@va.gov,,,,,,832.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/17/2025 05:55 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed changes to approval/concurrence story mechanics
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration ;;;","02/11/2025 09:49 AM;stevie.moody@va.gov;Removed from AC 2.3 per Cassidy's request, since event logs will be handled separately. 
+ * Log an Event for Change Order Rejected
+
+[~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~srikanth.vemula@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","02/21/2025 05:43 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2.1
+ # Language added to AC 2.1, 2.2, and 2.3 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks
+
+Button labels/message 
+ # WHEN statement in AC 1 edited because it previously mentioned a conditionally labeled button
+ # Button label changed to standard ""Submit"" (AC 2.1)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes, change order approved"" selected
+ ### ""No, request revisions"" selected
+ ### ""No, reject change order"" selected ;;;","02/26/2025 10:48 AM;jennifer.spencer1@va.gov;*PO REVIEW:*  Approve specific changes by [~jenna.honeywell@va.gov] as outlined above.;;;","02/26/2025 05:24 PM;naphtali.famoh@va.gov;Hi [~jenna.honeywell@va.gov] 
+ # Can there be more than one Change Order in one Grant Case?
+ # If yes, what criteria will be used to determine from which Change Order to pull/update update on this Task?
+
+cc: [~samuel.morrison@va.gov] , [~stevie.moody@va.gov],  [~cassidy.brown@va.gov] , [~manoj.sharma2@va.gov] ;;;","02/27/2025 11:07 AM;jenna.honeywell@va.gov;[~naphtali.famoh@va.gov] 
+
+1) Yes
+
+2) I think this may be a solutioning/architecture question - we don't have anything explicit laid out.  I would think that if a change order is submitted, it would be confined to a distinct concurrence flow. 
+
+cc [~samuel.morrison@va.gov] [~stevie.moody@va.gov] [~cassidy.brown@va.gov] [~manoj.sharma2@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,,
+"Grant Approval Concurrence | VR&E Uploads Independent Living Plan",LGYSAH-3310,3806188,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,azahidur.rahman@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,09/12/2024 04:33 PM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,estimate_done,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,,,,,"As a VR&E user, I want a task to upload the Independent Living Plan, so I can ensure SAH is provided with the documentation they need to proceed with construction.",,azahidur.rahman@va.gov,jenna.honeywell@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3192,,,,,,LGYSAH-1686,LGYSAH-3893,LGYSAH-4096,LGYSAH-2426,LGYSAH-7092,,,,LGYSAH-14400,LGYSAH-14403,LGYSAH-14402,LGYSAH-14404,LGYSAH-14405,LGYSAH-14406,LGYSAH-14410,LGYSAH-14407,LGYSAH-14408,LGYSAH-14409,LGYSAH-14411,LGYSAH-14423,LGYSAH-14433,LGYSAH-14435,LGYSAH-14431,LGYSAH-14430,LGYSAH-10314,,,,,,,,,,,,,,,,,,,,LGYSAH-6414,LGYSAH-9994,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Create IL Plans Upload task*
+
+GIVEN I am the VRE Counselor associated to the grant case
+
+WHEN
+ * The AO resolves the ""AO Final Approval Review"" task with ""Is there sufficient information to grant final approval?"" = Yes per LGYSAH-3192
+ * AND Grant Type = IL
+
+THEN 
+ * Create the ""IL Plans Upload"" task
+ * Assign the task to the VRE Counselor on the case
+ * Notify the VRE Counselor via email
+ * The due date = 5 business days from task assignment
+
+*AC 2: VRE Counselor to upload the Independent Living / Rehabilitation Plan*
+
+Given an ""IL Plans Upload"" task is created and assigned,
+
+When a user views the task,
+
+Then
+ * Display text ""Please upload the Independent Living / Rehabilitation Plan""
+ ** Category: Independent Living Documents
+ ** Type: IL or Rehab Executed Plan
+ * Display file upload function
+ * {color:#de350b}Display message: ""Submitting will resolve this task.""{color}
+ * Display ""Submit"" button 
+ ** Enable once at least 1 file uploaded
+ ** On click, 
+ *** Resolve task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Fri Jan 10 17:02:17 EST 2025 - Edits made:&nbsp; * Previously discussed changes to account for lack of conditionally labeled buttons&nbsp; * Changed linked story numbers to account for migration",,,,,,,,,,27.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd7pz:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/19/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3806188,""testStatuses"":[]}",,,,,,,,,,,,,,azahidur.rahman@va.gov,,,,,,826.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/10/2025 05:02 PM;jenna.honeywell@va.gov;Edits made: 
+ * Previously discussed changes to account for lack of conditionally labeled buttons 
+ * Changed linked story numbers to account for migration;;;",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"IL Grant Denial Concurrence | VR&E Officer Denial Letter Upload",LGYSAH-3300,3748669,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,james.bryant21@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/22/2024 12:04 PM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,eFolder_dependency,estimate_done,final_approval_stories,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,"As a VR&E Officer, I want to be able to upload the VR&E Denial Letter when the system has not downloaded it from VBMS and the VR&E Counselor did not upload it.",,jenna.honeywell@va.gov,Smita.Pataskar@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-11025,LGYSAH-11026,LGYSAH-10863,LGYSAH-10892,LGYSAH-13176,LGYSAH-14215,,,,,,,,,,,,,,LGYSAH-3143,,,,LGYSAH-3018,LGYSAH-3745,LGYSAH-3773,LGYSAH-1589,,,,,LGYSAH-14915,LGYSAH-14377,LGYSAH-14378,LGYSAH-14380,LGYSAH-14382,LGYSAH-14385,LGYSAH-14387,,,,,,,,,,LGYSAH-11025,LGYSAH-11026,LGYSAH-10863,LGYSAH-10892,LGYSAH-14215,LGYSAH-15042,,,,,,,,,,,,,,,LGYSAH-4866,LGYSAH-10002,,,,,,,,,,,,,,,,,,,,,,,"*AC 1:* *VR&E Officers will be assigned the VR&E Officer Denial Letter Upload task* 
+
+GIVEN I am the VR&E Officer associated to the grant case
+
+WHEN
+ *  The  ""VR&E Counselor Upload Denial Letter"" task ( LGYSAH-3143) is automatically resolved due to inactivity by the VR&E Counselor 
+
+THEN
+ * The ""VR&E Officer Upload Denial Letter"" task will be created
+ * I will receive an email notification and an in-app notification of the task assignment
+ * Set Due date = 5 business days from assignment
+ * I will receive an email reminder if I do not resolve the task within the due date
+ * My task will auto-resolve if I do not resolve within 5 days after the due date is passed due
+ ** Notify the AAO associate to the grant case when my task auto-resolves due to inactivity
+
+ 
+
+*AC 2: VR&E Officer can upload documents* 
+
+GIVEN I am the VR&E Officer working on the  ""VR&E Officer Upload Denial Letter"" task 
+
+THEN
+ * I will see a Prompt - ""Upload VR&E denial letter""
+ * I will be able to upload the VR&E Denial Letter
+ ** On upload, set
+ *** Document Category = Independent Living Documents
+ *** Document Type = VR&E Denial Letter
+ * I will see a ""Submit"" button
+ ** Display message: ""Submitting will resolve this task."" 
+ ** enabled only when a document is uploaded
+ ** On click, Resolve my task
+
+ ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Smita Pataskar - Thu Mar 20 15:38:45 EDT 2025 - [~manoj.sharma2@va.gov]&nbsp; In AC 1, it is mentioned that&nbsp; WHEN * &nbsp;The &nbsp;""VR&amp;E Counselor Upload Denial Letter"" task (&nbsp;LGYSAH-3143) is automatically resolved due to inactivity by the VR&amp;E Counselor&nbsp; Should we create a scheduled flow to run daily and check if it has been 5 days after due date on Task Type from LGYSAH-3143 (VR&amp;E Counselor Denial Letter Upload) and if it is still open and then create current task? cc: [~sharon.perry@va.gov]&nbsp;",,,,,,,,,,23.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd97b:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/23/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3748669,""testStatuses"":[]}",,,,,,,,,,,,,,Cj.Heiligmann@va.gov,,,,,,847.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/22/2024 01:16 PM;jenna.honeywell@va.gov;If reassignment unavailable, otherwise delete;;;","12/16/2024 04:05 PM;jenna.honeywell@va.gov;Note: changed button label/added message ;;;","03/20/2025 03:38 PM;Smita.Pataskar@va.gov;[~manoj.sharma2@va.gov] 
+
+In AC 1, it is mentioned that 
+
+WHEN
+ *  The  ""VR&E Counselor Upload Denial Letter"" task ( LGYSAH-3143) is automatically resolved due to inactivity by the VR&E Counselor 
+
+Should we create a scheduled flow to run daily and check if it has been 5 days after due date on Task Type from LGYSAH-3143 (VR&E Counselor Denial Letter Upload) and if it is still open and then create current task?
+
+cc: [~sharon.perry@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,,,,,
+"Grant Case Processing: Intake | IL Referral Review",LGYSAH-3278,3318308,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Joe.Garcia5@va.gov,Eden.Mekonnen@va.gov,Eden.Mekonnen@va.gov,06/18/2024 10:05 AM,12/14/2026 04:08 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,estimate_done,INT_DEP,intake_stories,loe_L,oit_dor,phx_sahsha_nwo,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,wave3,Workflow&Integrations,,,,,,,"As an SAH Coordinator, I shall be able to review the IL memo and CILA documents on an Independent Living case, so that the case moves on to case assignment or the referral goes back to VR&E.
+
+_Intake step:_ Eligibility and entitlement decided. _Task:_ IL Referral Review. _Exception handled:_ Independent Living referral does not meet the criteria. On-site decision of 7 December 2026: send the referral back to VR&E to revise the scope, or reject and close, with a log and a notification.",,CAMRON.WALL@va.gov,cassidy.brown@va.gov,Eden.Mekonnen@va.gov,jenna.honeywell@va.gov,jennifer.spencer1@va.gov,Joe.Garcia5@va.gov,shard.maitland@va.gov,srikanth.vemula@va.gov,srinivas.viswanadha@va.gov,stevie.moody@va.gov,,288000,288000,,0%,288000,288000,,,LGYSAH-5002,LGYSAH-7094,LGYSAH-7098,LGYSAH-7107,,,LGYSAH-9181,,,,,LGYSAH-9410,,,LGYSAH-7094,LGYSAH-7098,LGYSAH-7107,LGYSAH-9181,LGYSAH-11712,,,,,,,,,,,,,,,,,,,LGYSAH-1939,LGYSAH-3878,LGYSAH-4013,LGYSAH-1453,,,,,,,,,,,,,,,,,,,,,LGYSAH-13351,LGYSAH-11712,LGYSAH-15839,LGYSAH-15804,LGYSAH-15747,,,,,,,,,,,,,,LGYM-24750,,LGYSAH-6830,LGYSAH-4929,LGYSAH-4648,LGYSAH-4934,LGYSAH-7005,,,,,LGYSAH-7005,"06/28/2024 06:29 PM;jenna.honeywell@va.gov;image-2024-06-28-17-29-11-544.png;https://jira.devops.va.gov/secure/attachment/790695/image-2024-06-28-17-29-11-544.png",,,,,,,,,,,,,,"||AC||Step||Statement||
+| *AC 1: Coordinator is notified of the IL Referral Review task* | Given | a case of Record Type Grant is created with Grant Type = IL |
+| | And | the case is auto-assigned to an SAH Coordinator by the assignment rules (LGYSAH-3247, LGYSAH-3415) |
+| | When | the IL Referral Review task is created |
+| | Then | the Coordinator receives a notification of the new task |
+| | And | the due date is end of day, 7 business days after creation |
+| *AC 2: Coordinator accepts the referral* | Given | the Coordinator opens the IL Referral Review task |
+| | And | the task shows ""Confirm whether the project meets requirements."" and four checkboxes: ""A technical drawing"", ""A permit for local/state laws or building codes"", ""Use of a licensed contractor"", ""Compliance inspection required"" |
+| | When | the Coordinator selects one or more checkboxes and clicks Submit |
+| | Then | the message ""Submitting will resolve this task."" is shown |
+| | And | the task resolves with the outcome ""Next"" |
+| | And | the Confirm Case Assignment task is created |
+| | And | the Eligibility Established date is set to the current date and time |
+| *AC 3: Coordinator rejects the referral* | Given | the Coordinator opens the IL Referral Review task |
+| | When | the Coordinator selects no checkbox, enters a rejection note (required) and clicks Submit |
+| | Then | the message ""Submitting will create a task for concurrence for VR&E."" is shown |
+| | And | the task resolves with the outcome ""Send to VRE"" |
+| | And | the IL Referral Rejection Review task is created for the case's VR&E Counselor (LGYSAH-3501) |
+| | And | the note appears in the Task Outcomes component |
+| | And | a log entry records the rejection and the note |
+| | And | a referral number unique to the case is generated |",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Wed Aug 13 17:07:36 EDT 2025 - All tests passed in UAT or QA,,,,,,,,,,23.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuwlr:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Coordinator Case Review,,,,,,,,,10/10/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3318308,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,912.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/01/2024 10:23 AM;jenna.honeywell@va.gov;US should be enhanced by RES integration;;;","07/09/2024 10:37 AM;CAMRON.WALL@va.gov;Feedback: 
+ * Should a work bucket task be generated for the VR&E user?
+ * What happens after this task?
+ ** What's happens when a denial reason is given?
+ * Do we need to provide a clearer indicator that the scope doesn't meet the criteria?
+ ** For example, the red asterisks generally indicate required fields to be filled out, but it's possible none of these are required. I can see the developer being confused here based on the current designs.;;;","07/10/2024 08:49 AM;jenna.honeywell@va.gov;* {color:#FF0000}What happens after this task?{color}
+ ** {color:#FF0000}What happens when a denial reason is given?{color}
+
+{color:#172b4d}Confirm. {color}
+
+{color:#172b4d}VR&E users can add additional info? {color}
+
+{color:#172b4d}If no revised scope, send back to Coordinator to ultimately deny/close?  I imagine this should come from SAHSHA, not VR&E.{color};;;","07/10/2024 10:55 AM;CAMRON.WALL@va.gov;biz_feedback needed:
+ * how / when should counselors and officers be associated with the grant case?
+ * given RES timelines, is it acceptable to assign workbucket tasks to the VRE users?
+ * What are the details about the referral number?;;;","07/11/2024 02:51 PM;CAMRON.WALL@va.gov;""Dawn"" notes:
+ * action plans routing: talk to Dawn;;;","07/15/2024 12:05 PM;CAMRON.WALL@va.gov;Business Feedback: 
+ * Counselors and Officers - should be available on app creation
+ * Assign VR&E user should work on the tasks in the SAHSHA app without RES being live and integrated
+ ** Officer generally on timeliness followups
+ * Referral: there needs to be a way to easily search and find IL cases that are denied; by a singular ID/Number
+ ** potentially needs to be on a separate denial object
+ * Denial Letters / Communication should come from VR&E;;;","07/16/2024 08:15 PM;cassidy.brown@va.gov;*Components*
+ * Action Plan Template
+ ** ""IL Referral Review"" task, due date 7 days, assign to Role (Assignee)
+ ** ""Counselor Review"" task, assign to Role (VR&E Counselor) or Queue?
+ * Record-triggered flow (? )
+ ** When Case is assigned, create Action Plan instance
+ * OmniScript (AC 2-4)
+ * Case Record Page (AC 2 ""Correspondence"" tab)
+
+*Questions/Open Items*
+ * Proposal for assigning Action Plans: use Case Team, define ""Assignee"" role, ""VR&E Counselor"" roles
+ * Are AC 3 and 4 part of the same path?
+ ** I.e., when the Coordinator rejects a case because it does not meet the intake criteria, they leave the checklist blank, enter notes, and click ""Send to VR&E"" (AC 3), and a new ""Counselor Review"" task is created with the coordinator's notes and assigned to the VR&E counselor (AC 4)
+ * ""Counselor Review"" task
+ ** Due date?
+ ** How to determine ""relevant VR&E Counselor""?;;;","09/10/2024 11:07 AM;srikanth.vemula@va.gov;[~CAMRON.WALL@va.gov] Do we need to check the Veterans benefits claims from VBMS for IL Grants as listed in 24917 ? Assuming no but wanted to confirm. ;;;","09/10/2024 11:14 AM;CAMRON.WALL@va.gov;[~srikanth.vemula@va.gov] correct; there is no entitlement review for IL;;;","09/23/2024 10:37 AM;cassidy.brown@va.gov;*Points*
+
+SF: 8
+
+Data: 2;;;","12/11/2024 04:32 PM;shard.maitland@va.gov;[~samuel.morrison@va.gov] I realized there is an update to the A/C so I will be pulling this back to Dev to complete the updates and ensure the functionality matches the A/C.;;;","02/14/2025 02:01 PM;stevie.moody@va.gov;In AC 2, there was a change that was missed for the button updates: 
+
+""If the IL scope does not meet the required criteria, add a note to reject the proposed scope of work and click Send to VR&E.""
+
+was updated to 
+
+""If the IL scope does not meet the required criteria, add a note to reject the proposed scope of work and click {color:#de350b}Submit{color}.""
+
+ 
+
+[~shard.maitland@va.gov] [~cassidy.brown@va.gov] [~sarah.mason-stprix@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;","02/20/2025 09:52 AM;jennifer.spencer1@va.gov;*PO Review:*  Approve changes by [~stevie.moody@va.gov] above to AC 2.;;;","02/20/2025 01:31 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+ # Language added to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks (see red text in AC 2)
+
+Button labels/message - note messages shown in Intake and Conditional Approval stories were reviewed on a call and okayed by the larger group
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### Checkbox selected
+ ### No checkbox selected + note added;;;","04/01/2025 02:14 PM;srinivas.viswanadha@va.gov;[~Harry.Rocha@va.gov] :
+ IL Referral Review task is not created automatically , when adding  it manually , its not adding to Account template of the Case;;;","08/13/2025 05:07 PM;Joe.Garcia5@va.gov;All tests passed in UAT or QA;;;",,,,,,,,,,,,,
+"Grant Approval Concurrence | VR&E Final Approval Review",LGYSAH-3234,3747563,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,james.bryant21@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/22/2024 08:17 AM,12/22/2025 02:43 PM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_eventlog,estimate_done,final_approval_stories,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,vmli_dependency,Workflow&Integrations,,,,,,,"As a VR&E Counselor, I want to be able to review IL cases that have been recommended for final approval by LGY.
+
+ 
+
+ 
+
+ ",,courtney.swenson@va.gov,jenna.honeywell@va.gov,julie.haswell@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-10402,LGYSAH-10401,LGYSAH-10403,LGYSAH-10360,LGYSAH-10361,LGYSAH-10374,LGYSAH-14751,LGYSAH-13814,LGYSAH-13272,LGYSAH-16430,LGYSAH-16433,,,,,,,,,LGYSAH-3569,LGYSAH-3366,LGYSAH-3187,LGYSAH-3139,LGYSAH-3936,LGYSAH-1356,LGYSAH-3950,LGYSAH-2347,LGYSAH-7181,LGYSAH-7184,LGYSAH-7182,LGYSAH-7268,LGYSAH-14400,LGYSAH-14402,LGYSAH-14406,LGYSAH-14403,LGYSAH-14404,LGYSAH-14409,LGYSAH-14405,LGYSAH-14407,LGYSAH-14408,LGYSAH-14410,LGYSAH-14411,LGYSAH-14423,LGYSAH-14435,LGYSAH-14430,LGYSAH-14431,LGYSAH-14433,LGYSAH-10401,LGYSAH-10402,LGYSAH-10403,LGYSAH-10360,LGYSAH-10361,LGYSAH-10374,LGYSAH-13814,LGYSAH-14751,LGYSAH-15633,,,,,,,,,,LGYSAH-3569,,LGYSAH-4825,LGYSAH-4695,LGYSAH-7384,,,,,,,,"04/08/2025 10:48 AM;julie.haswell@va.gov;image-2025-04-08-10-48-18-200.png;https://jira.devops.va.gov/secure/attachment/1041877/image-2025-04-08-10-48-18-200.png",,,,,,,,,,,,,,"*AC 1: VR&E Officer will be assigned the IL Final Approval Review workbucket task*
+
+GIVEN I am the VR&E Officer associated to the grant case
+
+WHEN the AO resolves the ""AO Final Approval Review"" task with ""Is there sufficient information to recommend final approval?"" = Yes per LGYSAH-3192
+
+THEN 
+ * Create the ""VR&E Final Approval Review"" task
+ * I am assigned to the task
+ * I receive an email notification of task assignment
+ * The due date = 5 business days from task assignment
+
+ 
+
+*AC 2:* *VR&E Officer* *will be able to review documents and indicate final approval decision*
+
+GIVEN I am the VR&E Officer working on the ""VR&E Final Approval Review"" task
+
+THEN display
+ * Text instructions reading: 
+ ** Confirm whether the Veteran meets requirements for final approval 
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Financial information can be viewed in the Processing tab 
+ ** The disbursement schedule can be viewed in the Finances/Inspections tab
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ * Required question - ""Is there sufficient information to grant final approval?""
+ ** Options
+ *** Yes
+ **** On select, display message: ""Submitting serves as final approval for this grant.""
+ *** No, propose scope revision
+ **** On select, display message: ""Submitting will send the case back to the Agent to review scope revision documents.""
+ ***** On select, display: 
+ ****** Text instruction: ""Upload supporting documentation for scope revision.""
+ ****** ""Upload Files"" button - allow for multiple uploads, require at least 1 
+ ******* On upload, set
+ ******** Category = Independent Living Documents 
+ ******** Type = Scope Revision
+ *** No, deny grant
+ **** On select, display message: ""Submitting will result in case denial for final approval.""
+ * Required text box labeled: ""Decision Rationale"" 
+ ** Text entered will display in Task Outcomes component 
+ * ""Submit button"" 
+ ** Enable once all required components are complete
+
+ 
+
+*AC 3.1: VR&E Officer can concur with the approval*
+
+GIVEN I am the VR&E Officer working on the ""VR&E Final Approval Review"" task
+
+WHEN I 
+ * Click ""Submit"" 
+ * AND ""Is there sufficient information to grant final approval?"" = Yes
+
+THEN
+ * Resolve task
+ * Send in-app notification to the Agent, Coordinator, AAO, and AO
+ * Send in-app notification to builder
+ * Generate the Final Approval letter per LGYSAH-3455
+ * Case Status moves to Project Management
+ * Log the Grant Approved event to the Event Log
+ * Save Grant Approved datetime to grant case as Grant Approved Date
+ * Append grant number per LGYSAH-3187
+ * Send data to VMLI, if applicable per LGYSAH-3366 
+
+ 
+
+*AC 3.2: VR&E Officer can revise the project scope*
+
+GIVEN I am the VR&E Officer working on the ""VR&E Final Approval Review"" task
+
+WHEN I
+ * Click ""Submit"" 
+ * AND ""Is there sufficient information to grant final approval?"" = No, propose scope revision
+
+THEN
+ * Assign Agent to new ""Agent Final Approval"" task per LGYSAH-3616
+ * Send in-app notification to Agent, Coordinator, AAO and AO that the case was returned for scope change 
+ * Resolve task
+
+ 
+
+*AC 3.3: VR&E Officer can deny the grant*
+
+GIVEN I am the VR&E Officer working on the ""VR&E Final Approval Review"" task
+
+WHEN I 
+ * Click ""Submit"" 
+ * AND ""Is there sufficient information to grant final approval?"" = No, deny grant
+
+THEN
+ * Send in-app notification of denial to Agent, Coordinator, AAO, and AO
+ * Send in-app notification of denial to builder
+ * Task Agent with the ""De-Obligate CI Pre-Approval Funds"" task per LGYSAH-3343
+ * Change status & grant status:
+
+ * 
+ ** {color:#172b4d}Grant Status = Closed{color}
+ ** {color:#172b4d}Status = Closed - Denied by VR&E{color}
+ * Clear any open workbucket tasks related to the case
+ * Record the Grant Status and Status field changes in the case's audit history
+ * Resolve task",,,,,,Email and In-App Notifications: https://dvagov.sharepoint.com/:x:/r/sites/OITEPMOHomeTeam/_layouts/15/Doc.aspx?sourcedoc=%7BFA87B7BF-D84D-44E6-92F9-29FD0DE3CD06%7D&file=SAHSHA%20Emails%20and%20Notifications.xlsx&action=default&mobileredirect=true,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Julie Haswell - Tue Apr 08 10:48:22 EDT 2025 - [~CAMRON.WALL@va.gov] [~arianne.brown@va.gov]&nbsp; Camron, I see that you added the notification spreadsheet to the additional details. That is what i've been working from. There is no specific notification for LGYSAH-3234 that is about scope change. !image-2025-04-08-10-48-18-200.png!",,,,,,,,,,45.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd6pj:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/16/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3747563,""testStatuses"":[]}",,,,,,,,,,,,,,Cj.Heiligmann@va.gov,,,,,,847.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/12/2024 04:16 PM;stevie.moody@va.gov;VRE needs up upload the Independent Living Plan / Rehabilitation Plan before construction proceeds. At minimum we need a task that requests for VRE to upload the document. [~CAMRON.WALL@va.gov] will follow up with IL / VA to see if that document can be pulled from VBMS in a more automated fashion.;;;","12/11/2024 05:57 PM;jenna.honeywell@va.gov;[~CAMRON.WALL@va.gov] [~stevie.moody@va.gov] 
+
+Given scope revision implies larger changes, should we bump them back to the beginning of final approval rather than beginning of the concurrence chain? thoughts?;;;","12/12/2024 09:39 AM;stevie.moody@va.gov;[~jenna.honeywell@va.gov] I feel like we should sync with the business on that. They may have a preference.
+
+cc: [~CAMRON.WALL@va.gov] ;;;","01/21/2025 06:53 PM;cassidy.brown@va.gov;[~jenna.honeywell@va.gov] [~stevie.moody@va.gov] 
+
+This task is only created when Grant Type = IL, correct?
+
+Does this task get created at the same time as ""IL Plans Upload"" in LGYSAH-3310? Their triggers appear to be the same;;;","01/22/2025 10:07 AM;jenna.honeywell@va.gov;[~cassidy.brown@va.gov] 
+
+Correct - IL only and tasks are created at the same time.
+
+cc [~stevie.moody@va.gov] ;;;","02/20/2025 04:48 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+ # Language added to AC 2 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks
+
+Button labels/message 
+ # WHEN statement in AC 1 edited because it previously mentioned a conditionally labeled button
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes"" selected
+ ### ""No, propose scope revision"" selected 
+ ### ""No, deny grant"" selected 
+ # WHEN statements in AC 3.1, 3.2, and 3.3 edited because they previously mentioned conditionally labeled buttons;;;","03/03/2025 05:00 PM;julie.haswell@va.gov;[~arianne.brown@va.gov] [~jenna.honeywell@va.gov] 
+
+3.1 
+ * Send in-app notification to builder
+
+There is no template for this on the spreadsheet or word doc;;;","03/04/2025 09:44 AM;jenna.honeywell@va.gov;[~julie.haswell@va.gov] You can use the notification for 3192 - it should be the same since they're both notifications of final approval - one's just from an AO task and one's from a VR&E task.
+
+Update: spreadsheet adjusted - row added 
+
+cc [~arianne.brown@va.gov] ;;;","04/04/2025 08:58 AM;julie.haswell@va.gov;[~jenna.honeywell@va.gov] [~arianne.brown@va.gov] 
+
+I can't find the language for 3.2
+ * Send in-app notification to Agent, Coordinator, AAO and AO that the case was returned for scope change.;;;","04/08/2025 10:48 AM;julie.haswell@va.gov;[~CAMRON.WALL@va.gov] [~arianne.brown@va.gov] 
+
+Camron, I see that you added the notification spreadsheet to the additional details. That is what i've been working from. There is no specific notification for LGYSAH-3234 that is about scope change.
+
+!image-2025-04-08-10-48-18-200.png!;;;",,,,,,,,,,,,,,,,,,,
+"Final Accounting | VR&E Counselor to provide final documentation",LGYSAH-3144,3769935,Story,Ready To Release,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Resolved,kenneth.ellis2@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,08/30/2024 09:16 AM,08/14/2026 09:56 AM,12/17/2026 09:53 AM,08/14/2026 09:56 AM,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked,blocked_by_dependency,estimate_done,inapp_notifications,LGYBIZ-191,LGYSAH-3125,oit_dod,oit_dor,po_dod,po_dor,po_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,"As a VR&E Counselor associated to a grant case, I want to be able to provide information around when rehabilitation items are completed by the VR&E staff.",,CAMRON.WALL@va.gov,ciaran.slattery@va.gov,Jota.Yamaguchi@va.gov,,,,,,,,,,,,,,,,,LGYSAH-14671,,,,,,LGYM-42316,LGYSAH-9883,,,,,,,LGYSAH-9883,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-1528,LGYSAH-2486,LGYSAH-2133,LGYSAH-3898,,,,,,,,,,,,,,,,,,,,,LGYSAH-14675,LGYSAH-15420,LGYSAH-15417,,,,,,,,,,,,,,,,,,LGYSAH-4673,LGYSAH-9785,LGYSAH-8636,,,,,,,,,,,,,,,,,,,,,,"*AC 1: VR&E Counselor is assigned*
+
+GIVEN I am the VR&E Counselor associated to a grant case that is in Final Accounting status
+
+WHEN 
+ * The status of the case moves to ""Final Accounting""
+ * AND Grant Type = IL
+
+THEN 
+ * Create the ""VR&E Counselor to upload Acceptance Letter"" task
+ * I am assigned
+ ** I receive an email notification and an in-app notification
+ * Task due date = 5 business days from task creation
+ ** I receive a reminder when the due date is passed
+ ** My task will automatically resolve after 5 business days pass the original due date
+
+ 
+
+*AC 2: Confirmation that all rehabilitation items have been addressed*
+
+GIVEN I am the  VR&E Counselor working on the ""VR&E Counselor to upload Acceptance Letter"" task
+
+THEN 
+ * I shall see a conditionally required, paragraph text box for ""Please provide written statement of acceptance or upload a document.""
+ ** Entered text will {color:#de350b}display in the Task Outcomes component{color}
+ * I shall be able to upload a conditionally required documentation providing VR&E .
+ ** On upload
+ *** Document Category: Independent Living Documents
+ *** Document Type: VR&E Acceptance Letter
+ * I shall see a ""Submit"" button
+ ** enabled only if either a value exists in the paragraph text box or a document has been uploaded.
+ * {color:#de350b}I shall see a message: ""Submitting will resolve this task.""{color}
+
+*AC 3: VR&E Counselor may resolve the task*
+
+GIVEN I am the VR&E Counselor who has finished working on the ""VR&E Counselor to upload Acceptance Letter"" task
+
+WHEN I have clicked on the enabled ""Submit"" button
+
+THEN 
+ * I want a notification sent to the case owner of the grant case
+ * My task shall be resolved",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3131,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Ciaran Slattery - Mon Apr 07 16:25:13 EDT 2025 - Moving back to Code Review - story not fully deployed per [~sharon.perry@va.gov]&nbsp;",,,,,,,,,,15.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuslb:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,NOTRUN,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/16/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3769935,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,839.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/22/2025 01:01 PM;Jota.Yamaguchi@va.gov;Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration
+
+[~CAMRON.WALL@va.gov] [~jenna.honeywell@va.gov] ;;;","04/07/2025 04:25 PM;ciaran.slattery@va.gov;Moving back to Code Review - story not fully deployed per [~sharon.perry@va.gov] ;;;",,,,,,,,,,,,,,,,,,,,,,,,,,,
+"IL Grant Denial Concurrence | VR&E Counselor Denial Letter Upload",LGYSAH-3143,3748665,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,kamanashis.nath@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/22/2024 12:03 PM,10/24/2026 09:44 AM,12/17/2026 09:53 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,eFolder_dependency,estimate_done,final_approval_stories,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,,"As a VR&E Counselor, I want to be notified to upload the VR&E denial letter to the grant case if the system has not found it in VBMS.",,arianne.brown@va.gov,jenna.honeywell@va.gov,julie.haswell@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3300,,LGYSAH-3274,,,,LGYSAH-1503,LGYSAH-4062,LGYSAH-2830,LGYSAH-4201,LGYSAH-7947,LGYSAH-8029,,,LGYSAH-14915,LGYSAH-14377,LGYSAH-14378,LGYSAH-14380,LGYSAH-14382,LGYSAH-14385,LGYSAH-14387,,,,,,,,,,LGYSAH-9883,,,,,,,,,,,,,,,,,,,,LGYSAH-4581,,,,,,,,,,"04/21/2025 10:06 AM;julie.haswell@va.gov;image-2025-04-21-10-06-49-733.png;https://jira.devops.va.gov/secure/attachment/1054842/image-2025-04-21-10-06-49-733.png",,,,,,,,,,,,,,"*AC 1: VR&E Counselors will be assigned the VR&E Counselor Denial Letter Upload task* 
+
+GIVEN I am the VR&E Counselor associated to the grant case
+
+WHEN
+ * no denial letter pulled from the veteran's eFolder (per LGYSAH-3476) after 30 days of checking for the denial letter following grant denial for final approval by VR&E per the below stories:
+ ** LGYSAH-3620
+ ** LGYSAH-3234
+
+THEN
+ * The ""VR&E Counselor Upload Denial Letter"" task will be created
+ * I will receive an email notification and an in-app notification of the task assignment
+ * Set Due date = 5 business days from assignment
+ * I will receive an email reminder if I do not resolve the task within the due date
+ * My task will auto-resolve if I do not resolve within 5 days after the due date is past due
+
+ 
+
+*AC 2: VR&E Counselors can upload documents* 
+
+GIVEN I am the VR&E Counselor working on the  ""VR&E Counselor Upload Denial Letter"" task 
+
+THEN
+ * I will see a Prompt - ""Upload VR&E denial letter""
+ * I will be able to upload the VR&E Denial Letter
+ ** On upload, set
+ *** Document Category = Independent Living Documents
+ *** Document Type = VR&E Denial Letter
+ * I will see a ""Submit"" button
+ ** Display message: ""Submitting will resolve this task.""
+ ** enabled only when a document is uploaded
+ ** On click, Resolve my task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Arianne Brown - Tue Apr 22 10:35:08 EDT 2025 - [~julie.haswell@va.gov] the task will stay as is and the 5 day reminder will be the same message re-sent once the due date passes and the task is auto-resolved.&nbsp;",,,,,,,,,,20.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqd973:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/22/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3748665,""testStatuses"":[]}",,,,,,,,,,,,,,azahidur.rahman@va.gov,,,,,,847.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"12/16/2024 04:03 PM;jenna.honeywell@va.gov;Note: changed button label/added message ;;;","04/21/2025 10:07 AM;julie.haswell@va.gov;[~arianne.brown@va.gov] 
+
+For internal SAHSHA users the standard has been In-App notifications only on New Task notifications, can we clarify this requirement?
+
+Also, can we get text on the 5 day reminder, or is it just the same message re-sent?
+
+!image-2025-04-21-10-06-49-733.png!;;;","04/22/2025 10:35 AM;arianne.brown@va.gov;[~julie.haswell@va.gov] the task will stay as is and the 5 day reminder will be the same message re-sent once the due date passes and the task is auto-resolved. ;;;",,,,,,,,,,,,,,,,,,,,,,,,,,

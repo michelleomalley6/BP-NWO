@@ -1,0 +1,445 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Inward issue link (Delivers),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tracks Requirement),Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+"Send ""No Claim Exists"" Letter to veteran when no veteran exists in upstream databases (Intake Subprocess)",LGYSAH-18541,5309804,Feature,Funnel,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,2 High,,Stephanie.Bernasek@va.gov,Daniel.Dennis1@va.gov,CAMRON.WALL@va.gov,02/24/2026 11:51 AM,11/12/2026 04:44 PM,12/16/2026 03:04 PM,,,VHB SAH 27.1,Grant Case Processing,SAHSHA,01/31/2027 12:00 AM,0,Needed-for-MVP,phx_sahsha,,,,,,,,,,,,,,,,,"|*Original:* *{_}BLUF{_}:* When veteran information is added to SAHSHA to create a grant application from SPR cannot find the information about the veteran, then a ""No Claim Exists"" letter should be send to the veteran.
+ 
+*{_}Justification for CR{_}:* To ease the burden of manually sending a letter, SAH business wants this letter to be sent automatically when an email exists and when it does not then the user should have a task within the system to track that the communication shall be send.
+ 
+*{_}The Impact{_}:* 
+ 
+This CR impacts SAH staff by reducing the cognitive load associated with manual administrative tasks and aligns with broader federal mandates to modernize legacy systems and improve the ""Customer Experience"" (CX) for those who have served.
+ 
+*_AFS Recommendation:_* Tbd
+ |",,CAMRON.WALL@va.gov,jennifer.spencer1@va.gov,Michelle.O'Malley@va.gov,,,,,,,,,,,,,,,LGYSAH-18417,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-18382,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-18744,,,,,,,,,,,,,,,,,,,,,"*Details* h2. New Story: 
+ 
+*AC: For the ""No Veteran Exists"" error message, help the user navigate to the Grant Application*
+ 
+GIVEN I am an SAH user who is trying to submit a grant application from the home tab of the SAHSHA app.
+ 
+WHEN the system determines that the veteran does not exists in partner system databases (such as MPI or Corp DB)
+ 
+THEN I shall receive a ""No Veteran Exists"" notification that the veteran did not exist which reads: A grant case could not be created for \{veteran name}
+. Confirm the veteran does not exists in VA databases and send the ""No Claim Exists"" letter. Click here to go to the Grant Application.
+ 
+AND I may click on the notification to be navigated to the grant application that was created
+  
+ 
+*AC: The system will send the ""No Claim Exists"" Letter when there is a email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND a valid email exists on the Grant Application record
+ 
+THEN I shall see that the system sent the ""No Claim Exists"" Letter defined by LGYSAH-3432
+ 
+ 
+*AC: The system will create a ""Mail Letter"" task when there is no email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND no valid email exists on the Grant Application record
+ 
+THEN I shall be assigned a ""Mail Letter"" task  (see LGYM-30289)
+ 
+AND I shall be able to access the generated ""No Claim Exists"" Letter PDF defined by LGYSAH-3432
+ 
+ 
+{*}{{*}}AC: Save the generated Letter to the grant case{{*}}{*}
+ 
+GIVEN the need to retain copies of communication for audit purposes,  
+ 
+WHEN a No Claim Exists Letter is generated,
+ 
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** Document Name=
+
+{Veteran Full Name}
+No Claim Letter.pdf 
+ ** \{color:#00875a}Category=Application Data\{color}
+ ** \{color:#00875a}Type=No Claim Letter\{color}",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Michelle O'Malley - Thu Sep 17 11:37:28 EDT 2026 - This ticket was formerly a change request: !https://jira.devops.va.gov/secure/viewavatar?size=xsmall&amp;avatarId=10304&amp;avatarType=issuetype|width=16,height=16! &nbsp;LGYDSO-4597&nbsp;SCOPECHANGE: VHB PHASE 1 SAHSHA: Send ""No Claim Exists"" Letter to veteran when no veteran exists in upstream databases which was approved as a ""Must Have"" for scope in SAHSHA Modernization MVP (Phase 1). Moved the ticketed to the LGYSAH project and converted to a Feature",,,,,,,,,,4.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hx5own:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,01/31/2027 12:00 AM,01/04/2027 12:00 AM,6070,,,,,,,,,,,,,,,,,,"{""issueId"":5309804,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,295.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"03/05/2026 09:42 AM;jennifer.spencer1@va.gov;*PO_APPROVAL:*  Reviewed/Approved by SAHSHA modernization core team 03/05/2026.;;;","03/05/2026 10:39 AM;jennifer.spencer1@va.gov;[~CAMRON.WALL@va.gov]  This CR was approve as shown below.  Did you make changes by mistake?
+
+*{color:#de350b}Changing back to approved version.{color}*
+
+ 
+[~CAMRON.WALL@va.gov] made changes - 03/05/2026 09:13 AM
+|Description|*Original:* *{_}BLUF{_}:* When veteran information is added to SAHSHA to create a grant application from SPR cannot find the information about the veteran, then a ""No Claim Exists"" letter should be send to the veteran.
+ 
+*{_}Justification for CR{_}:* To ease the burden of manually sending a letter, SAH business wants this letter to be sent automatically when an email exists and when it does not then the user should have a task within the system to track that the communication shall be send.
+ 
+*{_}The Impact{_}:* 
+ 
+This CR impacts SAH staff by reducing the cognitive load associated with manual administrative tasks and aligns with broader federal mandates to modernize legacy systems and improve the ""Customer Experience"" (CX) for those who have served.
+ 
+*_AFS Recommendation:_* Tbd
+ 
+*Details*h2. New Story: 
+ 
+*AC: For the ""No Veteran Exists"" error message, help the user navigate to the Grant Application*
+ 
+GIVEN I am an SAH user who is trying to submit a grant application from the home tab of the SAHSHA app.
+ 
+WHEN the system determines that the veteran does not exists in partner system databases (such as MPI or Corp DB)
+ 
+THEN I shall receive a ""No Veteran Exists"" notification that the veteran did not exist which reads: A grant case could not be created for {veteran name}. Confirm the veteran does not exists in VA databases and send the ""No Claim Exists"" letter. Click here to go to the Grant Application.
+ 
+AND I may click on the notification to be navigated to the grant application that was created
+ 
+ 
+ 
+ 
+ 
+*AC: The system will send the ""No Claim Exists"" Letter when there is a email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND a valid email exists on the Grant Application record
+ 
+THEN I shall see that the system sent the ""No Claim Exists"" Letter defined by LGYSAH-3432
+ 
+ 
+ 
+ 
+ 
+*AC: The system will create a ""Mail Letter"" task when there is no email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND no valid email exists on the Grant Application record
+ 
+THEN I shall be assigned a ""Mail Letter"" task  (see LGYM-30289)
+ 
+AND I shall be able to access the generated ""No Claim Exists"" Letter PDF defined by LGYSAH-3432
+ 
+ 
+ 
+*AC: Save the generated Letter to the grant case*
+ 
+GIVEN the need to retain copies of communication for audit purposes,  
+ 
+WHEN a No Claim Exists Letter is generated,
+ 
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** Document Name=
+{Veteran Full Name} No Claim Letter.pdf 
+ ** \{color:#00875a}Category=Application Data\{color}
+ ** \{color:#00875a}Type=No Claim Letter\{color}\|{*}New:{*} *{_}BLUF{_}:* When veteran information is added to SAHSHA to create a grant application from SPR cannot find the information about the veteran, then a ""No Claim Exists"" letter should be send to the veteran.
+ 
+*{_}Justification for CR{_}:* To ease the burden of manually sending a letter, SAH business wants this letter to be send automatically when an email exists and when it does not then the user should have a task within the system to track that the communication shall be send.
+ 
+*{_}The Impact{_}:* This is an uncommon/rare scenario - minimal impact to business processes.
+ 
+*_AFS Recommendation:_* This functionality is the ""ideal state"" for this scenario and involves significant work. Given the uncommon occurrence that is expected for this scenario, AFS recommends deferring this to a post-MVP phase.
+ 
+Uncommon/rate scenario rationalization: This only occurs when SAH users submit grant applications from the Home page, which is the least frequent expected way for new grant cases to be created; new Entitlement promulgations and grant application 
+ 
+*Details*
+h2. New Story: 
+ 
+*AC: For the ""No Veteran Exists"" error, help the user navigate to the Grant Application*
+ 
+GIVEN I am an SAH user who is trying to sub a grant application from the home tab of the SAHSHA app.
+ 
+WHEN the system determines that the veteran does not exists in partner system databases (such as MPI or Corp DB)
+ 
+THEN I shall receive a ""No Veteran Exists"" notification that the veteran did not exist which reads: A grant case could not be created for 
+{veteran name}
+. Confirm the veteran does not exists in MPI and send the ""No Claim Exists"" letter. Click here to go to the Grant Application.
+ 
+AND I may click on the notification to be navigated to the grant application that was created
+ 
+ 
+ 
+ 
+ 
+*AC: The system will send the ""No Claim Exists"" Letter when there is a email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND a valid email exists on the Grant Application record
+ 
+THEN I shall see that the system sent the ""No Claim Exists"" Letter defined by LGYSAH-3432
+ 
+ 
+ 
+ 
+ 
+*AC: The system will create a ""Mail Letter"" task when there is no email for the veteran*
+ 
+GIVEN I am the SAH user who receives ""No Veteran Exists"" notification
+ 
+WHEN I navigate to the Grant Application
+ 
+AND no valid email exists on the Grant Application record
+ 
+THEN I shall be assigned a ""Mail Letter"" task which  Letter
+ 
+AND I shall be able to access the generated ""No Claim Exists"" Letter PDF 
+ 
+ 
+ 
+ |;;;","03/05/2026 10:43 AM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] yes, and I only updated the ""AFS Recommendation"", which previously was 'Tbd'. ;;;","03/05/2026 11:32 AM;CAMRON.WALL@va.gov;It appears we were making changes at the same time and resulted in conflicting version. The _only_ change I was trying to make was the following update to the ""AFS Recommendation"" section.
+
+*Pasting here for documentation purposes:* 
+
+This functionality is the ""ideal state"" for this scenario and involves significant work. Given the uncommon occurrence that is expected for this scenario, AFS recommends deferring this to a post-MVP phase.
+
+Uncommon/rate scenario rationalization: This only occurs when SAH users submit grant applications from the Home page, which is the least frequent expected way for new grant cases to be created; new Entitlement promulgations and grant application submitted from VA.gov are expected to be the most common way to create a new grant application - veteran records are expected in these scenarios.;;;","03/12/2026 06:38 PM;jennifer.spencer1@va.gov;*ADDITIONAL_REVIEW:* Upon add'l review SAHSHA modernization core team determined that this change request must be implemented for MVP.;;;","06/24/2026 04:33 PM;jennifer.spencer1@va.gov;Reviewed with BP during *Blue PHX/LGY – SAHSHA Day-1 Kickoff Session*;;;","09/17/2026 11:37 AM;Michelle.O'Malley@va.gov;This ticket was formerly a change request:
+
+!https://jira.devops.va.gov/secure/viewavatar?size=xsmall&avatarId=10304&avatarType=issuetype|width=16,height=16!  LGYDSO-4597 SCOPECHANGE: VHB PHASE 1 SAHSHA: Send ""No Claim Exists"" Letter to veteran when no veteran exists in upstream databases
+
+which was approved as a ""Must Have"" for scope in SAHSHA Modernization MVP (Phase 1). Moved the ticketed to the LGYSAH project and converted to a Feature;;;",,,,,,
+"Grant Case Processing: Intake | Generate letter if no claim exists",LGYSAH-3432,3718675,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,jasman.sidhu@va.gov,jenna.honeywell@va.gov,jenna.honeywell@va.gov,08/09/2024 04:37 PM,06/16/2026 04:15 PM,12/16/2026 03:05 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked_by_dependency,blocked_fetchPerson,estimate_done,inapp_notifications,intake_stories,letter,oit_dor,po_dor,po_ready,solutioning_needed,spr_dep,ss_dep,template_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,"As a SAH Coordinator, I would like the system to generate a letter when a Veteran has never submitted a benefits claim and has submitted a 26-4555 to start a grant case so that they can be informed that they must have a valid claim to be eligible.",,arunkumar.gopalkrishnan@va.gov,ciaran.slattery@va.gov,jasman.sidhu@va.gov,jenna.honeywell@va.gov,Joe.Garcia5@va.gov,stevie.moody@va.gov,,,,144000,144000,,0%,144000,144000,,,LGYBIZ-226,,,LGYSAH-5105,LGYSAH-5089,LGYSAH-9026,LGYSAH-9349,,,,,,,,,,,,,,,,,,,LGYSAH-3213,LGYSAH-3372,LGYSAH-1575,LGYSAH-4166,LGYSAH-4205,LGYSAH-3709,,LGYSAH-13770,LGYSAH-16413,LGYSAH-17723,LGYSAH-17160,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-8201,LGYSAH-5988,LGYSAH-7005,,,,LGYSAH-7005,,,,,,,,,,,,,,,"*AC 1: Generate No Claim Exists Letter*
+
+GIVEN the need to send a letter to a Veteran to inform them that they need to submit a Benefits Claim
+
+WHEN the system has determined that no claim exists for the veteran per a validation check (LGYM-24917 AC 1.1)
+
+THEN
+ * Generate the No Claim Exists Letter
+ ** Physical Mail Template: [[approved] No Claim Exist Ltr|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20No%20Claim%20Exist%20Ltr.docx?d=w7a615ab60f204144952209dfb54f3929&csf=1&web=1&e=61qaDP]
+ ** Email Template: [[approved] No Claim Exists – email|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20No%20Claim%20Exists%20--%20email.docx?d=wf0a31c9814104a1a8de888e74968b51a&csf=1&web=1&e=Q0cdsN]
+ * The following fields are used to generate the letter:
+ ** {Date}
+ ** {Veteran_Full_Name}
+ ** {State Abbreviation}
+ ** {Grant Number}
+ ** {Veteran_Mailing_address_Block}
+ ** {Agent_Phone_Number}
+ ** {Agent_email}
+ ** {SAH_Agent_Name}
+ * If Veteran has a validated email on record,
+ ** then send letter to Veteran via secured email from no-reply sender 
+ * Otherwise, if Veteran has no email on record OR an unvalidated email address,
+ ** then create a ""Mail Letter"" task (see LGYM-30289)
+ *** assign the task to the Coordinator queue
+ **** send in-app notification to the queue members
+
+ 
+
+*AC 2: Save the generated Letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN a No Claim Exists Letter is generated,
+
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** Document Name=\{Veteran Full Name} No Claim Letter.pdf 
+ ** {color:#00875a}Category=Application Data{color}
+ ** {color:#00875a}Type=No Claim Letter{color}",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Joe Garcia - Wed Nov 05 11:50:23 EST 2025 - all tests passed in UAT,,,,,,,,,,20.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuwhz:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Doc Generation,,,,,,,,,09/22/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3718675,""testStatuses"":[]}",,,,,,,,,,,,,,Joe.Garcia5@va.gov,,,,,,859.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"08/15/2024 12:56 PM;jenna.honeywell@va.gov;Given this is a new letter confirm doc category/type;;;","08/25/2024 05:43 PM;arunkumar.gopalkrishnan@va.gov;[~srikanth.vemula@va.gov]
+[~Nish.Suchdev@va.gov]
+[~stevie.moody@va.gov]
+
+The response post validations is sent to Salesforce. If no claims are found in SPR / VBMS, then the SAH User will need to send a letter to the Veteran.
+Assuming that this letter could be a printed letter or an e-mail. For this Salesforce should be calling a Shared Services API and not a SAHSHA API.
+There is a dependency on Shared Services for this.;;;","09/20/2024 02:07 PM;stevie.moody@va.gov;[~CAMRON.WALL@va.gov] I created a placeholder template in SharePoint and linked it to this story.;;;","01/08/2025 10:48 AM;stevie.moody@va.gov;Per Oscar, this letter will not be sent. 
+
+This story is pending cancellation to be approved by the business.
+
+[~eric.petanovich@va.gov] [~cassidy.brown@va.gov] ;;;","01/08/2025 11:57 AM;jenna.honeywell@va.gov;Per Stevie's comment is not needed - moved to phase 2 for now;;;","02/07/2025 09:48 AM;stevie.moody@va.gov;Per Oscar and Rich, it was decided this letter +is+ needed. I moved it out of phase 2 back into the Intake epic. 
+
+Letter was drafted and approved by front office. Links updated in story. 
+
+[~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~sarah.mason-stprix@va.gov] [~jennifer.spencer1@va.gov] ;;;","04/14/2025 10:11 AM;jasman.sidhu@va.gov;LGYM-24917/{color:#57d9a3}LGYSAH-3372{color} (system validation for if veteran has no claim) is still in code review
+
+The ""Send Letter"" function is not currently deployed on SAHSHA
+[https://jira.devops.va.gov/browse/LGYSAH-3157];;;","04/14/2025 11:25 AM;jasman.sidhu@va.gov;Removed test cases 6389 and 8199 as they were cancelled due to putting those ACs in another test case to consolidate;;;","04/14/2025 01:27 PM;ciaran.slattery@va.gov;Moving back to Code Review - this story is dependent on LGYSAH-3213/LGYSAH-3372 which are not yet in QA [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov] ;;;","11/05/2025 11:50 AM;Joe.Garcia5@va.gov;all tests passed in UAT;;;",,,
+"Grant Case Processing: Intake | Send Eligibility Letter",LGYSAH-3222,3318314,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Joe.Garcia5@va.gov,Eden.Mekonnen@va.gov,Eden.Mekonnen@va.gov,06/18/2024 10:06 AM,06/16/2026 04:15 PM,12/16/2026 03:05 PM,,,VHB SAHSHA 1.0.0,SAHSHA,,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,intake_stories,letter,loe_XL,missed_fields,oit_dor,po_dor,po_ready,solutioning_needed,ss_dep,testscenarios_done,VHB_PHASE_1,wave3,Workflow&Integrations,"As an SAH Agent, I want to be able to send a letter to a Veteran when they have been determined to be eligible for a SAHSHA grant.",,arunkumar.gopalkrishnan@va.gov,azahidur.rahman@va.gov,CAMRON.WALL@va.gov,cassidy.brown@va.gov,Eden.Mekonnen@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,tugba.khoury@va.gov,,86400,86400,,0%,86400,86400,,,LGYSAH-5030,LGYDSO-4484,LGYBIZ-226,LGYSAH-7009,,,LGYSAH-11986,LGYSAH-14392,LGYSAH-16492,LGYSAH-10889,LGYSAH-11815,LGYSAH-11826,LGYSAH-11837,LGYSAH-11854,LGYSAH-11862,LGYSAH-11871,LGYSAH-11872,LGYSAH-11873,LGYSAH-11895,LGYSAH-11898,LGYSAH-11921,LGYSAH-11924,LGYSAH-16449,LGYSAH-11953,,,,LGYSAH-1721,LGYSAH-4290,LGYSAH-4193,LGYSAH-2906,LGYSAH-11657,LGYSAH-17921,LGYSAH-16061,LGYSAH-14885,LGYSAH-11986,LGYSAH-16093,LGYSAH-14381,LGYSAH-16914,LGYSAH-12605,LGYSAH-14395,LGYSAH-13273,LGYSAH-15816,LGYSAH-11826,LGYSAH-11862,LGYSAH-11871,LGYSAH-11872,LGYSAH-11873,LGYSAH-11895,LGYSAH-11898,LGYSAH-16492,LGYSAH-17044,LGYSAH-11921,LGYSAH-11924,LGYSAH-16260,LGYSAH-15551,LGYSAH-16449,LGYSAH-11953,LGYSAH-4923,LGYSAH-4587,LGYSAH-4506,LGYSAH-11768,LGYSAH-11782,LGYSAH-11916,,"07/25/2024 02:35 PM;julie.haswell@va.gov;image-2024-07-25-14-35-32-030.png;https://jira.devops.va.gov/secure/attachment/812914/image-2024-07-25-14-35-32-030.png","07/25/2024 02:35 PM;julie.haswell@va.gov;image-2024-07-25-14-35-44-836.png;https://jira.devops.va.gov/secure/attachment/812915/image-2024-07-25-14-35-44-836.png","09/11/2024 10:28 AM;CAMRON.WALL@va.gov;image-2024-09-11-10-28-30-475.png;https://jira.devops.va.gov/secure/attachment/854275/image-2024-09-11-10-28-30-475.png",,,,,,,,,,,,"*AC 1: Generate AH Eligibility Letter*
+
+GIVEN the need to send an eligibility letter informing a Veteran that they are eligible for an AH grant,
+
+WHEN
+ * The Case Review task is resolved with ""Has sufficient information been provided on the 26-4555 application?"" = Yes per LGYM-24538
+ ** OR an exception has been granted as described in LGYM-24539
+ * AND The AH Eligibility Letter does NOT exist
+ * AND Grant Type = AH
+
+THEN
+ * Generate FL 26-39b eligibility letter:
+ ** Letter: [[approved] AH Grant Eligibility Initial 26-39_template|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20AH%20Grant%20Eligibility%20Initial%2026-39_template.docx?d=w129854da52bf4ef0abe47466a574b588&csf=1&web=1&e=LArWY1]
+ ** Email: [[approved] AH Grant Eligibility Initial 26-39_template – email.docx|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20AH%20Grant%20Eligibility%20Initial%2026-39_template%20--%20email.docx?d=w8ebcba44122c47ecb5a3270a4a6398b3&csf=1&web=1&e=tcfBjt]
+ * The following fields are used to generate the letter:
+ ** {State}
+ ** {Grant Number}
+ ** {Current Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {SHA_Max_Grant_Amount} =""Maximum AH Grant Amount"" from LGYSAH-3401
+ ** {SAH_Agent_Phone_Number}
+ ** {SAH Agent Extension}
+ ** {SAH_Agent_Email}
+ ** {SAH_Agent_Signature}
+ ** {SAH_Agent_Name}
+ * If Veteran has a validated email on record,
+ ** Then send letter to Veteran via secured email from no-reply sender
+ * Otherwise, if Veteran has no email on record OR an unvalidated email address,
+ ** Then create a ""Mail Letter"" task (see LGYM-30289)
+ *** Assign the task to the Agent assigned to the case
+ *** Send in-app notification to the Agent
+
+ 
+
+*AC 2: Generate PH Eligibility Letter*
+
+GIVEN the need to send an eligibility letter informing a Veteran that they are eligible for a PH grant,
+
+WHEN
+ * The Case Review task is resolved with ""Has sufficient information been provided on the 26-4555 application?"" = Yes per LGYM-24538
+ ** OR an exception has been granted as described in LGYM-24539
+ * AND The PH Eligibility Letter does NOT Exist
+ * AND Grant Type = PH
+
+THEN
+ * Generate FL 26-39 eligibility Letter
+ ** letter: [[approved] PH Grant Eligibility Initial 26-39_template|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20PH%20Grant%20Eligibility%20Initial%2026-39_template.docx?d=w4b216a5cd736403ebca3bfb48e463ee5&csf=1&web=1&e=5OJicR]
+ ** Email: [[approved] PH Grant Eligibility Initial 26-39_template – email|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20PH%20Grant%20Eligibility%20Initial%2026-39_template%20--%20email.docx?d=w3e1a38573131403f815d661d80d85275&csf=1&web=1&e=pebGtG]
+ * The following fields are used to generate the letter:
+ **  \{State}
+ ** {Grant Number}
+ ** {Current Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {SAH_Max_Grant_Amount} =""Maximum PH Grant Amount"" from LGYSAH-3401
+ ** {SAH_Agent_Phone_Number}
+ ** {SAH Agent Extension}
+ ** {SAH_Agent_Email}
+ ** {SAH_Agent_Signature}
+ ** {SAH_Agent_Name}
+ * If Veteran has a validated email on record
+ ** Then send letter to Veteran via secured email from no-reply sender
+ * Otherwise, if Veteran has no email on record OR an unvalidated email address,
+ ** Then create a ""Mail Letter"" task (see LGYM-30289)
+ *** Assign the task to the Agent assigned to the case
+ *** Send in-app notification to the Agent
+
+ 
+
+*AC 3: Generate Subsequent Use Eligibility Letter*
+
+GIVEN the need to send an eligibility letter informing a Veteran that they are eligible for a subsequent use grant,
+
+WHEN
+ * The Case Review task is resolved with ""Has sufficient information been provided on the 26-4555 application?"" = Yes per LGYM-24538
+ ** OR an exception has been granted as described in LGYM-24539
+ * AND The Subsequent Use Eligibility Letter does NOT Exist
+ * AND Grant Case record exists on the Veteran Record that has reached Status = Closed - Complete,
+
+THEN
+ * Generate FL 26-39 eligibility
+ ** letter: [[approved] Subsequent Use Eligibility 26-39_template|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20Subsequent%20Use%20Eligibility%2026-39_template.docx?d=w64fe4159572640f7b74f0b8247b2deae&csf=1&web=1&e=jNnQzB]
+ ** Email: [[approved] Subsequent Use Eligibility 26-39_template – email|https://dvagov.sharepoint.com/:w:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/1%20-%20Intake/%5Bapproved%5D%20Subsequent%20Use%20Eligibility%2026-39_template%20--%20email.docx?d=wa363aa5026364879882e386774dda015&csf=1&web=1&e=zpYCSN]
+ * The following fields are used to generate the letter:
+ ** {State}
+ ** {Grant Number}
+ ** {Current Date}
+ ** {Veteran_Full_Name}
+ ** {Veteran_Mailing_Address_Block}
+ ** {SAH_Max_Grant_Amount}
+ ** =""Maximum PH Grant Amount"" from LGYSAH-3401
+ ** {SHA_Max_Grant_Amount}
+ ** =""Maximum AH Grant Amount"" from LGYSAH-3401
+ ** {SAH_Agent_Phone_Number}
+ ** {Ext_Number}
+ ** {SAH_Agent_Email}
+ ** {SAH_Agent_Signature}
+ ** {SAH_Agent_Name}
+ * If Veteran has a validated email on record,
+ ** Then send letter to Veteran via secured email from no-reply sender
+ * Otherwise, if Veteran has no email on record OR an unvalidated email address,
+ ** Then create a ""Mail Letter"" task (see LGYM-30289)
+ *** Assign the task to the Agent assigned to the case
+ *** Send in-app notification to the Agent 
+
+*AC 4: Save the generated Letter to the grant case*
+
+GIVEN the need to retain copies of communication for audit purposes,  
+
+WHEN any of the below letters are generated
+ * FL 26-39 eligibility letter
+ * FL 26-39b eligibility letter
+ * FL 26-39 - Subsequent use eligibility letter
+
+THEN 
+ * Save letter to grant case
+ * When a letter is saved, set the following:
+ ** Document Name=\{Veteran Full Name} Eligibility Letter.pdf
+ ** Category=Application Data
+ ** Type=Eligibility Letter",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3128,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Tue Jan 28 11:24:18 EST 2025 - Update: AH and PH were mistakenly swapped in AC 3, and user story number reference was missing a digit. cc: [~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,49.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hnuwsn:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,NOK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,Establish Eligibility,,,,,,,,,11/01/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3318314,""testStatuses"":[]}",,,,,,,,,,,,,,Chitra.Patel@va.gov,,,,,,911.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/09/2024 12:25 PM;CAMRON.WALL@va.gov;Feedback:
+ * for AC 1.1 and 1.2, use the PH and AH fields from the grant case to trigger. We don't want to overly utilize the veteran record data as that requires an API call each time.
+ * AC 1.3, update WHEN state to clarify that this concept is ""prior use"";;;","07/10/2024 10:59 AM;CAMRON.WALL@va.gov;biz_feedback needed:
+ * Confirm there is no letter needed for IL scenarios;;;","07/11/2024 03:04 PM;CAMRON.WALL@va.gov;SPIKE: investigate the current strategy for S docs on this one to ensure is solid;;;","07/15/2024 12:14 PM;CAMRON.WALL@va.gov;Business feedback:
+ * For IL scenarios, there is no Eligibility Letter - the SAHSHA staff will fill out the memo and pass the memo BACK to the counselor to then share with the veteran
+ * Collaboration between the agent and counselor - usually email, but sometimes Teams;;;","07/15/2024 02:18 PM;julie.haswell@va.gov;[~CAMRON.WALL@va.gov] what is meant by no eligibility letter? Is this story moot?;;;","07/16/2024 10:02 AM;julie.haswell@va.gov;[~dawn.sangree@va.gov] 
+Should we be sharing existing SDocs objects and flows already developed for PPM? Vinnie Sosa walked me through it and it is a quite considerable amount of development.;;;","08/01/2024 12:48 PM;sarah.mason-stprix@va.gov;[~Harry.Rocha@va.gov] ;;;","09/11/2024 10:22 AM;srikanth.vemula@va.gov;[~CAMRON.WALL@va.gov] Does VA already have the Agent signatures captured in WebLGY, do they have a tool currently to capture the signatures, is this a use case for Docusign to capture Agent Signatures and store them after Go Live ?;;;","09/11/2024 10:28 AM;CAMRON.WALL@va.gov;[~srikanth.vemula@va.gov] no need for docusign here or on any of these letters. This is just displaying a ""signature"" font of the user's name. Here's an example of what this looks like on a letter:
+
+!image-2024-09-11-10-28-30-475.png|width=339,height=153!;;;","09/24/2024 10:57 AM;cassidy.brown@va.gov;*Points*
+
+AWS: 3
+
+SF: 5;;;","10/02/2024 06:24 PM;arunkumar.gopalkrishnan@va.gov;[~CAMRON.WALL@va.gov]
+[~stevie.moody@va.gov]
+[~srikanth.vemula@va.gov]
+[~Nish.Suchdev@va.gov]
+
+The Mail letter by Print Services has changed. So does this require an API Call to AWS for mailing this letter?;;;","10/03/2024 09:34 AM;CAMRON.WALL@va.gov;[~arunkumar.gopalkrishnan@va.gov] 
+
+This letter is not mailed via the Print Services. In most scenarios this is to be transmitted to the veteran electronically; whatever solution that will be.
+
+cc [~stevie.moody@va.gov] [~srikanth.vemula@va.gov] [~Nish.Suchdev@va.gov] ;;;","01/28/2025 11:24 AM;stevie.moody@va.gov;Update: AH and PH were mistakenly swapped in AC 3, and user story number reference was missing a digit.
+
+cc: [~jennifer.spencer1@va.gov] ;;;"

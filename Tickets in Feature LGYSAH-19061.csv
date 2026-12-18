@@ -1,0 +1,927 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Affects),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Defect),Inward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Inward issue link (Depends On),Inward issue link (Depends On),Inward issue link (Depends On),Outward issue link (Depends On),Outward issue link (Depends On),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Parent of),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Inward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Outward issue link (Problem/Incident),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Inward issue link (Tests),Attachment,Attachment,Attachment,Custom field ( Business Approved),Custom field (# of Sprints),Custom field (508 Compliance Issues),Custom field (508 Compliancy Requirements Apply),Custom field (ADR - Filed Against),Custom field (ADR LOE),Custom field (ADR PO Priority),Custom field (AES Portfolio Lead),Custom field (AES Product Line Lead),ATD,ATD simplified,Custom field (Acceptance Criteria),Custom field (Acceptance Test),Custom field (Account),Custom field (Action Items),Custom field (Action Taken),Custom field (Actual End Date),Custom field (Additional Details),Custom field (Additional Potential Features),Custom field (Additional Viewers),Custom field (Additional Viewers by Group),Custom field (Adjudication Discussion Log),Custom field (Affected User Stories),Custom field (Affects Requirement),Custom field (Affects Test Case Result),Custom field (Agency Name),Custom field (Agile Accelerator ID No),Custom field (Alerts Email distribution group),Custom field (Analysis Summary),Custom field (Analyst Priority),Custom field (Analyst Status),Custom field (Analytics First Day Tasks),Custom field (Application/Product name),Custom field (Approval: [Config MGR] - Deploy into DEV environment),Custom field (Approval: [Data Modeler] - Attach Modeling Notes),Custom field (Approvals),Custom field (Approved Date),Custom field (Approved in the Following Release Plan),Custom field (Approvers),Custom field (Approvers),Custom field (Architect (Primary)),Custom field (Architecture: Infrastructure Requirements),Custom field (Assigned Team),Custom field (Assignee*),Custom field (Associated EHR Council(s)),Custom field (Associated Risks),Custom field (Assumption/s),Custom field (Automated Testing Skipped Explanation),Custom field (Automated Testing Validation Results),Awaiting Customer (1 Day),Awaiting Customer (1 Day) simplified,Awaiting Customer (1 Week),Awaiting Customer (1 Week) simplified,Awaiting Customer (30 days),Awaiting Customer (30 days) simplified,Awaiting Customer (45 days),Awaiting Customer (45 days) simplified,Custom field (BA),Custom field (BAS Changeset),Custom field (BAS Component),Custom field (BAS Customer Impact Notes),Custom field (BAS Customer Summary),Custom field (BAS DB impact),Custom field (BAS Email Subject Line),Custom field (BAS Expected Behavior),Custom field (BAS Issue Source Reporter),Custom field (BAS Observed Behavior),Custom field (BAS Slack or Teams URL),Custom field (BAS Target Version),Custom field (BDN Team Assignment),Custom field (BGS Analysis Start Date),Custom field (BGS Approval Date),Custom field (BGS Development Start Date),Custom field (BIP CR approval path),Custom field (BIP Project),Custom field (BIP Services/Applications),Custom field (BIP TSC ID),Custom field (BPPO DevOps Team Lanes),Custom field (BPPO Team),Custom field (BPPO Team Assigned),Custom field (BPPO Work Type),Custom field (BPS Automated Testing Skipped),Custom field (BPS Ops Team Lead),Custom field (BPS PM Approved),Custom field (BPS Product Line / BPS Project),Custom field (Background),Custom field (Baseline Target End),Custom field (Batch Jobs / ETL / Data Migrations / Scripts),Custom field (Begin Date),Custom field (Benefit to user),Custom field (Blocked),Custom field (Blocks),Custom field (Bug Root Cause),Custom field (Bug Severity),Custom field (Bug Sub-Type),Custom field (Build Fixed In),Custom field (Build Found),Custom field (Build Found In),Custom field (Build ID),Custom field (Build Planned),Custom field (Build Planned (ADR)),Custom field (Build Planned For),Custom field (Build candidacy),Custom field (Business Approval By),Custom field (Business Approval date),Custom field (Business Approved),Custom field (Business Impact Description),Custom field (Business Impact Description.),Custom field (Business Justification),Custom field (Business Need),Custom field (Business Outcome Hypothesis),Custom field (Business Owner),Custom field (Business Owner Approved Date),Custom field (Business Process Impacted),Custom field (Business Rules),Custom field (Business User Story #),Custom field (Business Value),Custom field (Business Value Description),Custom field (CAB),Custom field (CDRL Id),Custom field (CERT Delivered),Custom field (CERT Planned),Custom field (CHG Link),Custom field (CLIN Number),Custom field (CM),Custom field (COLA Completion Date),COMMITMENT: Outreach within,COMMITMENT: Outreach within simplified,Custom field (CONV1 Delivered),Custom field (CONV1 Planned),Custom field (CORISK Impact),Custom field (CORISK Probability),Custom field (CORISK Risk Mitigation or Issue Contingency Plan),Custom field (CORISK Risk Trigger Date),Custom field (CORISK Risk/Issue),Custom field (CORISK Status),Custom field (CORISK Where Reported),COSD SLA,COSD SLA simplified,Custom field (COVID Impact),Custom field (CPRIM Owned By),Custom field (CR Approval Status),Custom field (CR Urgency),Custom field (CRM Acceptance Criteria - Do Not Use),Custom field (CRM Approvers),Custom field (CRM Business Impact Description),Custom field (CRM Labels),Custom field (CRM NSD Ticket Number),Custom field (CRM OIT PM),Custom field (CRM Priority Order Number),Custom field (CRM Project Manager),Custom field (CRM Resolution Description),Custom field (CRM Value to the VA),Custom field (CRM Value to the Veteran),CSS test,CSS test simplified,Custom field (Capability),Custom field (Capability/Cust. Impact),Custom field (Category Rank),Custom field (Cerner POC),Custom field (ChCB Decision Date),Custom field (ChCB ID#),Custom field (Change Control Board Decision),Custom field (Change Control Board Decision date),Custom field (Change Control Board Priority),Custom field (Change Request Type),Custom field (Change benefit summary),Custom field (Change completion date),Custom field (Change managers),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Client Application Version),Custom field (Client Requestor/Source),Custom field (Closed in Version),Custom field (CoD Value),Custom field (Code),Custom field (Code Reviewer),Custom field (Collaborators),Custom field (Comments),Custom field (Completion Date),Custom field (Configuration Manager),Custom field (Configuration changes: Consul),Custom field (Configuration changes: Git),Custom field (Configuration changes: Kubernetes),Custom field (Configuration changes: Vault),Custom field (Confirmed Defect),Custom field (Confirmed LOE),Custom field (Connectivity Details),Custom field (Consequence of Inaction),Custom field (Contingency Action Plan),Custom field (Contingency plan),Custom field (Contract Number),Custom field (Conversion Module),Custom field (Conversion Module Attribute),Custom field (Cordell Test editor field),Custom field (Creation Date),Custom field (Critical Count),Custom field (Criticality),Custom field (Current Budget),Custom field (Current Resources),Custom field (Customer),Custom field (Customer Email),Custom field (Customer Name),Custom field (Customer POC),Customer Request Type,Custom field (Customer Strategic Theme),"D&amp;A SLA (KR4)","D&amp;A SLA (KR4) simplified",Custom field (DEA Compliant),Custom field (DEMO Completion Date),Custom field (DEMO Date),Custom field (DEV Story Points),Custom field (DEVL Delivered),Custom field (DEVL Planned),Custom field (DEVL2 Delivered ),Custom field (DEVL2 Planned),Custom field (DNG ID),Custom field (DNG ID Num),Custom field (DNG Link: Affected By),Custom field (DNG Link: Child Of),Custom field (DOTS Jira Add-Ons),Custom field (DOTS Max Group Name),Custom field (DOTS Project Lead),Custom field (DOTS Project Short),Custom field (DOTS Request Type Identifier),Custom field (DOTS Tools List),Custom field (DOTS User List),Custom field (DOTS project selector),Custom field (DOTS: Issue_Attachment),Custom field (DSO - Operations Team),Custom field (DSO - Swimlane),Custom field (DTC Architecture Review),Custom field (Data Domain),Custom field (Data Migration Round),Custom field (Data Modeler),Custom field (Data Object),Custom field (Data Sensitive),Custom field (Data Source),Custom field (Data Type),Custom field (Database information),Custom field (Date),Custom field (Date Became Issue),Custom field (Date Closed),Custom field (Date Communicated to Sustainment),Custom field (Date Defect Identified),Custom field (Date Delivered),Custom field (Date Done),Custom field (Date Escalated to COR),Custom field (Date Ready for Dev),Custom field (Date Risk Closed),Custom field (Date Risk was Identified),Custom field (Date Sustainment Response Received),Custom field (Date Transferred to Sustainment),Custom field (Date for UAT testing to Start),Custom field (Date in Dev),Custom field (Date in Progress),Custom field (Date in Scrum Test),Custom field (Date in Triage),Custom field (Date in Validation),Custom field (Date scanned),Custom field (Decision Explanation and Conditions),Custom field (Decision Maker),Custom field (Decision Notes),Custom field (Decision Required Date),Custom field (Defect Error Type),Custom field (Defect Found By),Custom field (Defect Originating in),Custom field (Defect Severity),Custom field (Defect Severity Descriptions),Custom field (Defect/Finding Owner),Custom field (Definition of Done),Custom field (Definition of Ready),Custom field (Deliverable),Custom field (Deliverable Format),Custom field (Delivered Business Value),Custom field (Delivery Info),Custom field (Delivery Lead),Custom field (Demo Approved by),Custom field (Dependency),Deploy to Pre-Production,Deploy to Pre-Production simplified,Deploy to Production,Deploy to Production simplified,Custom field (Deployment Dependencies),Custom field (Deployment Notes),Custom field (DeprecStatus),Custom field (Desired Business Outcome/Success Measure(s)),Custom field (Detailed CR description),Custom field (Dev Completion Date),Custom field (Dev Lead),Custom field (Dev Notes),Custom field (Dev POC),Custom field (Developer/DBA),Custom field (Developer/s),Custom field (Development Lead/POCs),Custom field (Discovery Priority),Custom field (Document Folder),Documentation Review,Documentation Review simplified,Custom field (Does the capability (if a Java based service) employ the BIP API Framework?),Custom field (Downtime Needed Details),Custom field (Downtime Notification POCs/Distribution Lists),Custom field (Downtime Notification Policy),Custom field (Draft Due Date),Custom field (Due Date),Custom field (E-Mail Distribution),Custom field (EHRM Deployment Site),Custom field (EHRM Solution and Capability),Custom field (EPS Number),Custom field (ESCM Components),Custom field (ESCM Confluence URL),Custom field (ESCM Elaboration Notes),Custom field (ESCM Requirement ID),Custom field (ESCM Solution Team),Custom field (ESCM System of Interest),Custom field (ESCM Test Type),Custom field (ESCP Link),Custom field (ESIP Number),Custom field (Effected Functional Areas),Custom field (End Date),Custom field (End User Impact),Custom field (End-User),Custom field (End-User Pain Point),Custom field (Entry Criteria),Custom field (Envelope Count),Custom field (Environment),Custom field (Environment),Custom field (Environment Found In),Custom field (Environment Found In Multi Select),Custom field (Epic Description),Custom field (Epic Link),Custom field (Epic Owner),Custom field (Epic Source),Custom field (Escalated),Custom field (Escalated to COR),Custom field (Escalation Approver),Custom field (Escalation Outcome),Custom field (Estimate),Custom field (Estimate),Custom field (Estimate),Custom field (Estimated End Date),Custom field (Estimated LOE),Custom field (Estimated LOE Sprints),Custom field (Estimated LOE Teams),Custom field (Estimated Level of Effort (MVP):),Custom field (Estimated Start Date),Custom field (Executive Director's Top Five Priorities),Custom field (Existing Workaround description),Custom field (Existing workaround),Custom field (Exit Criteria),Custom field (Expected Production Load),Custom field (Expected to be mitigated/ closed),Custom field (External Dependencies),Custom field (External ID),Custom field (External Links),Custom field (External issue ID),Custom field (Extracted Date),Custom field (FDB Definition of Done),Custom field (FDB Due Date),Custom field (False Count),Custom field (Feature Hypothesis),Custom field (Feature Link),Custom field (Feature Link),Custom field (Feature Name),Custom field (Feature Type),Custom field (File Name),Custom field (Filed Against (VIRP)),Custom field (Filed Against [VIRP]),Custom field (Final Implementation Date),Custom field (Finding Source POC),Custom field (Fiscal Year),Custom field (Fix versions),Custom field (Flagged),Custom field (Follow-up),Custom field (Follow-up Date),Custom field (For Acceptance),Custom field (Fortify Instance ID),Custom field (Found In),Custom field (Found by Process),Custom field (Found in Production),Custom field (Found in Version),Custom field (Frequency),Custom field (Functional Community),Custom field (Functional Scope),Custom field (Functional/Technical),Custom field (Functional/Technical Analyst),Custom field (Funding & Source),Custom field (Funding Source),Custom field (Funnel Entry Date),GOAL: Planning Complete within,GOAL: Planning Complete within simplified,GOAL: Ready for technical analysis within,GOAL: Ready for technical analysis within simplified,GOAL: Technical analysis started within,GOAL: Technical analysis started within simplified,Custom field (General Test Approach),Custom field (GitHub),Custom field (GitHub Number),Custom field (Go/No-Go),Custom field (Goal),Custom field (Govt Approval Date),Custom field (Groups),Custom field (HDR Build Planned For),Custom field (HDR Environment Found In),Custom field (HDR Filed Against),Custom field (HDR Planned For),Custom field (HDR Product or Service),HOUSEKEEPING: Request will auto close if customer does not respond within...,HOUSEKEEPING: Request will auto close if customer does not respond within... simplified,Custom field (Help Desk Tier),Help Ticket,Help Ticket simplified,Custom field (Highs Count),Custom field (Hours),Custom field (Hours (Actual)),Custom field (Hours (Estimated)),Custom field (Hours to Complete),Custom field (IAM CCB#),Custom field (ICR Control Number),Custom field (IMS UID),Custom field (INC Link),Custom field (INTG Delivered),Custom field (INTG Planned),Custom field (IOC Production Date),Custom field (ITRP#),Custom field (Identified Date),Custom field (Impact),Custom field (Impact (ESIP)),Custom field (Impact Assessment),Custom field (Impact Assessment Description),Custom field (Impact Statement),"Custom field (Impact on Products, Programs and Services)",Custom field (Impact.),Custom field (Impact.),Custom field (Impact.),Custom field (Impacted Application),Custom field (Impacted Environments),Custom field (Impacted Functional Community(s)),Custom field (Impediment to User Story),Custom field (Implement change),Custom field (Implements Requirements Rational ID),Custom field (In QA),Custom field (Incident Priority),Custom field (Incident Resolution),Custom field (Incident Start),Custom field (Incident Ticket Number),Custom field (Incremental Implementation Strategy),Custom field (Inherent risk),Custom field (Initial Deployment POCs),Custom field (Initial Estimate),Custom field (Initiative),Custom field (Internal Control),Custom field (Investigation reason),Custom field (Investment),Custom field (Issue Category),Custom field (Issue Category Other),Custom field (Issue Impact (ESIP)),Custom field (Issue Owned By),Custom field (Issue Owner),Custom field (Issue Resolution Description),Custom field (Issue Source),Custom field (Issue Status),Custom field (Iteration),JCOICSD Vendor Support Resolution,JCOICSD Vendor Support Resolution simplified,Custom field (JMLFDC Dev Tracker),Custom field (Job Size),Custom field (Justification and Rationale),Custom field (KPI Target(s)),Custom field (Key Results),Custom field (Key Subject Matters),Custom field (LGY Links/Dependencies),Custom field (LGY Risk Category),Custom field (LGY Risk Likelihood),Custom field (LGY Risk Mitigations/Remedies),Custom field (LGY Risk Probability),Custom field (LGY Risk Response),Custom field (LGYTech Affected Application),Custom field (LGYTech Current State Description (Optional)),Custom field (LGYTech End user/ business impacts),Custom field (LGYTech Future State Description (Optional)),Custom field (LGYTech Problem Statement),Custom field (LGYTech Related Work (Optional)),Custom field (LOB),Custom field (LOE Percent),Custom field (LOE Sprints),Custom field (LOE Team Sprints),Custom field (LOE Teams),Custom field (Latest Comment),Custom field (Leadership Action Needed),Custom field (Leading Indicators),Custom field (Legacy Rational ID),Custom field (Legacy System),Custom field (Legacy System Attribute),Custom field (Legacy VA Functionality),Custom field (Level of Effort),Custom field (Lifecycle),"Custom field (Link ""Associated User Story"")",Custom field (Link Count),Custom field (Link to VIRP Page),Custom field (Linked major incidents),Custom field (List of File Versions),Custom field (Location),Custom field (Logging Requirements),Custom field (MBS Teams),Custom field (MHV Affected Hosts),Custom field (MHV CVE's),Custom field (MHV Comments),Custom field (MHV Dark Launch),Custom field (MHV Due Date),Custom field (MHV EPS Number),Custom field (MHV ESECC Request Need By Date),Custom field (MHV Environment),Custom field (MHV External Applications Are Ready),Custom field (MHV External Training Required),Custom field (MHV Functional-Technical Analysis Required),Custom field (MHV Funding Identified),Custom field (MHV HCD Analysis Review with Veterans),Custom field (MHV LOE/Cost Estimate),Custom field (MHV Links),Custom field (MHV MVP Appropriate),Custom field (MHV Nessus Link),Custom field (MHV Plugin ID),Custom field (MHV Plugin Output),Custom field (MHV Product Team),Custom field (MHV Program Manager),Custom field (MHV Project Manager),Custom field (MHV Release When Complete),Custom field (MHV Requirement Document Required),Custom field (MHV Risk Category),Custom field (MHV Risk Impact),Custom field (MHV Risk Probability),Custom field (MHV Scan Exemption),Custom field (MHV Scan Exemption Date),Custom field (MHV Scan Resolution Type),Custom field (MHV Screen Mockups Required),Custom field (MHV Sensitive Data Being Processed),Custom field (MHV Sensitive Data Being Stored),Custom field (MHV UAT Required),Custom field (Maintenance Email distribution group),Custom field (Management Remark),Custom field (Manual Test Steps),Custom field (Medalia Service Desk Ticket),Custom field (Metric - Measurement),Custom field (Micrometer Metrics),Custom field (Migration Notes),Custom field (Milestones or Checkpoints),Custom field (Minimum Viable Product (MVP) Features),Custom field (Mitigation Plan),Custom field (Moderate Count),Custom field (Monitoring Requirements),Custom field (Monitoring/Reports),Custom field (NPO Decision),Custom field (NPO Desired Release Date),Custom field (NPO Priority),Custom field (NSR ID),Custom field (National Release Date),Custom field (National Service Desk Ticket),Custom field (Needed),Custom field (Net Promoter Score (NPS)),Custom field (Next Review Date),Custom field (Non-VA Risk Owner),Custom field (Non-workflow Status),Custom field (NonProd Cluster Target Environments),Custom field (Nonfunctional Requirements),Custom field (Notes),Custom field (Number of PIs),Custom field (OBPI Acceptance/Prioritization Date),Custom field (OFM Unique ID),Custom field (OIT BPV Functional Area),Custom field (OIT Comments),Custom field (OMB Form Number),Custom field (Objective and Key Results),Custom field (Occurred),Custom field (Operational categorization),Custom field (Ops Lead Approver),Custom field (Organizations),Custom field (Original story points),Custom field (Other System US ID),Custom field (Out of Scope),Custom field (Owned By),Custom field (Owned By (VPSW)),Custom field (PAT Completion Date),Custom field (PAT Date),Custom field (PCS_ISCTools_Project),Custom field (PDT Completion Date),Custom field (PDT Date),Custom field (PERF Delivered),Custom field (PERF Planned),Custom field (PHARM Team Labels),Custom field (PI Planning),Custom field (PM Approval BY),Custom field (PM Approval Date),Custom field (PM Approved),Custom field (PO Priority),Custom field (PRE-PROD Delivered),Custom field (PROD Delivered),Custom field (PROD Planned),Custom field (PSU Due Date),"Custom field (PSU Time Estimate (days, hours))",Custom field (Parent INC#),Custom field (Parent Link),Custom field (Part of Original Release Plan),Custom field (Participants),Custom field (Peer Reviewer),Custom field (Pending reason),Custom field (Pension Automation Team(s)),Custom field (Percentage Complete),Custom field (Percentage Completion),Custom field (Percentage Progress on Status),Custom field (Percentage Resolved Story Points ),Custom field (Perf Completion Date),Custom field (Performance Impact),Custom field (Performance Requirements),Custom field (Pick your project),Custom field (Planned Action),Custom field (Planned Business Value),Custom field (Planned End Date),Custom field (Planned For),Custom field (Planned For),Custom field (Planned For (ADR)),Custom field (Planned Implementation Dates),Custom field (Planned Maintenance Schedule),Custom field (Planned Release Date),Custom field (Planned Start Date),Custom field (Platform),Custom field (Platform Capabilities required),Custom field (Point of Contact),Custom field (Portfolio),Custom field (Pre-Conditions Editor - Sandbox test cr),Custom field (PreProd Completion Date),Custom field (Precision),Custom field (Prevent Change Request),Custom field (Primary EHR Council),Custom field (Primary Text),Custom field (Prioritization Date),Custom field (Priority # (LGY)),Custom field (Priority Order Number),Custom field (Priority Source),Custom field (Probability),Custom field (Probability.),Custom field (Problem Statement),Custom field (Prod Approvers),Custom field (Prod Cluster Target Environments),Custom field (ProdOps Approvers),Custom field (ProdTest Completion Date),Custom field (Product),Custom field (Product - Platform Management),Custom field (Product Line),Custom field (Product Owner),Custom field (Product Owner Approved Date),Custom field (Product categorization),Custom field (Product or Service),Custom field (Product which correlates to Application/VistA Package),Custom field (Product(s)),Custom field (Production Completion Date/Time),Custom field (Production Identified Date/Time),Custom field (Production Validation Date),Custom field (Program),Custom field (Program Manager),Custom field (Project Approval Date),Custom field (Project Area),Custom field (Project Buddy),Custom field (Project Health),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Name - Label),Custom field (Project Phase),Custom field (Project Selection),Custom field (Project Summary),Custom field (Project*),Custom field (Projected Budget),Custom field (Projected Resources),Custom field (Proposed End Date (Quarter/Fiscal Year)),Custom field (Proposed Start Date (Quarter/Fiscal Year)),Custom field (Proposed implementation date and time.),Custom field (QA Story Points),Custom field (QA Type),Custom field (Quarter (ending)),Custom field (RDM Business Requirement ID),Custom field (RQM #),Custom field (RR/OE),Custom field (RRR ATO Approved and Valid),Custom field (RRR Back Out or Rollback Procedures Complete),Custom field (RRR DEA Compliance Evidence Verified),Custom field (RRR Deployment and Installation Procedures Complete),Custom field (RRR Open Severity 1 or 2 Defects),Custom field (RRR Regression Testing Executed),Custom field (RRR Section 508 Office Release Recommended),Custom field (RRR Test Site Concurrence),Custom field (RRR Unmitigated Open Risks),Custom field (RRR Version Description Document Complete),Custom field (RTC - Approval Status),Custom field (RTC - Artifact Type),Custom field (RTC - Automation),Custom field (RTC - Created By),Custom field (RTC - Creation Date),Custom field (RTC - Discussion),Custom field (RTC - Due Date),Custom field (RTC - Expected Results),Custom field (RTC - Function),Custom field (RTC - Impacted Application),Custom field (RTC - Import),Custom field (RTC - Keyword),Custom field (RTC - Keyword ID),Custom field (RTC - Last Modified By),Custom field (RTC - Last Modified Date),"Custom field (RTC - Link ""Associated User Story"")",Custom field (RTC - Owned By),Custom field (RTC - Reporter),Custom field (RTC - Resolved Date),Custom field (RTC - Severity),Custom field (RTC - State),Custom field (RTC - Status),Custom field (RTC - Story Points),Custom field (RTC - Test Case ID),Custom field (RTC - Test Cases),Custom field (RTC - Test Development),Custom field (RTC - Test Phase),Custom field (RTC - Test Script/Case?),Custom field (RTC - Test Scripts),Custom field (RTC - Test Steps),Custom field (RTC - Test Type),Custom field (RTC - Tested By),Custom field (RTC Artifact Format),Custom field (RTC Copied From),Custom field (RTC Found In Environment),Custom field (RTC ID),Custom field (RTC Owned By),Custom field (RTM Number),Custom field (RTM_Test Cases),Custom field (Rank),Custom field (Rational Id),Custom field (Rational Status),Custom field (Rational Test Case ID),Custom field (Rational Test Script ID),Custom field (ReOpen Date),Custom field (Realization),Custom field (Reason (ADR)),Custom field (Reason for Blockage),Custom field (Reason for Change),Custom field (Reason for Defect Disposition),Custom field (Recommendation),Custom field (Regulations / Mandates),Custom field (Related System),Custom field (Release Manager(s)),Custom field (Release Note),Custom field (Release Note),Custom field (Release Notes),Custom field (Release Notes (ADR)),Custom field (Released In),Custom field (Released In (ADR)),Custom field (Relevance),Custom field (Reported Accomplishment),Custom field (Reported By),Custom field (Reported By (ADR)),Custom field (Reported Date),Custom field (Reporting Functional Community(s)),Custom field (Request Submission Date),Custom field (Request Team),Custom field (Request Type),Custom field (Request Type),Custom field (Request participants),Custom field (Requested By),Custom field (Requested Date),Custom field (Requested PROD Date),Custom field (Requested Pre-Production Date),Custom field (Requested Staging Date),Custom field (Requesting Organization),Custom field (Required Info Received?),Custom field (Required Resources/Personnel Outside of the Team),Custom field (Required Resources/Personnel Outside of the VADIR Team),Custom field (Requirement Description / Business Need / User Story),Custom field (Requirement Number),Custom field (Requirement Readiness),Custom field (Requirement Source Documentation),Custom field (Requirement Status),Custom field (Requirement Type),Custom field (Requirement in Current Legacy System Description),Custom field (Requirement met in Current Legacy Application),Custom field (Requires Architecture Review),Custom field (Residual Impact),Custom field (Residual Probability),Custom field (Residual risk),Custom field (Resolution Date (ESIP)),Custom field (Resolution Description),Custom field (Resolved Date),Custom field (Resources),Custom field (Response Strategy),Custom field (Response from Sustainment),Custom field (Responsible Party),Custom field (Responsible Party (BPS)),Custom field (Revision.),Custom field (Risk),Custom field (Risk Action Owned By),Custom field (Risk Area/Category),Custom field (Risk Assessment/Constraints),Custom field (Risk Background),Custom field (Risk Category),Custom field (Risk Category (ESIP)),Custom field (Risk Category.),Custom field (Risk Coordinated By),Custom field (Risk Escalation Criteria),Custom field (Risk Expected Closed Date),Custom field (Risk Exposure Percent),Custom field (Risk ID),Custom field (Risk Identified on),Custom field (Risk Impact),Custom field (Risk Impact),Custom field (Risk Impact (ESIP)),Custom field (Risk Open Date),Custom field (Risk Owned By),Custom field (Risk Owner Non-VA),Custom field (Risk Priority),Custom field (Risk Probability),Custom field (Risk Probability),Custom field (Risk Reduction Opportunity Enablement Value),Custom field (Risk Reduction/Opportunity Enablement),Custom field (Risk Response),Custom field (Risk Response Strategy),Custom field (Risk Retirement Criteria),Custom field (Risk Retirement Criteria (ESIP)),Custom field (Risk Review Board Date),Custom field (Risk Score Rationale),Custom field (Risk Severity),Custom field (Risk Severity),Custom field (Risk Severity (score)),Custom field (Risk Statement),Custom field (Risk Timeframe),Custom field (Risk Trigger),Custom field (Risk Trigger Date),Custom field (Risk Trigger.),Custom field (Risk Update),Custom field (Risk or Issue),Custom field (Risk to Issue),Custom field (Roadmap End),Custom field (Role: Architect),Custom field (Role: Business Analyst),Custom field (Role: Business Owner / Approver),Custom field (Role: IT PM),Custom field (Role: PMO Support),Custom field (Role: Reporting POC),Custom field (Role: Technical Analyst),Custom field (Role: Testing POC),Custom field (Roles Matrix),Custom field (Root cause),Custom field (SBAR Assessment),Custom field (SBAR Background),Custom field (SBAR Objective),Custom field (SBAR Option 1),Custom field (SBAR Option 2),Custom field (SBAR Option 3),Custom field (SBAR Option 4),Custom field (SBAR Option Approval),Custom field (SBAR Presented By),Custom field (SBAR Recommendation),Custom field (SBAR Situation),Custom field (SCMGUI - Benefits All Facilities),Custom field (SCMGUI Severity),Custom field (SCRUM Estimate),Custom field (SMR Info),Custom field (SN Created Date),Custom field (SNOW CO Number),Custom field (SNOW Ticket Number),Custom field (SNOW Ticket#),Custom field (SOP),Custom field (SQA Completion Date),Custom field (SQA Date),Custom field (SQA Engineer),Custom field (SR Type),Satisfaction score (out of 5),Custom field (Scan engine),Custom field (Schedule Impact),Custom field (Schedule Impact Details),Custom field (Score),Custom field (Script Steps),Custom field (Scrum Master(s)),Custom field (SecVa Required),Custom field (Security Requirements),Custom field (Service Request Summary),Custom field (ServiceNow ID),Custom field (ServiceNow Initiative),Custom field (Severity),Custom field (Severity),Custom field (Severity (ADR)),Custom field (Site by District),Custom field (Site/Location),Custom field (Site/Round Identified),Custom field (SiteID),Custom field (Size),Custom field (Slack Alerts Required),Custom field (Smoke Testing Details),Custom field (Solution Status),Custom field (Source),Custom field (Special Cause Sent),Custom field (Specific Key Procedures and Installation Verification Steps),Custom field (Sponsors),Sprint,Custom field (Stage Approvers),Custom field (Stakeholder),Custom field (Stakeholders),Custom field (Start Date),Custom field (Start Date),Custom field (Start Date),Custom field (Status-Business),Custom field (Story Points),Custom field (Story State),Custom field (Story Title),Custom field (Story Value Statement),Custom field (Sub Epic RM ID),Custom field (Sub Team),Custom field (Sub/Product Line Manager),Custom field (Submitted Externally Date),Submitted to Prod,Submitted to Prod simplified,Custom field (Submitter/POC),Custom field (Success Criteria),Custom field (Supervisor Name),Custom field (Supply chain),Custom field (Support Ticket ID),Custom field (Supported Project),Custom field (Supporting Data Sources),Custom field (TSC #),Custom field (TSC Approval),Custom field (TSC Approval Date),Custom field (TSC Approver),Custom field (Tags),Custom field (Target DEV Deployment Date),Custom field (Target Delivery Date),Custom field (Target Environments),Custom field (Target Pre-Prod Deployment Date),Custom field (Target Product Line),Custom field (Target Production Deployment Date),Custom field (Target Release),Custom field (Target Staging Deployment Date),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team -),Custom field (Team Lead),Custom field (Team Role),Custom field (TechStat Notes),Custom field (Technical Approval Date),Custom field (Technical Approval by),Custom field (Technical Approved),Custom field (Technical Complexity),Custom field (Technical Lead),Custom field (Technical Readiness),Custom field (Tempo Team),Custom field (Tenant Adminstrator(s)),Custom field (Tenant PM),Custom field (Test Completion Date),Custom field (Test Criteria),Custom field (Test Data),Custom field (Test Defect Category),Custom field (Test Execution Status),Custom field (Test Inclusions/Exclusions),Custom field (Test Integration),Custom field (Test Interface),Custom field (Test Locations),Custom field (Test Method),Custom field (Test Objective),Custom field (Test Plan),Custom field (Test Requirement Analyst),Custom field (Test Schedule),Custom field (Test Sets associated with Test Plan),Custom field (Test Step ID),Custom field (Test Type),Custom field (Testable),Custom field (Tested By),Custom field (Tested By (VPSW)),Custom field (Tested By Test Case Rational ID),Custom field (Testers),Custom field (Testing Events and Dates),Custom field (Text Acknowledgment),Custom field (Ticket Age),Tier 2 Escalation,Tier 2 Escalation simplified,Tier 3 Escalation,Tier 3 Escalation simplified,Custom field (Tier 3 Ticket Description),Tier 4 Escalation,Tier 4 Escalation simplified,Custom field (Time Criticality),Custom field (Time Duration),Time Waiting on Approval,Time Waiting on Approval simplified,Time Waiting on Customer,Time Waiting on Customer simplified,Time to Assignment,Time to Assignment simplified,Custom field (Time to Escalate),Custom field (Time to Identify Bug),Custom field (Time to Triage),Time to approve normal change,Time to approve normal change simplified,Time to close after resolution,Time to close after resolution simplified,Time to first response,Time to first response simplified,Time to resolution,Time to resolution simplified,Custom field (Timing Criticality),Custom field (Total Weighted Score),Custom field (Traceability Indicator),Custom field (Treatment),Custom field (Treatment plan),Custom field (Trending),Custom field (Troubleshooting Info),Custom field (Type of 508 Defect),Custom field (Type of Return and KPIs),Custom field (UAT Completion Date),Custom field (UAT Date),Custom field (UI 508 Elements Affected),Custom field (URL Link),Custom field (Unconfirmed Resolved Date),Custom field (Urgency),Custom field (User Business Value),Custom field (User Story),Custom field (User/Business Value),Custom field (Users and Markets Affected),Custom field (VA Council Representative / VA SME),"Custom field (VA Directive, Policy, Law or Accreditations)",Custom field (VA Organization),Custom field (VA POCs),Custom field (VA Product Line),Custom field (VA Product Owner(s)),Custom field (VA Program Manager),Custom field (VA Project Manager),Custom field (VA Requestors Administration),Custom field (VA Requestors Office),Custom field (VA Requestor’s Name),Custom field (VADIR/VIS Dependencies),Custom field (VALOR Business Justification),Custom field (VALOR Program Workstream),Custom field (VAPARS ID),VAPRO Bus to Tech review (2 Days),VAPRO Bus to Tech review (2 Days) simplified,VAPRO Time To Bus Review,VAPRO Time To Bus Review simplified,VAPRO Time To Tech Approval (2 days),VAPRO Time To Tech Approval (2 days) simplified,Custom field (VASI ID),Custom field (VDIF # of Sprints),Custom field (VES Build Increment),Custom field (VETSNET Impact),Custom field (VETSNET Severity),Custom field (VIPR),Custom field (VIRP Testable),Custom field (VISN),Custom field (VISN),Custom field (VLRDM Teams),Custom field (VSIG HD - Affected By (Rational ID)),Custom field (VSIG HD - Child Of (>)  (Rational ID)),Custom field (VSIG HD - Constrained By (>)  (Rational ID)),Custom field (VSIG HD - Constrains (<)  (Rational ID)),Custom field (VSIG HD - Hierarchy),Custom field (VSIG HD - Implemented By (Rational ID)),Custom field (VSIG HD - Link To (>)  (Rational ID)),Custom field (VSIG HD - Mentions),Custom field (VSIG HD - Old ID),Custom field (VSIG HD - Parent Of (<)  (Rational ID)),Custom field (VSIG HD - RRR Open High Defect Note),Custom field (VSIG HD - RRR Open High Risk Ct),Custom field (VSIG HD - RRR Open High Risk Note),Custom field (VSIG HD - RRR POM),Custom field (VSIG HD - RRR POM Note),Custom field (VSIG HD - RRR Production RACI),Custom field (VSIG HD - RRR Production RACI Note),Custom field (VSIG HD - RRR Progress Internal Flag),Custom field (VSIG HD - RRR Progress Per),Custom field (VSIG HD - RRR Progress Status),Custom field (VSIG HD - RRR Regression Tested),Custom field (VSIG HD - RRR Regression Tested Note),Custom field (VSIG HD - RRR Rollback Validation),Custom field (VSIG HD - RRR Rollback Validation Note),Custom field (VSIG HD - RRR SLAs or OLAs Note),Custom field (VSIG HD - RRR Sec 508 Compliance),Custom field (VSIG HD - RRR Sec 508 Compliance Note),Custom field (VSIG HD - RRR Sustainment Funding),Custom field (VSIG HD - RRR Sustainment Funding Note),Custom field (VSIG HD - RRR User Documentation),Custom field (VSIG HD - RRR User Documentation Note),Custom field (VSIG HD - RRR VDD Note),Custom field (VSIG HD - RRRz Managing CCM),Custom field (VSIG HD - RRRz Managing Docs),Custom field (VSIG HD - RRRz Managing Requirements),Custom field (VSIG HD - RRRz Managing Risks Issues),Custom field (VSIG HD - RRRz Managing Schedule),Custom field (VSIG HD - RRRz Managing Tests),Custom field (VSIG HD - RRRz Registered on Calendar),Custom field (VSIG HD - RRRz Utilizing Agile),Custom field (VSIG HD - RRRz VIP Compliance Status),Custom field (VSIG HD - RRRz VIP Rel Compliance Per),Custom field (VSIG HD - Receiving Organization),Custom field (VSIG HD - Release Date),Custom field (VSIG HD - Release Scope),Custom field (VSIG HD - Replaces (<)  (Rational ID)),Custom field (VSIG HD - Satisfied By (>)  (Rational ID)),Custom field (VSIG HD - Satisfies (<)  (Rational ID)),Custom field (VSIG HD - Status Through),Custom field (VSIG HD - Tracked By Rational ID),Custom field (VSIG HD - Version or Build),Custom field (VSIG HD - non Jira User),Custom field (VSIG HD – Released In),Custom field (VSR Comments),Custom field (VSR Status),Custom field (VSignals BA),Custom field (VSignals BA Name),Custom field (VSignals CA),Custom field (VSignals Comments),Custom field (VSignals Epic LOE),Custom field (VSignals Epic Type),Custom field (VSignals LOB),Custom field (VSignals Post-Conditions),Custom field (VSignals QA Environment),Custom field (VSignals Release Notes),Custom field (VSignals Story Points),Custom field (VSignals Story Type),Custom field (VSignals Team),Custom field (VSignals Tester),Custom field (Validates Requirement URL),Custom field (Validation Failed Comment),Custom field (Validation Failed Date),Custom field (Value Stream),Custom field (Value to the VA),Custom field (Value to the Veteran),Custom field (Veteran Impact),Custom field (VistA Build Fixed),Custom field (VistA Build Found),Custom field (VistA Build Planned),Custom field (VistA Dependencies),Custom field (VistA GitHub Link),Custom field (VistA Impact),Custom field (VistA Patch Assignee),Custom field (VistA Peer Reviewer),Custom field (VistA Planned For),Custom field (VistA RTC Id),Custom field (VistA RTC Id Affected by Defect),Custom field (VistA RTC Id Affects Plan Item),Custom field (VistA RTC Id Affects Requirement),Custom field (VistA RTC Id Affects Test Case Result),Custom field (VistA RTC Id Blocks),Custom field (VistA RTC Id Blocks Test Execution),Custom field (VistA RTC Id Children (multi-line)),Custom field (VistA RTC Id Children (single-line)),Custom field (VistA RTC Id Contributes To),Custom field (VistA RTC Id Depends On),Custom field (VistA RTC Id Duplicate Of),Custom field (VistA RTC Id Duplicated By),Custom field (VistA RTC Id Parent),Custom field (VistA RTC Id Related),Custom field (VistA RTC Id Related Change Request),Custom field (VistA RTC Id Related Test Case),Custom field (VistA RTC Id Related Test Case Result),Custom field (VistA RTC Id Related Test Execution Record),Custom field (VistA RTC Id Related Test Plan),Custom field (VistA RTC Id Related Test Script),Custom field (VistA RTC Id Resolved By (WorkItem)),Custom field (VistA RTC Id Resolves),Custom field (VistA RTC Id Tested By Test Case),Custom field (VistA RTC Last Build),Custom field (VistA RTC Owned By),Custom field (VistA RTC Reported By),Custom field (VistA RTC Resolved by (Contributor)),Custom field (VistA RTC Subscribed By),Custom field (VistA RTC Test Case Name),Custom field (VistA RTC Test Plan Name),Custom field (VistA RTC Tested By),Custom field (VistA RTC Verdict),Custom field (VistA Resolution Description),Custom field (VistA SQA Analyst/s),Custom field (VistA ServiceNow ID),Custom field (VistA Severity),Custom field (VistA Team Area),Custom field (VistA Team Labels),Custom field (VistA Work Item Link),Custom field (Vocabulary Key),Custom field (WEB Target Release),Custom field (WEB-TST Delivered),Custom field (WEB-TST Planned),Custom field (WSJF),Custom field (WSJF Value),Custom field (Week 1 Due),Custom field (Week 2 Due),Custom field (Week 3 Due),Custom field (Week 4 Due),Custom field (Where Found),Custom field (Where bug was found (Environment)),Custom field (Work Around Explanation),Custom field (Work Around Explanation (ADR)),Custom field (Work Type),Custom field (Workaround),Custom field (Year),Custom field (eMPWR Scrum Team),Custom field (eMPWR-VA Environment Found In),Custom field (eMPWR-VA Feature),Custom field (eRx CS DEA Regulation),Custom field (eRx CS Definition of Done),Custom field (eRx CS Due Date),Custom field (eRx CS Time Duration (hours)),Custom field (eSCM Configuration Control Board Decision),Custom field (eSCM Product Team),Custom field (eSCM Program Group),Custom field (eSCM Travel Type),Custom field (eSCM Traveler Classification),test,test simplified,‘NTSP_Critical resolution,‘NTSP_Critical resolution simplified,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment,Comment
+"Defect: 3330 - Final Disbursement task is not created when ""AAO Disbursement Approval FFR"" task is resolved for PH Plan 4",LGYSAH-12595,4702818,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,1 Critical,Done,jayamaruthyraman.jaganathan@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,06/26/2025 02:48 PM,02/12/2026 12:06 PM,12/17/2026 09:55 AM,07/01/2025 02:39 PM,,,SAHSHA,,0,LGYSAH-10246,next_step_metadata,,,,,,,,,,,,,,,,,"Workbasket: [https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/Case/500ep000004bbPiAAI/view]
+
+User Story: [https://jira.devops.va.gov/browse/LGYSAH-3330]
+
+When the AAO resolves the AAO Disbursement Approval FFR task with ""Yes,"" the Final Disbursement task does not generate for a PH Plan 4 grant.
+
+ 
+
+*this won't break the UAT scenarios, because the one that tests for the disbursement approval for PH Plan 4 ends with the disbursement approval task, but it will obviously break the true user experience*",,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,LGYSAH-12556,LGYSAH-12558,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,SAHSPRUAT,,,LGYSAH-12535,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Stevie Moody - Tue Jul 01 14:44:10 EDT 2025 - Confirmed that Final Disbursement task generated as expected after AAO Disbursement Approval FFR task was resolved.,,,,,,,,,,3.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hujpef:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4702818,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,539.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/01/2025 02:44 PM;stevie.moody@va.gov;Confirmed that Final Disbursement task generated as expected after AAO Disbursement Approval FFR task was resolved.;;;",,,,,,,,,,,,,
+"Defect: 3458 - ""Initial Final Accounting"" task did not generate after Final Disbursement task was resolved",LGYSAH-12591,4702452,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,1 Critical,Done,samuel.morrison@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,06/26/2025 01:59 PM,02/12/2026 12:08 PM,12/17/2026 09:55 AM,07/07/2025 03:32 PM,,,SAHSHA,,0,LGYSAH-10246,next_step_metadata,,,,,,,,,,,,,,,,,"Workbasket: [https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/Case/500ep000004bbPiAAI/view]
+
+User Story: [https://jira.devops.va.gov/browse/LGYSAH-3458]
+
+When the Agent resolves the Final Disbursement task, the Initial Final Accounting task does not generate.
+
+*This isn't going to block UAT because the scenario ends at Final Disbursement. However, it will obviously break the real-world workflow, because the user will not be able to progress into final accounting.*",,samuel.morrison@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,LGYSAH-12558,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/01/2025 03:50 PM;stevie.moody@va.gov;image-2025-07-01-14-50-08-643.png;https://jira.devops.va.gov/secure/attachment/1122654/image-2025-07-01-14-50-08-643.png","07/07/2025 03:32 PM;stevie.moody@va.gov;Initial Final Accounting Review task generated after final disbursement task was completed.png;https://jira.devops.va.gov/secure/attachment/1126008/Initial+Final+Accounting+Review+task+generated+after+final+disbursement+task+was+completed.png","07/01/2025 03:48 PM;stevie.moody@va.gov;Initial Final Accounting task was not created after Final Disbursement task was resolved-1.png;https://jira.devops.va.gov/secure/attachment/1122652/Initial+Final+Accounting+task+was+not+created+after+Final+Disbursement+task+was+resolved-1.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,SAHSPRUAT,,,LGYSAH-12535,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Mon Jul 07 15:32:45 EDT 2025 - It appears that updates made to the next step metadata for the final disbursement task fixed the issue in UAT:&nbsp; !Initial Final Accounting Review task generated after final disbursement task was completed.png!",,,,,,,,,,2.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hujpev:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4702452,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,539.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"07/01/2025 03:50 PM;stevie.moody@va.gov;The Initial Final Accounting task was not created after the Final Disbursement task was resolved even though the task outcome indicates a decision to proceed with Final Accounting: 
+!image-2025-07-01-14-50-08-643.png!;;;","07/07/2025 03:10 PM;samuel.morrison@va.gov;[~stevie.moody@va.gov] I am unable to replicate this issue in SAHSPRUAT. The linked workbasket does not have a related final disbursement task, nor can I find a ""SAHProjMgmtFinalDisbursement"" task that has been completed in the sandbox. Currently, the next step metadata and action templates appear to be set up to generate the ""SAHFinAcctInitialFinalAccountingReview"" task upon ""submit"" outcome to the ""SAHProjMgmtFinalDisbursement"" task. ;;;","07/07/2025 03:32 PM;stevie.moody@va.gov;It appears that updates made to the next step metadata for the final disbursement task fixed the issue in UAT: 
+!Initial Final Accounting Review task generated after final disbursement task was completed.png!;;;",,,,,,,,,,,
+Product Test: Final Field Review,LGYSAH-12560,4700289,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,stevie.moody@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,06/26/2025 10:42 AM,02/12/2026 12:09 PM,12/17/2026 09:55 AM,01/16/2026 04:47 PM,,,SAHSHA,,0,LGYSAH-10246,,,,,,,,,,,,,,,,,,"Tests: 
+|Test Case ID|Sub-Process|Test Scenario Description|Test Scenario Goal|Task/Action Names in Sequence|Story Numbers in Sequence|
+|PM004a|[Final Field Review|https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1703167645572/1485f399570b32690bbcbd5d22d3de13bfc3e5a6?wid=0-1731971566153]|AH Plan 3 - satisfaction letter sufficient, virtual FFR pre-approved, AAO approves FFR|Collect a sufficient Veteran Satisfaction Letter and successfully complete a virtual FFR.|Collect Veteran Satisfaction Letter
+Final Field Review Required Event Log*
+Generate Veteran Satisfaction Letter template*
+Virtual FFR validation*
+Submit Photographs for FFR
+Virtual FFR
+AAO FFR Approval
+Final Field Review Approved Event Log*
+Disbursement Approval
+Disbursement of Funds Approved Event Log*|3361
+3357*
+3405*
+3316*
+3322
+3382
+3229
+3259*
+3330
+3237*|
+|PM004b|[Final Field Review|https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1703167645572/1485f399570b32690bbcbd5d22d3de13bfc3e5a6?wid=0-1731971566153]|PH Plan 1 - no Veteran email, no satisfaction letter received due to non-response, AO denies virtual FFR request, AO approves FFR|After Veteran non-response to the request for a satisfaction letter, complete an in-person FFR, after requesting a virtual FFR, where the AO requests revision of the FFR.|Collect Veteran Satisfaction Letter
+Final Field Review Required Event Log*
+Virtual FFR validation*
+AO Virtual FFR Approval
+In-Person FFR
+AAO Contractual Obligation Review
+AO Contractual Obligation Review
+Agent FFR Revisions
+AAO FFR Approval
+Final Field Review Approved Event Log*
+Disbursement Approval
+Disbursement of Funds Approved Event Log*|3361
+3357*
+3316*
+3316
+3382
+3607
+3607
+3229
+3229
+3259*
+3330
+3237*|
+|PM004c|[Final Field Review|https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1703167645572/1485f399570b32690bbcbd5d22d3de13bfc3e5a6?wid=0-1731971566153]|PH Plan 3 - satisfaction letter insufficient, Agent selects in-person FFR, AAO indicates contractual obligations are not met, findings are resolved with no satisfaction letter, AO approves FFR|Collect an insufficient Veteran Satisfaction Letter and complete an in-person FFR where the AAO indicates contractual obligations have not been met. Work to resolve the findings with the builder and resubmit for FFR approval.|Collect Veteran Satisfaction Letter
+Final Field Review Required Event Log*
+Generate Veteran Satisfaction Letter template*
+In-Person FFR
+AAO Contractual Obligation Review
+Contractual Obligations Findings
+AAO Contractual Obligation Review
+AO Contractual Obligation Review
+Final Field Review Approved Event Log*|3361
+3357*
+3405*
+3382
+3607
+3461
+3607
+3607
+3259*|
+|PM004d|[Final Field Review|https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1703167645572/1485f399570b32690bbcbd5d22d3de13bfc3e5a6?wid=0-1731971566153]|IL - satisfaction letter sufficient, AO approves virtual FFR request, AAO requests FFR revision, AAO approves FFR|Collect a sufficient Veteran Satisfaction Letter and request to complete a virtual FFR, which is approved by the AO. Complete the virtual FFR and submit for approval, where the AAO requests revision of the FFR. Revise the FFR and resubmit for FFR approval.|Collect Veteran Satisfaction Letter
+Final Field Review Required Event Log*
+Generate Veteran Satisfaction Letter template*
+Virtual FFR validation*
+AO Virtual FFR Approval
+Submit Photographs for FFR
+Virtual FFR
+AAO FFR Approval
+Agent FFR Revisions
+AAO FFR Approval
+Final Field Review Approved Event Log*
+Disbursement Approval
+Disbursement of Funds Approved Event Log*|3361
+3357*
+3405*
+3316*
+3316
+3322
+3382
+3229
+3229
+3229
+3259*
+3330
+3237*|
+|PM004e|[Final Field Review|https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1703167645572/1485f399570b32690bbcbd5d22d3de13bfc3e5a6?wid=0-1731971566153]|PH Plan 3 - no Veteran email, no satisfaction letter received due to non-response, Agent selects in-person FFR, AO approves FFR|After Veteran non-response to the request for a satisfaction letter, complete an in-person FFR where the AO approves the FFR.|Collect Veteran Satisfaction Letter
+Final Field Review Required Event Log*
+Generate Veteran Satisfaction Letter template*
+In-Person FFR
+AAO Contractual Obligation Review
+AO Contractual Obligation Review
+Final Field Review Approved Event Log*|3361
+3357*
+3405*
+3382
+3607
+3607
+3259*|
+
+ 
+|Case #|Test ID|Grant Case|Grant Application|
+|[00360859|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/500ep000004apYAAAY/view]
+ |PM004a
+ |[SAH-GC-516349|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1bep000000ksGwAAI/view]
+ |[SAH-GA-215754|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1aep000000EnkEAAS/view]
+ |
+|[00360860|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/500ep000004apYBAAY/view]
+ |PM004b
+ |[SAH-GC-516350|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1bep000000ksGxAAI/view]
+ |[SAH-GA-215755|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1aep000000EnkFAAS/view]
+ |
+|[00360861|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/500ep000004apYCAAY/view]
+ |PM004c
+ |[SAH-GC-516351|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1bep000000ksGyAAI/view]
+ |[SAH-GA-215756|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1aep000000EnkGAAS/view]
+ |
+|[00360862|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/500ep000004apYDAAY/view]
+ |PM004d
+ |[SAH-GC-516352|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1bep000000ksGzAAI/view]
+ |[SAH-GA-215757|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1aep000000EnkHAAS/view]
+ |
+|[00360863|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/500ep000004apYEAAY/view]
+ |PM004e
+ |[SAH-GC-516353|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1bep000000ksH0AAI/view]
+ |[SAH-GA-215758|https://vba-vhb--sahspruat.sandbox.lightning.force.com/lightning/r/a1aep000000EnkIAAS/view]
+ |",,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-13767,LGYSAH-13292,LGYSAH-13329,LGYSAH-13330,LGYSAH-13331,LGYSAH-13332,LGYSAH-13333,LGYSAH-13765,LGYSAH-13766,,,,,,,,,,,,,,,,,LGYSAH-13774,LGYSAH-13777,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-13926,LGYSAH-13928,LGYSAH-13584,LGYSAH-13582,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-12535,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hujpsv:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":4700289,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,539.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Project Management Reports,LGYSAH-3988,3530086,Task,Done,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Done,Maria.OliverasDavila@va.gov,Maria.OliverasDavila@va.gov,Maria.OliverasDavila@va.gov,07/11/2024 09:40 AM,12/22/2025 02:44 PM,12/17/2026 09:55 AM,10/23/2024 04:00 PM,,,SAHSHA,,0,Portals&Tools,,,,,,,,,,,,,,,,,,,,Maria.OliverasDavila@va.gov,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4 - Low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpgrn3:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{""issueId"":3530086,""testStatuses"":[]}",,,,,,,,,,,,,,,,,,,,889.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"Grant Payment Process | Final Disbursement",LGYSAH-3458,3783379,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,laila.gulshan@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,09/05/2024 11:50 AM,11/16/2026 12:12 PM,12/17/2026 09:55 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As an SAH user, I want to process the final disbursement by requesting payment be issued by SSD and validating whether a reimbursement or PBR are required, so that I can complete the disbursements required and move on to final accounting.",,arianne.brown@va.gov,CAMRON.WALL@va.gov,jenna.honeywell@va.gov,solyana.tafesse@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,,,,,,,,,,LGYDSO-4521,LGYDSO-4524,LGYDSO-4560,LGYBIZ-225,,,,,LGYSAH-9784,LGYSAH-9655,LGYSAH-11557,LGYSAH-11841,,,,,,,,,,,,LGYSAH-2498,LGYSAH-2404,LGYSAH-2863,LGYSAH-1551,LGYSAH-7716,LGYSAH-8026,,,,,LGYSAH-9784,LGYSAH-14169,LGYSAH-14170,LGYSAH-14171,LGYSAH-9991,LGYSAH-14240,LGYSAH-14241,LGYSAH-9896,LGYSAH-14247,LGYSAH-12589,LGYSAH-11557,LGYSAH-15026,LGYSAH-15191,LGYSAH-15194,LGYSAH-15210,LGYSAH-11841,LGYSAH-15234,LGYSAH-15232,LGYSAH-16862,LGYSAH-16863,LGYSAH-16816,LGYSAH-16193,LGYSAH-15678,LGYSAH-16812,LGYSAH-16813,LGYSAH-16817,LGYSAH-15355,LGYSAH-3571,LGYSAH-3211,LGYSAH-8376,LGYSAH-15423,LGYSAH-3084,LGYSAH-9047,LGYSAH-18869,LGYSAH-18866,LGYSAH-5341,LGYSAH-9660,LGYSAH-9730,LGYSAH-9741,LGYSAH-9665,LGYSAH-9743,LGYSAH-9716,LGYSAH-9745,LGYSAH-9746,LGYSAH-9723,LGYSAH-9752,,,,,,,,,,,,,,,"*AC 1:* *Create ""Final Disbursement"" task*
+
+Given the need to request a payment be sent,
+
+When the system validates that the disbursement is not a project stage, (see LGYSAH-3504)
+
+Then
+ * Create a ""Final Disbursement"" task
+ * Assign the task to Agent
+ ** send in-app notification to assignee
+ * Set the due date to 3 business days
+
+*AC 1.2: Submit payment request to SSD for holdback and validate if a reimbursement or PBR are needed*
+
+Given a ""Final Disbursement"" task is created and assigned,
+
+When a user views the task,
+
+Then
+ * Display the following text: Access SAHSHA Funds Disbursement
+ ** Display “SAHSHA Funds Disbursement” as a hyperlink to: https://va.lightning.force.com/lightning/n/CH21_SAHSHA
+ *** The hyperlink will open in a new browser tab
+ ** Display a line break between the text and any following text/fields/components.
+ * Display text ""Review disbursement schedule and payment details and submit the payment request to SSD."" 
+ * Display disbursement schedule stage that triggered the ""Final Disbursement"" task and include the following data attributes
+ ** Stage Number
+ ** Stage Description
+ ** Stage Amount
+ ** IF Veteran Funds != 0 then display Veteran's Funds
+ ** IF Loan Funds != 0 then display Loan Funds
+ ** Grant Funds Needed
+ ** Draw Amount
+ ** Payee
+ * Display text ""Generate Grant Payment Authorization Memo""
+ ** display button ""Generate Memo""
+ *** on click,
+ **** generate ""Grant Payment Authorization Memo (EFT)"" with the following fields (see LGYSAH-3623)
+ ***** Requested Date of Payment
+ ****** Date Document Generated
+ ***** Veteran Name
+ ****** Contact Name
+ ***** Veteran Grant #
+ ****** Grant Number
+ ***** Veteran SSN
+ ****** Contact SSN
+ ***** Payee Name, Bank Name, Routing #, Account #, and Account Type
+ ****** IF Payee = Builder
+ ******* THEN
+ ******** Builder Name
+ ******** Builder Bank
+ ******** Builder Routing #
+ ******** Builder Account #
+ ******** Builder Account Type
+ ***** Authorized Payable Amount
+ ****** Grant Funds
+ ***** SAH Agent
+ ****** User Name who generated document
+ ***** Payment Type
+ ****** EFT
+ ***** Notes
+ ****** _blank_
+ ***** Approved By
+ ****** _digitally signed by Agent_
+ ***** Title: 
+ ****** Title of Agent Assigned
+ *** allow user to edit the generated document
+ *** save the document to the case
+ * Display required date field ""Date Payment Request Submitted""
+ * {color:#de350b}IF OCONUS = false{color}, Display required date field ""Date Payment Issued by SSD""
+ * IF {color:#de350b}OCONUS = false AND {color}Payee = Builder AND ""Date Payment Issued by SSD"" != null,
+ ** THEN send a notification to the Builder via the Builder Portal and email,
+ *** ""Payment for case <case number> stage <schedule #> has been confirmed. Please submit the associated lien release.""
+ *** Display text ""Upload Builder Lien Release, if required""
+ **** {color:#172b4d}display optional file upload function{color}
+ ***** {color:#172b4d}Document Category: Escrow Data{color}
+ ***** {color:#172b4d}Document Type: Lien Releases{color}
+ *** IF 5 business days passed after date builder is notified AND there is no ""Lien Releases"" uploaded since task creation date
+ **** THEN send an in-app notification to the Agent:
+ ***** ""The Builder has not uploaded the lien release for <Grant Number>. Please call the Builder to follow up on the lien release request. <link to task>""
+ * IF (""Date Payment Issued by SSD"" != null AND Document Type ""Lien Releases"" uploaded since task creation date) {color:#de350b}OR (OCONUS = true AND ""Date Payment Request Submitted"" != null){color},
+ ** THEN validate if a PBR and/or Reimbursement disbursement exists
+ *** IF a Reimbursement AND PBR disbursement exist
+ **** THEN create a ""Reimbursement and PBR Payments"" task (see LGYSAH-3609)
+ *** IF a Reimbursement exists and a PBR does not exist
+ **** THEN create a ""Reimbursement Payment"" task (see LGYSAH-3163)
+ *** IF a PBR exists and a Reimbursement does not exist
+ **** THEN create a ""PBR Payment"" task (see LGYSAH-3181)
+ *** IF no PBR exists AND no Reimbursement exists
+ **** THEN validate that all grant funds were disbursed
+ ***** IF disbursed grant amount (total Draw Amount from disbursement schedule) = total grant amount,
+ ****** {color:#de350b}Display message: ""Submitting will initiate the Final Accounting process.""{color}
+ ******* On submit, 
+ ******** {color:#de350b}IF OCONUS = false{color}, Set Disbursement Date = Date Payment Issued by SSD for the disbursement stage
+ ******** {color:#de350b}IF OCONUS = true, Set Disbursement Date = Date Payment Request Submitted for the disbursement stage{color}
+ ******** trigger ""Initial Final Accounting Review"" task
+ ******** resolve ""Final Disbursement"" task
+ ***** IF disbursed grant amount (total Draw Amount from disbursement schedule) < total grant amount, display required field ""Is a refund required?""
+ ****** Options
+ ******* Yes
+ ******** {color:#de350b}On select, display message: ""Submitting will initiate the refund process."" {color} 
+ ******** On click
+ ********* {color:#de350b}IF OCONUS = false{color}, Set Disbursement Date = Date Payment Issued by SSD for the disbursement stage
+ ********* {color:#de350b}IF OCONUS = true, Set Disbursement Date = Date Payment Request Submitted for the disbursement stage{color}
+ ********* trigger ""Request Refund"" task (LGYSAH-3158)
+ ********* resolve ""Final Disbursement"" task
+ ******* No
+ ******** on select, display text ""Please address the funds discrepancy. When discrepancy is addressed, proceed to final accounting.""
+ ********* display required paragraph text field ""Explanation of Discrepancy"" 
+ ********** on field completion,
+ *********** Enable ""Submit"" button
+ *********** {color:#de350b}Display message: ""Submitting will initiate the Final Accounting process.""{color}
+ ************ On submit,
+ ************* {color:#de350b}IF OCONUS = false,{color} Set Disbursement Date = Date Payment Issued by SSD for the disbursement stage
+ ************* {color:#de350b}IF OCONUS = true, Set Disbursement Date = Date Payment Request Submitted for the disbursement stage{color}
+ ************* trigger ""Initial Final Accounting Review"" task
+ ************* resolve ""Final Disbursement"" task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Stevie Moody - Mon Feb 03 13:45:29 EST 2025 - Per previously discussed OCONUS changes, updated the story to exclude requiring the lien release and date payment issued by SSD when OCONUS = true. cc:&nbsp;[~cassidy.brown@va.gov]&nbsp;[~srikanth.vemula@va.gov]&nbsp;[~sarah.mason-stprix@va.gov]&nbsp;[~eric.petanovich@va.gov]&nbsp;[~ciaran.slattery@va.gov]&nbsp;[~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,59.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlmv:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/21/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3783379,""testStatuses"":[]}",,,,,,,,,,,,,,Derrick.Demers@va.gov,,,,,,833.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"12/24/2024 02:47 PM;srikanth.vemula@va.gov;[~stevie.moody@va.gov] Can we have the Agent edit the fields that are the source for the Grant Payment Auth memo document on the Omniscript instead of them being able to edit the pdf once it has been generated ? We will look into the feasibility if SDocs allows for capability to edit pdf once generated but as an alternative can they be asked to edit the fields before the doc is generated rather than after ? [~Nish.Suchdev@va.gov] FYI;;;","12/24/2024 03:29 PM;stevie.moody@va.gov;[~srikanth.vemula@va.gov] Can you please confirm this functionality with Dawn? I remember her saying that SDocs allows for editing a document after it has been generated. It would be best not to rewrite this story if it's not necessary. 
+
+cc: [~Nish.Suchdev@va.gov] ;;;","12/26/2024 10:24 AM;srikanth.vemula@va.gov;[~stevie.moody@va.gov] Yes SDocs provides the functionality to edit but we have to ensure that only the last version after the edits is what is uploaded to S3, also if we allow the Agents to directly edit the PDF there would be a mismatch between what is on the PDF vs the source fields. Agents might also have to go to the SDocs record to edit the PDF, we have to look into how Omniscript can be integrated to edit SDocs generated PDFs.;;;","01/07/2025 12:27 PM;solyana.tafesse@va.gov;[~stevie.moody@va.gov] Same design pattern as LGYSAH 3463 located below. Please review/ validate mockups [https://app.mural.co/t/departmentofveteransaffairs9999/m/departmentofveteransaffairs9999/1713471788613/7c086519da1a083bc7f4817b71d1621cc67a08eb?wid=0-1726175444177]
+
+cc:[~asterisk.loftis@va.gov] ;;;","01/13/2025 10:34 AM;stevie.moody@va.gov;[~solyana.tafesse@va.gov] The basics look accurate for this story. Something that isn't shown in any of the screens is the final validation for whether there's a refund needed. That isn't applicable to 3463, but it is applicable to 3609, 3458, 3163, and 3181.
+
+cc: [~asterisk.loftis@va.gov] ;;;","01/21/2025 02:19 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration ;;;","01/23/2025 11:12 AM;stevie.moody@va.gov;Changed logic from AC 1.2 that stated ""IF Payee = Builder AND Schedule # != 1 AND ""Date Payment Issued by SSD"" != 0"" to ""IF Payee = Builder AND ""Date Payment Issued by SSD"" != 0""
+ * Confirmed with the business that the Lien Release is required for every disbursement stage where a builder is the payee.
+
+cc: [~cassidy.brown@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~Nish.Suchdev@va.gov] [~srikanth.vemula@va.gov] ;;;","01/27/2025 12:44 PM;arianne.brown@va.gov;[~cassidy.brown@va.gov]  Edited AC 1 from ""assign task to Case Owner"" to ""assign task to Agent"";;;","01/29/2025 02:43 PM;CAMRON.WALL@va.gov;[~jennifer.spencer1@va.gov] FYI
+
+Changed logic from AC 1.2 that stated ""IF Payee = Builder AND Schedule # != 1 AND ""Date Payment Issued by SSD"" != 0"" to ""IF Payee = Builder AND ""Date Payment Issued by SSD"" != 0""
+ * Confirmed with the business that the Lien Release is required for every disbursement stage where a builder is the payee.;;;","02/03/2025 01:45 PM;stevie.moody@va.gov;Per previously discussed OCONUS changes, updated the story to exclude requiring the lien release and date payment issued by SSD when OCONUS = true.
+
+cc: [~cassidy.brown@va.gov] [~srikanth.vemula@va.gov] [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov] [~ciaran.slattery@va.gov] [~jennifer.spencer1@va.gov] ;;;",,,,
+"Final Field Review | Schedule and Complete Final Field Review",LGYSAH-3382,3753743,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,jasman.sidhu@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,08/23/2024 05:05 PM,03/02/2026 11:32 AM,12/17/2026 09:55 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As an SAH user, I want to complete a final field review, so that I can obtain approval for the final funds disbursement.",,jasman.sidhu@va.gov,jenna.honeywell@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,,,,,,,,,LGYSAH-9817,LGYSAH-9824,LGYSAH-9812,LGYSAH-9863,LGYSAH-9880,LGYSAH-9884,LGYSAH-9888,LGYSAH-13331,LGYSAH-13333,LGYSAH-11947,,,,LGYSAH-3316,LGYSAH-3607,LGYSAH-1872,LGYSAH-2706,LGYSAH-2187,LGYSAH-2549,LGYSAH-7865,LGYSAH-7914,,,,,LGYSAH-16089,LGYSAH-16092,LGYSAH-14899,LGYSAH-9817,LGYSAH-9824,LGYSAH-9812,LGYSAH-9880,LGYSAH-9863,LGYSAH-9884,LGYSAH-9888,LGYSAH-10278,LGYSAH-15206,LGYSAH-15209,LGYSAH-15218,LGYSAH-15279,LGYSAH-16150,LGYSAH-16161,LGYSAH-11947,LGYSAH-18112,,,,,,,,,,,,,,LGYSAH-15314,LGYSAH-15320,,LGYSAH-5289,LGYSAH-9759,LGYSAH-9760,LGYSAH-9761,,,,,,,,,,,,,,,,,,,,,,"*AC 1.1: Create ""In-Person FFR"" task*
+
+Given the need to complete a final field review for a grant,
+
+When
+ * ""Do you wish to perform a virtual Final Field Review?"" = ""No"" (see LGYSAH-3361)
+
+OR
+ * ""AO Virtual FFR Approval"" task is resolved with ""Do you want to manually override to approve a virtual FFR?"" = No (see AC 2.2 in LGYSAH-3316)
+
+Then 
+ * Create an ""In-Person FFR"" task
+ * Assign the task to the Agent
+ ** Send in-app notification to Agent
+ * {color:#172b4d}Set a due date for the task for 10 business days from the approval date of final inspection{color}
+
+*AC 1.2:* *Complete In-Person FFR*
+
+Given a ""In-Person FFR"" task is created and assigned,
+
+When a user views the ""In-Person FFR"" task,
+
+Then
+ * Display text ""Schedule Final Field Review""
+ ** Below text display button to create event
+ ** IF event ""Start Date"" > Task Due Date, display required paragraph text field ""Reason for FFR Delay""
+ * Display text ""Upload Final Field Review documentation""
+ ** display link to [""VA Form 26-1858d"" template|https://dvagov.sharepoint.com/:b:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/4%20-%20Project%20Management/1858d%20-%20Final%20Plan%204%20Field%20Review.pdf?csf=1&web=1&e=piUkfx]
+ ** display file upload function
+ * When at least 1 document uploaded where Document Type=Final Field Review AND at least 1 document uploaded where Document Type=Final Field Review Photos,
+ ** IF ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = Yes OR ""Reason for no Veteran Satisfaction Letter"" = ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361)
+ *** Display message: {color:#de350b}""Submitting will create an FFR review task for the AAO.""{color}
+ *** On submit, 
+ **** Trigger ""AAO FFR Approval"" task (LGYSAH-3229)
+ **** Resolve ""In-Person FFR"" task
+ ** IF ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""No"" OR ""Reason for no Veteran Satisfaction Letter"" != ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361)
+ *** Display text ""Review documentation to determine if contractual obligations have been met.""
+ *** Display required field labeled ""Have contractual obligations been met?""
+ **** Options
+ ***** Yes
+ ***** No
+ ****** Upon selection, display required paragraph text field labeled ""Contractual Obligation Review Findings""
+ ******* {color:#de350b}Display text entered in Task Outcomes component{color}
+ *** Display message; {color:#de350b}""Submitting will create a contractual obligation review task for the AAO.""{color} 
+ *** IF required fields completed,
+ **** On submit,
+ ***** Trigger ""AAO Contractual Obligation Review"" (LGYSAH-3607)
+ ***** Resolve ""In-Person FFR"" task
+ * Display ""Submit"" button 
+ ** Enable once all required components are complete
+
+*AC 2.1: Create ""Virtual FFR"" task*
+
+Given the need to complete a final field review for a grant,
+
+When 
+ * system validation returns ""Virtual FFR"" (see AC 1 in LGYSAH-3316)
+
+OR
+ * ""AO Virtual FFR Approval"" task (LGYSAH-3316) is resolved with:
+ ** Document submitted with:
+ *** Document Category: Waivers Data
+ *** Document Type: {color:#172b4d}In-Person FFR Waiver{color}
+ ** OR ""Was there a flag for safety concerns?"" = Yes
+ ** OR ""Do you want to manually override to approve a virtual FFR?"" = Yes
+
+Then 
+ * Create a ""Virtual FFR"" task
+ * Assign the task to the Agent assigned to the case
+ ** Send in-app notification to Agent
+ * {color:#172b4d}Set a due date for the task for 10 business days from the approval date of final inspection{color}
+
+*{color:#172b4d}AC 2.2: Complete Virtual FFR{color}*
+
+{color:#172b4d}Given a ""Virtual FFR"" task has been created and assigned,{color}
+
+{color:#172b4d}When a user views the task,{color}
+
+{color:#172b4d}Then {color}
+ * Display required field labeled ""Is there sufficient documentation to complete the final field review?""
+ ** Options
+ *** Yes
+ **** On select, display text ""Complete Final Field Review and upload Final Field Review documentation""
+ ***** display link to [""VA Form 26-1858d"" template|https://dvagov.sharepoint.com/:b:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/4%20-%20Project%20Management/1858d%20-%20Final%20Plan%204%20Field%20Review.pdf?csf=1&web=1&e=piUkfx]
+ ***** display file upload function
+ *** No
+ **** on select, display required paragraph text field labeled ""Reason for Insufficiency""
+ **** IF ""Reason for Insufficiency"" != null, display a button labeled ""Request from Builder""
+ ***** on click, 
+ ****** send notification to builder in builder portal stating ""Insufficient documentation was received to conduct a final field review for <case #>. Please provide additional documentation requested by the Agent: <Reason for Insufficiency>.""
+ ****** {color:#172b4d}send email notification to the builder stating ""Insufficient documentation was received to conduct a final field review for <case #>. Please provide additional documentation requested by the Agent: <Reason for Insufficiency>""{color}
+ ******* {color:#172b4d}IF 3 days have passed since the request to the builder to provide documentation AND no response received from Builder OR 0 files uploaded to task, then send a notification to the Agent stating ""No response received from the Builder for the request for documentation. Please call the Builder to request documentation to complete the Final Field Review. <link to task>""{color}
+ ***** {color:#172b4d}display text ""Upload additional documentation"" {color}
+ ****** {color:#172b4d}display file upload function{color}
+ ***** {color:#172b4d}When builder responds to request for additional documentation, notify the Agent stating ""Additional documentation received for <Grant Number>. Please review and determine if sufficient documentation has been received to complete the Final Field Review. <link to task>""{color}
+ ***** IF 10 days have passed since the request to the builder to provide documentation AND no response received from Builder AND 0 files uploaded by the Agent, then send a notification to the Coordinator stating, ""Delay in Final Field Review processing. Requesting review of Final Field Review task. <link to task>""
+ ***** display required checkbox field labeled ""Sufficient Information Provided to Complete FFR"" 
+ ****** On select, display text ""Complete Final Field Review and upload Final Field Review documentation""
+ ******* display link to [""VA Form 26-1858d"" template|https://dvagov.sharepoint.com/:b:/r/sites/OITEPMOHomeTeam/Shared%20Documents/LGY%20Modernization/LGY_Modernization_Phase2/Business%20Area%20-%20SAHSHA/Future%20State%20Artifacts%20-%20SAHSHA/Document%20Templates/4%20-%20Project%20Management/1858d%20-%20Final%20Plan%204%20Field%20Review.pdf?csf=1&web=1&e=piUkfx]
+ ******* display file upload function
+ * When at least 1 document uploaded where Document Type=Final Field Review AND at least 1 document uploaded where Document Type=Final Field Review Photos,
+ ** IF ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""Yes"" OR ""Reason for no Veteran Satisfaction Letter"" = ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361)
+ *** Display message: {color:#de350b}""Submitting will create an FFR review task for the AAO.""{color}
+ *** On submit, 
+ **** Trigger ""AAO FFR Approval"" task (LGYSAH-3229)
+ **** Resolve ""Virtual FFR"" task
+ ** IF ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""No"" OR ""Reason for no Veteran Satisfaction Letter"" != ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361)
+ *** Display text ""Review documentation to determine if contractual obligations have been met.""
+ *** Display required field labeled ""Have contractual obligations been met?""
+ **** Options
+ ***** Yes
+ ***** No
+ ****** Upon selection, display required paragraph text field labeled ""Contractual Obligation Review Findings""
+ ******* {color:#de350b}Display text entered in Task Outcomes component{color}
+ *** Display message: ""{color:#de350b}Submitting will create a contractual obligation review task for the AAO.""{color}
+ *** IF required fields completed,
+ **** On submit, 
+ ***** Trigger ""AAO Contractual Obligation Review"" (LGYSAH-3607)
+ ***** Resolve ""Virtual FFR"" task 
+ * Display ""Submit"" button 
+ ** Enable once all required components are complete ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jasman Sidhu - Tue Jun 10 17:27:25 EDT 2025 - Working with Naphtali since 05/23/2025 to understand how to test AC 2.2 for the scenario of ""IF 10 days have passed since the request to the builder to provide documentation AND no response received from Builder AND 0 files uploaded by the Agent""",,,,,,,,,,37.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlk7:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/09/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3753743,""testStatuses"":[]}",,,,,,,,,,,,,,vanel.kako@va.gov,,,,,,846.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/03/2025 05:45 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration ;;;","04/26/2025 11:50 AM;jasman.sidhu@va.gov;Defect 9818 is a duplicate created by mistake and I set the status to cancelled;;;","04/26/2025 11:58 AM;jasman.sidhu@va.gov;+*For Test 5289 & Test 9759*+
+Defect 9812 - AC 1.1 No app notification shown to the Test Agent (Southeast) for the ""In-Person FFR"" task assigned to them
+Defect 9817 - AC 1.2 I did NOT see the options for ""Final Field Review"" and ""Final Field Review Photos"" in the ""Document Type"" dropdown
+
+Defect 9824 - AC 1.2 I did NOT see a ""Create Event"" button under the ""Schedule Final Field Review"" text;;;","06/10/2025 05:27 PM;jasman.sidhu@va.gov;Working with Naphtali since 05/23/2025 to understand how to test AC 2.2 for the scenario of ""IF 10 days have passed since the request to the builder to provide documentation AND no response received from Builder AND 0 files uploaded by the Agent"";;;",,,,,,,,,,
+"Builder Portal - Project Management | Submit Documents for Virtual Final Field Review",LGYSAH-3322,3574367,Story,Ready To Release,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,Resolved,james.bryant21@va.gov,madhuri.singh1@va.gov,madhuri.singh1@va.gov,07/23/2024 09:21 PM,10/28/2026 01:31 PM,12/17/2026 09:55 AM,09/01/2026 04:34 PM,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,builder_portal,builderprocess_stories,estimate_done,inapp_notifications,LGYBIZ-191,LGYSAH-3125,oit_dod,oit_dor,po_dod,po_dor,po_ready,Portals&Tools,solutioning_needed,testscenarios_done,VHB_PHASE_1,"As a builder, I want to be able to upload documentation to allow the Agent to complete a virtual FFR.",,gerald.alfrey@va.gov,jenna.honeywell@va.gov,Jota.Yamaguchi@va.gov,madhuri.singh1@va.gov,,,,,,,,,,,,,,,,,,,,LGYSAH-11987,LGYSAH-9738,LGYSAH-9764,LGYSAH-9754,LGYSAH-10815,LGYSAH-13331,LGYSAH-16827,,,,,,,LGYSAH-3316,,LGYSAH-2018,LGYSAH-2971,LGYSAH-2739,LGYSAH-2273,,,,,,,LGYSAH-11987,LGYSAH-9738,LGYSAH-9764,LGYSAH-9754,LGYSAH-10853,LGYSAH-10815,LGYSAH-16123,LGYSAH-16124,LGYSAH-15626,LGYSAH-15263,LGYSAH-17891,,,,,,,,,,,,,,,,,,,,,,LGYSAH-15245,LGYSAH-15248,,LGYSAH-6051,,,,,,,,,,,"06/24/2025 08:38 AM;gerald.alfrey@va.gov;image-2025-06-24-08-38-29-074.png;https://jira.devops.va.gov/secure/attachment/1115798/image-2025-06-24-08-38-29-074.png",,,,,,,,,,,,,,"*AC 1: Builder will be assigned the Submit Photographs for FFR workbucket task*
+
+GIVEN the need to submit photos when a FFR done virtually,
+
+WHEN 
+ * System validation returns ""Virtual FFR"" (see AC 1 in LGYSAH-3316)
+ * OR an AO resolves the ""AO Virtual FFR Approval"" task by approving a virtual FFR per LGYSAH-3316 AC 2.2
+
+THEN
+ * Create “Submit Photographs for FFR” workbucket task
+ * The builder will be assigned to the task
+ ** Send in-app notification of assignment 
+ ** Set Due Date to 5 business days from task creation 
+
+ 
+
+*AC 2: Builder provides virtual FFR documentation*
+
+GIVEN I am a builder assigned to a case, 
+
+WHEN I access the ""Submit Photographs for FFR"" task, 
+
+THEN display
+ * Text: ""The final field review will be completed virtually by the assigned SAH Agent. Photographs must be submitted to demonstrate construction has been completed in accordance with the contract.""
+ * {color:#172b4d}Fields pulled from most recent inspection request (see LGYSAH-3307):{color}
+ ** {color:#172b4d}Stage Number = Final Field Review{color}
+ ** Description of Stage = ""Review of the property by the SAH Agent once the project has been completed to verify that the project has been completed per the signed contract.""
+ ** Inspection Type = Final Field Review 
+ ** Inspector = SAH Agent Name
+ * Upload Files button 
+ ** Allow for multiple uploads
+ ** On upload, set: 
+ *** Category = Final Accounting Data
+ *** Type = Final Field Review Photos
+ * Submit button 
+ ** When at least one document is uploaded,  
+ *** Display message: ""Submitting will send uploaded photos to the assigned Agent for review."" 
+ *** Enable button 
+ ** On click,  
+ *** Resolve ""Submit Photographs for FFR"" task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3048,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jota Yamaguchi - Mon Aug 18 14:08:49 EDT 2025 - updating AC per&nbsp;LGYSAH-14627 cc&nbsp;[~jennifer.spencer1@va.gov]&nbsp;",,,,,,,,,,23.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpk947:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/04/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3574367,""testStatuses"":[]}",,,,,,,,,,,,,,Cj.Heiligmann@va.gov,,,,,,877.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"11/19/2024 11:14 AM;jenna.honeywell@va.gov;Edited to make task assignment/triggers/mechanics clearer
+
+Removed notification asking builder for revised FFR documents since it already lives on triggering task LGYM-27922
+
+Removed notification asking builder for information to upload more documents to address contractual deficiencies - Agent is prompted to call the builder to discuss per LGYM-27945 which serves as notification.  If documents are needed, the builder can upload ad-hoc per LGYM-28486 or send to the Agent to upload per LGYM-27945. 
+
+ 
+
+ ;;;","12/30/2024 01:59 PM;jenna.honeywell@va.gov;Edits made: 
+
+Changed field values for ""Description of Stage"" and ""Inspection Type"" because fields were copied and pasted from stories involving the disbursement schedule. FFR is slightly different so fields were changed to reflect as such. ;;;","06/24/2025 08:38 AM;gerald.alfrey@va.gov;Final Field Review is not related to an inspection or disbursement record, there will not be any inspection or disbursement information to display as outlined in the AC above. Process can be kicked off when task and active task types are set properly
+
+!image-2025-06-24-08-38-29-074.png|width=715,height=250!;;;","08/18/2025 02:08 PM;Jota.Yamaguchi@va.gov;updating AC per LGYSAH-14627
+
+cc [~jennifer.spencer1@va.gov] ;;;",,,,,,,,,,
+"Final Field Review | Virtual FFR validation and approval",LGYSAH-3316,3408527,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Andrew.Knowles@va.gov,CAMRON.WALL@va.gov,CAMRON.WALL@va.gov,06/28/2024 10:48 AM,11/07/2025 06:14 PM,12/17/2026 09:55 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solution_ready,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As an AAO, I want to review virtual FFR requests that are not pre-approved, so that I can ensure the appropriate FFR format is being followed.",,CAMRON.WALL@va.gov,ciaran.slattery@va.gov,jenna.honeywell@va.gov,,,,,,,,,,,,,,,,,LGYSAH-9690,LGYSAH-9705,,,LGYSAH-9705,LGYSAH-13766,LGYSAH-10572,LGYSAH-14706,LGYSAH-13331,LGYSAH-13330,LGYSAH-9831,,,,LGYSAH-3322,LGYSAH-3382,LGYSAH-10815,,,LGYSAH-2781,LGYSAH-3907,LGYSAH-1714,LGYSAH-2009,,,,,,,LGYSAH-15081,LGYSAH-15161,LGYSAH-16153,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-15309,,,LGYSAH-5291,LGYSAH-8738,LGYSAH-8729,LGYSAH-8725,LGYSAH-8731,,,,,,,,,,,,,,,,,,,,,"*AC 1: Validate if Virtual FFR may be completed without approval*
+
+Given the need to validate if a virtual FFR may be completed without approval,
+
+When ""Do you wish to perform a virtual Final Field Review?"" = Yes, (see LGYSAH-3361)
+
+Then
+ * IF ""Progress Inspector"" != null AND ""What format is approved for inspections?"" = ""Virtual"" (see LGYSAH-3161) AND ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""Yes"" (LGYSAH-3361)
+ ** {color:#de350b}trigger ""Submit Photographs for Virtual FFR"" task for builder (LGYSAH-3322){color}
+ ** trigger ""Virtual FFR"" task (LGYSAH-3382)
+ * IF ""Progress Inspector"" != null AND ""What format is approved for inspections?"" = ""Virtual"" AND ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""No""
+ ** trigger ""AO Virtual FFR Approval""
+ * IF ""Progress Inspector"" != null AND ""What format is approved for inspections?"" = ""Virtual"" AND ""Reason for no Veteran Satisfaction Letter"" != null
+ ** trigger ""AO Virtual FFR Approval""
+ * IF ""Progress Inspector"" != null AND ""What format is approved for inspections?"" = ""In-Person""
+ ** trigger ""AO Virtual FFR Approval""
+ * IF ""Progress Inspector"" = null
+ ** trigger ""AO Virtual FFR Approval""
+
+*AC 2.1: Create ""AO Virtual FFR Approval"" task*
+
+Given the need to obtain AO approval for performing a virtual FFR when it is not pre-approved,
+
+When system validation returns a result of ""AO Virtual FFR Approval"",
+
+Then
+ * Create ""AO Virtual FFR Approval"" task
+ * Assign the task to the AO for the Agent assigned to the case
+ ** send in-app notification to the AO
+ * set a due date of 3 business days from the date the task is created
+
+*AC 2.2: AO to approve or deny virtual FFR*
+
+Given an ""AO Virtual FFR Approval"" task is created and assigned,
+
+When a user views the task,
+
+Then display
+ * Text instructions reading: 
+ ** Confirm whether the FFR can be completed virtually
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+ ** {color:#172b4d}IF {color}""Builder Complaint"" exists, display text ""Complaints can be viewed in the Complaints tab""
+
+ * IF documents exist with: 
+ ** 
+ *** Document Category: Waivers Data
+ *** Document Type: {color:#172b4d}In-Person FFR Waiver{color}
+ ** {color:#172b4d}THEN display text: ""An in-person waiver has been submitted. Review the document before submitting.""{color}
+ ** {color:#de350b}THEN display message: ""Submitting will allow the Agent to proceed with a virtual FFR.""{color}
+ ** On submit, 
+ *** Trigger ""Virtual FFR"" task (LGYSAH-3382)
+ *** {color:#de350b}Trigger ""Submit Photographs for FFR"" task for builder (LGYSAH-3322){color}
+ *** Resolve ""AO Virtual FFR Approval"" task
+ * IF documents do NOT exist with:
+ ** 
+ *** Document Category: Waivers Data
+ *** Document Type: {color:#172b4d}In-Person FFR Waiver{color}
+ ** THEN display required field ""Was there a flag for safety concerns?""
+ *** Options
+ **** Yes
+ ***** On select, display display message: {color:#de350b}""Submitting will allow the Agent to proceed with a virtual FFR.""{color}
+ ***** On submit,  
+ ****** Trigger ""Virtual FFR"" task (LGYSAH-3382)
+ ****** {color:#de350b}Trigger ""Submit Photographs for FFR"" task for builder (LGYSAH-3322){color}
+ ****** Resolve ""AO Virtual FFR Approval"" task
+ **** No
+ ***** On select, display required field ""Do you want to manually override to approve a virtual FFR?""
+ ****** Yes
+ ******* On select, 
+ ******** Display message: {color:#de350b}""Submitting will allow the Agent to proceed with a virtual FFR.""{color}
+ ******** Display required paragraph text field ""Justification for Override""
+ ******** On submit, 
+ ******** Trigger ""Virtual FFR"" task (LGYSAH-3382)
+ ******** {color:#de350b}Trigger ""Submit Photographs for FFR"" task for builder (LGYSAH-3322){color}
+ ******** Resolve ""AO Virtual FFR Approval"" task
+ ****** No
+ ******* On select,
+ ******** Display message: {color:#de350b}""Submitting will require the Agent to complete an in-person FFR.""{color}
+ ******** On submit, 
+ ********* Trigger ""In-Person FFR"" task (LGYSAH-3382)
+ ********* Resolve ""AO Virtual FFR Approval"" task 
+ * {color:#172b4d}""Submit"" button {color}
+ ** {color:#172b4d}Enable when all required components are complete {color}",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Ciaran Slattery - Wed Apr 09 10:36:38 EDT 2025 - Moving back to Code Review - this story is dependent on LGYSAH-3322 and LGYSAH-3382 to test [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov]&nbsp;",,,,,,,,,,26.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjlkf:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/10/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3408527,""testStatuses"":[]}",,,,,,,,,,,,,,roberto.marquez1@va.gov,,,,,,902.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"01/03/2025 03:59 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed changes to approval/concurrence story mechanics
+ ** Removed reference to showing waiver as flexcard
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration 
+ * Added triggering of FFR builder photograph submission task when virtual FFR is approved;;;","02/24/2025 12:12 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2.2
+
+Button labels/message 
+ # Explicitly added triggering of FFR builder photograph submission task when virtual FFR is approved in AC 1 and several locations in AC 2.2 depending on the responses on the task
+ # Button label changed to standard ""Submit"" (AC 2.2)
+ ## Corresponding resolution messages added when: 
+ ### In-Person FFR Waiver exists 
+ ### In-Person FFR Waiver does not exist AND safety concerns flag = yes
+ ### In-Person FFR Waiver does not exist AND safety concerns flag = no AND manual override = yes
+ ### In-Person FFR Waiver does not exist AND safety concerns flag = no AND manual override = no;;;","04/09/2025 10:36 AM;ciaran.slattery@va.gov;Moving back to Code Review - this story is dependent on LGYSAH-3322 and LGYSAH-3382 to test [~sarah.mason-stprix@va.gov] [~eric.petanovich@va.gov] ;;;",,,,,,,,,,,
+"Plan 4 / 5 Final Field Review | Schedule and Complete Final Field Review",LGYSAH-3272,3816118,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,vanel.kako@va.gov,stevie.moody@va.gov,CAMRON.WALL@va.gov,09/17/2024 02:48 PM,02/19/2026 03:39 PM,12/17/2026 09:55 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,requirements_change,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,"As an SAH user, I want to complete a final field review for Plan Type 4 and 5, so that I can receive Final Approval.",,CAMRON.WALL@va.gov,eric.petanovich@va.gov,jasman.sidhu@va.gov,jenna.honeywell@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,,,,,,,,,,LGYDSO-4548,,,,LGYSAH-5066,LGYSAH-10946,,,LGYSAH-10946,LGYSAH-9959,LGYSAH-11766,LGYSAH-11935,,,,,,,,,,,,LGYSAH-3798,LGYSAH-4116,LGYSAH-2521,LGYSAH-1818,LGYSAH-7234,LGYSAH-7179,LGYSAH-14506,LGYSAH-14507,LGYSAH-14509,LGYSAH-14510,LGYSAH-9959,LGYSAH-16964,LGYSAH-11766,LGYSAH-15773,LGYSAH-11935,LGYSAH-17035,LGYSAH-17980,,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-9076,,,LGYSAH-6422,LGYSAH-6420,LGYSAH-6421,LGYSAH-6423,LGYSAH-6424,LGYSAH-9802,,,,,,,,,,,,,,,,,,,,"*AC 1.1: Create ""Plan 4/5 FFR"" task*
+
+Given the need to complete a final field review for a grant,
+
+When
+ * ( ( Grant Type = PH AND Plan Type = 4 ) 
+
+OR
+ * ( Grant Type = AH AND Plan Type = 5 ) )
+
+AND
+ * All prerequisite tasks have been completed (whatever is applicable to case)
+ ** VMLI
+ ** Proof of Ownership
+ ** Cost Analysis Performed
+ ** Disbursement Schedule
+ ** Grant Plan Calculation
+ ** Additional Funds, if triggered
+ ** MPR Waiver, if Grant Type = PH
+
+Then 
+ * Create a ""Plan 4/5 FFR"" task
+ * Assign the task to the Agent assigned to the case
+ ** Send in-app notification to Agent
+ * {color:#172b4d}Set a due date of 10 business days from task creation date{color}
+
+*{color:#172b4d}AC 1.2: Determine if 26-1858d is required{color}*
+
+{color:#172b4d}Given a ""Plan 4/5 FFR"" task has been created and assigned,{color}
+
+{color:#172b4d}When a user views the task: {color}
+
+{color:#172b4d}Then {color}
+ * display a list of any documents that meet the following criteria: 
+ ** {color:#00875a}Category= Feasibility Data{color}
+ ** {color:#00875a}Type= Property Photographs{color}
+ ** OR
+ ** Category= Feasibility Data
+ ** Type= Existing Floor Plans
+ ** OR
+ ** Category= Feasibility Data
+ ** Type= Site Visit for Feasibility Data
+ ** OR
+ ** Category= Financial Data
+ ** Type= Mortgage Document
+ * display required question ""Have there been any significant changes since site suitability has been completed?""
+ ** Options
+ *** Yes
+ *** No
+ * Display ""Submit"" button
+ ** Display message: ""Submitting will resolve this task."" 
+ ** Enable once all required components are complete
+
+*AC 2.1: No 26-1858d is required*
+
+Given I am an SAH user working on a ""Plan 4/5 FFR"" task,
+
+When ""Have there been any significant changes since site suitability has been completed?"" = ""No""
+
+Then
+ * System will create a copy of document Type=Site Visit for Feasibility Data
+ * System will save the document copy as
+ ** Category=Final Accounting Data
+ ** Type=Final Field Review
+ * On submit, 
+ ** Trigger ""Coordinator Final Approval Review"" task (LGYSAH-3287)
+ ** Resolve ""Plan 4/5 FFR"" task
+ ** Save ""Approved by Agent Date"" = CurrentDateTime()
+
+*AC 2.2: 26-1858d is required*
+
+Given I am an SAH user working on a ""Plan 4/5 FFR"" task,
+
+When ""Have there been any significant changes since site suitability has been completed?"" = ""Yes""
+
+Then
+ * Display required field labeled ""Is there sufficient documentation to complete the final field review?""
+ ** Options
+ *** Yes
+ **** On select,
+ ***** Display text ""Complete Final Field Review and upload Final Field Review documentation""
+ ****** Below text display file upload function
+ ******* Category=Final Accounting Data
+ ******* Type=Final Field Review
+ ***  No
+ **** On select, 
+ ***** Display text: ""Upload additional documentation"" 
+ ****** {color:#172b4d}Display file upload function{color}
+ ****** Display required checkbox field labeled ""Sufficient Information Provided to Complete FFR"" 
+ ******* On select,
+ ******** Display text ""Complete Final Field Review and upload Final Field Review documentation""
+ ********* Below text display file upload function
+ ********** Category=Final Accounting Data
+ ********** Type=Final Field Review
+ * IF at least 1 document uploaded WHERE Type=Final Field Review
+ ** Enable ""Submit"" button
+ *** On submit,
+ **** Trigger ""Coordinator Final Approval Review"" task (LGYSAH-3287)
+ **** Resolve ""Plan 4/5 FFR"" task
+ **** Save ""Approved by Agent Date"" = CurrentDateTime()",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3137,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,Jasman Sidhu - Tue Jun 17 10:35:50 EDT 2025 - Waiting on clarification on MPR Waivers currently,,,,,,,,,,29.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hqnwwf:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,11/24/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3816118,""testStatuses"":[]}",,,,,,,,,,,,,,jasman.sidhu@va.gov,,,,,,821.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"09/18/2024 08:49 AM;stevie.moody@va.gov;* We need a policy change to indicate that an 1858d doesn't have to be expressly completed for Plan 4/5 if no changes have been made since site suitability was completed.;;;","10/25/2024 03:44 PM;srikanth.vemula@va.gov;[~jenna.honeywell@va.gov] Can you add this story to the Mural ? In AC2.1 can you reference the task that needs to be created for 
+ * Trigger ""Coordinator Final Approval Review"" task- are you referring to 27618?;;;","10/25/2024 03:52 PM;srikanth.vemula@va.gov;[~jenna.honeywell@va.gov] [~amy.sitts@va.gov] In AC 2.2 please link the Builder Portal story that ties to IF ""Reason for Insufficiency"" != null, display a button labeled ""Request from Builder"" and task that needs to be created for Builder to upload needed documentation;;;","10/28/2024 06:49 PM;jenna.honeywell@va.gov;[~srikanth.vemula@va.gov] added and yes, should flow into 27618.  Added that reference to AC 2.1 
+
+As for 2.2, I think LGYM-26641 is the best fit for now so I added it. Note: as discussed today (10/28), I need to clean up language a little to make triggers more explicit.
+
+cc [~amy.sitts@va.gov] 
+
+ ;;;","10/31/2024 05:10 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] ready for your re-review per discussion today (10/31).;;;","01/13/2025 10:41 AM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration 
+ * Removed language in AC 2.2 that referenced contacting the builder to get additional information. These plans do not involve a builder - that language was copied over in error.
+
+FYI [~jennifer.spencer1@va.gov] ;;;","01/30/2025 12:53 PM;CAMRON.WALL@va.gov;[~eric.petanovich@va.gov] [~cassidy.brown@va.gov] [~ciaran.slattery@va.gov] 
+
+FYI, Edits made: 
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration 
+ * Removed language in AC 2.2 that referenced contacting the builder to get additional information. These plans do not involve a builder - that language was copied over in error.;;;","01/30/2025 12:58 PM;eric.petanovich@va.gov;Thanks Camron, should be fine as we havent started into this one yet;;;","03/24/2025 04:55 PM;CAMRON.WALL@va.gov;[~ciaran.slattery@va.gov] [~Joe.Garcia5@va.gov] [~eric.petanovich@va.gov] [~Smita.Pataskar@va.gov] [~Harry.Rocha@va.gov] [~THANDEKA.NDLANGAMANDLA@va.gov] [~patricia.andrews4@va.gov] 
+
+The AC about the resolution of the task has been updated to ensure that the ""Approved by Agent"" date field is saved. This would be a new date field so tagging Thandeka and Patty.
+
+Associated CR is DSO-354690.;;;","04/29/2025 11:56 AM;jasman.sidhu@va.gov;Test 6422, Test 6423, Test 6424, and Test 9802 failed due to defect LGYSAH-9959;;;","06/08/2025 12:48 PM;jasman.sidhu@va.gov;{+}REFERENCE from resolved defect 9959{+}: For AC 1.2 for the documents inside the Plan 4/5 FFR task, Jenna stated ""[~jasman.sidhu@va.gov] Screenshot looks like the files tab upload was used which can be valid. More likely though, these particular documents would be uploaded via task (property suitability and financial feasibility) - worth checking to see if documents populate on the task when uploaded via those other tasks.""
+
+Due to this you can see in test 6422 how the steps are setup to upload documents with the categories stated in AC 1.2 into the property suitability task. Then they should appear in Plan 4/5 FFR task after.;;;","06/10/2025 08:44 AM;jasman.sidhu@va.gov;Test 6421 is still blocked due to the subtask LGYSAH-7179 not being completed yet. It is in funnel status. The subtask is needed to check whether all prerequisite tasks have been completed for AC 1.;;;","06/10/2025 03:27 PM;jasman.sidhu@va.gov;Defect LGYSAH-10946 was resolved by using one of the workbaskets designated for file uploads
+
+Eric Petanovich: ""please use either of these cases for doc upload testing 11636 and 11643. Also please fill in the expiration date when its on the component"";;;","06/17/2025 10:35 AM;jasman.sidhu@va.gov;Waiting on clarification on MPR Waivers currently;;;"
+"Final Field Review | AAO FFR Review",LGYSAH-3229,3753742,Story,Ready for Review,LGYSAH,LGY SAHSHA,software,courtney.swenson@va.gov,,,None,,Andrew.Knowles@va.gov,stevie.moody@va.gov,stevie.moody@va.gov,08/23/2024 05:05 PM,10/28/2026 03:40 PM,12/17/2026 09:55 AM,,,VHB SAHSHA 1.0.0,SAHSHA,,0,508_needs_review,508_subtask_created,blocked_by_dependency,estimate_done,inapp_notifications,oit_dor,po_dor,po_ready,solutioning_needed,testscenarios_done,VHB_PHASE_1,Workflow&Integrations,,,,,,,"As an AAO, I want to review FFRs for accuracy and completeness, so that I can ensure compliance and move toward final distribution of funds.",,jenna.honeywell@va.gov,srikanth.vemula@va.gov,stevie.moody@va.gov,,,,,,,,,,,,,LGYDSO-4522,LGYSAH-15690,,,LGYSAH-9495,,,,LGYSAH-9805,LGYSAH-9632,,,,,,,,,,,,,,LGYSAH-1776,LGYSAH-4015,LGYSAH-2432,LGYSAH-2605,LGYSAH-8025,LGYSAH-8044,,,,,LGYSAH-14894,LGYSAH-9805,LGYSAH-16122,LGYSAH-17893,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3259,,,,,LGYSAH-15336,,,LGYSAH-5300,LGYSAH-9472,,,,,,,,,,,,,,,,,,,,,,,,"*AC 1: Create ""AAO FFR Approve"" task*
+
+Given the need for the AAO to approve the Final Field Review, 
+
+When
+ * ( ""In-Person FFR"" task (LGYSAH-3382 AC 1.2) is resolved with required documents uploaded AND 
+
+ * 
+ ** ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = Yes OR ""Reason for no Veteran Satisfaction Letter"" = ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361) )
+ * OR ( ""Virtual FFR"" task (LGYSAH-3382 AC 2.2) is resolved with required documents uploaded AND 
+ ** ""Is Veteran Satisfaction Letter sufficiently clear that all contractual obligations have been met?"" = ""Yes"" OR ""Reason for no Veteran Satisfaction Letter"" = ""Veteran Refused to Provide, Agent Recommends FFR Approval Anyway"" (LGYSAH-3361) )
+
+Then
+ * Create ""AAO FFR Approval"" task
+ * Assign task to AAO of Agent assigned to case
+ ** Send in-app notification to AAO
+ * Set due date of 3 business days from task creation date
+
+*AC 2: AAO reviews FFR for accuracy and completeness*
+
+Given the ""AAO FFR Approve"" task is created and assigned,
+
+When a user views the task,
+
+Then
+ * Display text instructions reading: 
+ ** Confirm whether the FFR meets requirements
+ ** Documents related to the case can be viewed in the Documents component or the Files tab
+ ** Comments and actions taken on related tasks can be {color:#de350b}viewed in the Task Outcomes component{color}
+
+ * IF ""Provide FFR clarification"" != null, display ""Provide FFR clarification""{color:#de350b} (see AC 3.2) in the Task Outcomes component{color}
+ * Display a required field labeled ""Is the FFR report complete and accurate?""
+ ** Options
+ *** Yes
+ **** {color:#de350b}On select, display message: ""Submitting will serve as FFR approval and will initiate a disbursement approval task.""{color}
+ ***** On submit,
+ ****** Trigger ""Disbursement Approval"" task (LGYSAH-3330)
+ ****** Resolve ""AAO FFR Approval"" task
+ *** No
+ **** On select,
+ ***** {color:#de350b}Display message: ""Submitting will create an FFR revision task for the Agent.""{color}
+ ***** Display required paragraph text field labeled ""Requested Revisions"" 
+ ****** {color:#de350b}Display text in the Task Outcomes component{color}
+ ****** On submit,
+ ******* Trigger ""Agent FFR Revisions"" task (AC 3.1)
+ ******* Resolve ""AAO FFR Approval"" task
+ * Display ""Submit"" button 
+ ** Enable once all required components are complete 
+
+ 
+
+*AC 3.1: Create ""Agent FFR Revisions"" task*
+
+Given the need for the Final Field Review to be accurate and complete, 
+
+When ""Is the FFR report complete and accurate?"" = No AND ""AAO FFR Approval"" task is resolved (AC 2),
+
+Then
+ * Create ""Agent FFR Revisions"" task
+ * Assign task to Agent assigned to case
+ ** Send in-app notification to Agent
+ * Set due date of 5 business days from task creation date
+
+*AC 3.2: Agent reviews and updates FFR*
+
+Given the ""Agent FFR Revisions"" task is created and assigned,
+
+When a user views the task,
+
+Then
+ * Display the uploaded FFR
+ ** Document Category: Final Accounting Data
+ ** Document Type: Final Field Review
+ ** Document Type: Final Field Review Photos
+ * Display the text entered in ""Requested Revisions""
+ ** {color:#de350b}Show in Task Outcomes component{color}
+ * Display text ""Review and revise FFR or Provide Clarification""
+ ** Below text, display a file upload function.
+ ** Below file upload function, display text paragraph field labeled ""Provide FFR clarification""
+ * Display ""Submit"" button 
+ ** {color:#de350b}Display message: ""Submitting will create a review for concurrence task for the AAO.""{color}
+ ** Enable IF at least 1 document is uploaded OR ""Provide FFR clarification"" is not null
+ ** On click,
+ *** Trigger ""AAO FFR Approval"" task (see AC 1)
+ *** Resolve ""Agent FFR Review"" task",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,  ,,  ,,  ,,  ,,,,,,,,,,,,,,,Unassigned,Enhancement,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Will there be a need for a database? 
+
+What type of database?
+
+What is the expected size / growth? 
+
+What is the expected read/write count? 
+
+Will data need to be migrated into the new system(s)? 
+
+Does this DB have a requirement to NOT have a nightly refresh in ProdTest from Production? If so, please provide business justification. ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,LGYSAH-3062,,,,,,,,,,,,,,,,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Tier 1 - Help Desk,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,"Jenna Honeywell - Mon Feb 24 12:19:21 EST 2025 - [~jennifer.spencer1@va.gov]&nbsp;specific changes to review:&nbsp; Concurrence: # Text instructions section added to AC 2&nbsp; # Language added to AC 2 and AC 3.2 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks Button labels/message:&nbsp; # WHEN statements in AC 1 ** edited because they previously mentioned conditionally labeled buttons # Button label changed to standard ""Submit"" (AC 2) ## Corresponding resolution messages added when:&nbsp; ### ""Yes"" selected ### ""No"" selected # Button label changed to standard ""Submit"" (AC 3.2) ## Corresponding resolution message added",,,,,,,,,,20.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,[],,,,,,,,,"ProdOps will configure infrastructure monitoring, availability/up-time monitoring, and monitoring of connectivity with internal/external partners by default.
+
+Provide details about additional metrics that are critical to validating the normal operation of the system, including any indirect metrics that may indicate a problem in the system or related systems.
+Provide a list of all individuals that should be included on alerts or who should have access to monitoring tools.
+Provide any SLAs that have been communicated to the business.",,,,3 Normal Queue,,,,Null,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.0,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1|hpjll3:",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Choose One,,,,,,,,OK,,,Not Applicable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.0,,,,,,,,,,,,,,,,,,INCOMPLETE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.0,Draft,,,,,,,,,,,,To Be Determined,,,,,,,,,,,,,,,,,10/13/2025 12:00 AM,,,,,,,,,,,,,,,,,,,,"{""issueId"":3753742,""testStatuses"":[]}",,,,,,,,,,,,,,subbaramaiah.rayani@va.gov,,,,,,846.0,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No User,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,Unassigned,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unassigned,,,,INCOMPLETE,,,,0.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"12/19/2024 09:23 AM;srikanth.vemula@va.gov;[~stevie.moody@va.gov] What is the source for this field - Provide FFR clarification;;;","12/19/2024 09:46 AM;stevie.moody@va.gov;[~srikanth.vemula@va.gov] ""Provide FFR clarification"" is a text field captured in the task described in AC 3.2. It should be displayed to the AAO in the task described in AC 2 if the value is not null.;;;","01/13/2025 03:02 PM;jenna.honeywell@va.gov;Edits made: 
+ * Accounting for previously discussed changes to approval/concurrence story mechanics
+ * Accounting for previously discussed lack of dynamically labeled buttons
+ * Changed story numbers to reflect migration ;;;","02/24/2025 12:19 PM;jenna.honeywell@va.gov;[~jennifer.spencer1@va.gov] specific changes to review: 
+
+Concurrence:
+ # Text instructions section added to AC 2 
+ # Language added to AC 2 and AC 3.2 to indicate that text entered will be shown in the new Task Outcomes component to provide context for users working on related tasks
+
+Button labels/message: 
+ # WHEN statements in AC 1 ** edited because they previously mentioned conditionally labeled buttons
+ # Button label changed to standard ""Submit"" (AC 2)
+ ## Corresponding resolution messages added when: 
+ ### ""Yes"" selected
+ ### ""No"" selected
+ # Button label changed to standard ""Submit"" (AC 3.2)
+ ## Corresponding resolution message added;;;",,,,,,,,,,
